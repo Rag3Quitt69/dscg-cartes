@@ -64,3 +64,12 @@ Organisation : `src/cards/` (types, validation, catalogue), `src/scheduler/` (FS
 ## Ajouter un chapitre
 
 Automatique pour l'UE 1 : déposer le PDF du cours dans `Mon Drive > DSCG > UE 1 - droit` (dans `Chap N - …` ou à la racine). Le pipeline du Mac (`pipeline/README.md`) range la fiche PDF à côté du cours et publie les cartes, ainsi que la fiche HTML dans `fiches/<deckId>.html`. Sinon, à la main : déposer le fichier JSON dans `cards/` (et la fiche HTML dans `fiches/`, nommée d'après l'`id` du paquet), lancer la validation, puis pousser sur `main`. Aucun changement de code ne doit être nécessaire.
+
+## Corrigés d'exercices (règle de l'utilisateur)
+
+- Un seul corrigé par énoncé : si plusieurs corrigés existent, on les fusionne en un « Corrigé unique » ; la correction du prof fait foi.
+- **Détailler tous les calculs** : chaque pourcentage, montant ou écriture est posé avec la formule, les nombres et le résultat (ex. : 0,60 × 0,52 = 0,312, soit 31,2 %).
+- **Expliquer chaque étape intermédiaire** : quand un calcul passe par un résultat intermédiaire (nombre de voix, part du capital, produit intermédiaire, chaîne de détention), l'écrire et dire pourquoi on en a besoin, dans l'ordre de la copie (Étape 1, Étape 2…).
+- Ajouter une vérification quand c'est possible (autre méthode, total, équilibre débit/crédit).
+- Signaler par « Attention » les points discutables, et indiquer quand un corrigé n'a pas été validé par le prof.
+- Les corrigés restent dans le Drive privé : jamais leur contenu dans ce dépôt public.

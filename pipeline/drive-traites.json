@@ -907,12 +907,12 @@
   "taille": null,
   "modifiedTime": "2026-11-27T15:45:50Z",
   "categorie": "corrige",
-  "statut": "exercice",
+  "statut": "ignore",
   "deckId": null,
-  "exerciceId": "ue4-ch03-ex01",
+  "exerciceId": null,
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Corrige redige par Claude (pas de correction du prof disponible)"
+  "note": "Remplace par la version detaillee (fichier mis a la corbeille)"
  },
  {
   "driveId": "1OUUaeLgWMzzACaR1bJJ1Y3CSZWXZXdgFEIs0DYDesa8",
@@ -922,12 +922,12 @@
   "taille": null,
   "modifiedTime": "2026-11-27T15:45:50Z",
   "categorie": "corrige",
-  "statut": "exercice",
+  "statut": "ignore",
   "deckId": null,
-  "exerciceId": "ue4-ch03-ex02",
+  "exerciceId": null,
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Corrige redige par Claude (pas de correction du prof disponible)"
+  "note": "Remplace par la version detaillee (fichier mis a la corbeille)"
  },
  {
   "driveId": "1FpYsJpa33qmmaYQ4QEzwHp-wLTVKMZtqD3FdXgIBRbI",
@@ -937,11 +937,56 @@
   "taille": null,
   "modifiedTime": "2026-11-27T15:45:50Z",
   "categorie": "corrige",
+  "statut": "ignore",
+  "deckId": null,
+  "exerciceId": null,
+  "doublonDe": null,
+  "date": "2026-11-27",
+  "note": "Remplace par la version detaillee (fichier mis a la corbeille)"
+ },
+ {
+  "driveId": "1etSFqKpN2CWjk-oO0DVqXOulUOcTFqN0CorJLmBLMUc",
+  "titre": "Corrigé détaillé – Exercices chap 3 sur le périmètre de conso",
+  "ue": "UE4",
+  "md5": null,
+  "taille": null,
+  "modifiedTime": "2026-11-27T15:53:00Z",
+  "categorie": "corrige",
+  "statut": "exercice",
+  "deckId": null,
+  "exerciceId": "ue4-ch03-ex01",
+  "doublonDe": null,
+  "date": "2026-11-27",
+  "note": "Corrige detaille redige par Claude (pas de correction du prof disponible)"
+ },
+ {
+  "driveId": "1K8u9mEW0SoGWY6PA_8wEqB7At8Ua7Kzervo1wAp3BcI",
+  "titre": "Corrigé détaillé – Exercices CHAP 3 pourcentage contrôle",
+  "ue": "UE4",
+  "md5": null,
+  "taille": null,
+  "modifiedTime": "2026-11-27T15:53:00Z",
+  "categorie": "corrige",
+  "statut": "exercice",
+  "deckId": null,
+  "exerciceId": "ue4-ch03-ex02",
+  "doublonDe": null,
+  "date": "2026-11-27",
+  "note": "Corrige detaille redige par Claude (pas de correction du prof disponible)"
+ },
+ {
+  "driveId": "1aY8xg3OL6O6rDDQ9QPhR158dyKhJo2elPGFzQ4Mgj4A",
+  "titre": "Corrigé détaillé – Exercices chap 3 pourcentage d intérêts",
+  "ue": "UE4",
+  "md5": null,
+  "taille": null,
+  "modifiedTime": "2026-11-27T15:53:00Z",
+  "categorie": "corrige",
   "statut": "exercice",
   "deckId": null,
   "exerciceId": "ue4-ch03-ex03",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Corrige redige par Claude (pas de correction du prof disponible)"
+  "note": "Corrige detaille redige par Claude (pas de correction du prof disponible)"
  }
 ]
