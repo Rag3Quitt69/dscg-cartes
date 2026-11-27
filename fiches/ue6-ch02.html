@@ -1,0 +1,405 @@
+<title>Present simple et present continuous</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout : chaque notion est une bande à trois colonnes fixes, Majeure | Mineure | Conclusion.
+   La position ne change jamais, pour que la mémoire spatiale aide. Une teinte par étape de la vie du contrat. */
+:root{
+  --bg:#f4f6fa; --surface:#ffffff; --ink:#172033; --muted:#566178; --line:#dce1ea; --wash:#eef1f6;
+  --s0:#44506a; --s0s:#e9ecf2;
+  --s1:#0b7a75; --s1s:#dff3f1;
+  --s2:#2a5bd7; --s2s:#e3ebfd;
+  --s3:#7440c4; --s3s:#efe6fb;
+  --s4:#33793a; --s4s:#e3f2e4;
+  --s5:#bf3350; --s5s:#fbe5ea;
+  --nul:#b3261e; --nuls:#fde7e5; --di:#8a5a00; --dis:#fdf0d0; --exe:#1f6f43; --exes:#def3e6; --cl:#5b3fb5; --cls:#ebe6fb;
+  --display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --body:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#10141c; --surface:#181d28; --ink:#e9edf5; --muted:#9ba6bb; --line:#2b3344; --wash:#1f2532;
+  --s0:#aab4c8; --s0s:#232a38;
+  --s1:#4fd0c8; --s1s:#12302f;
+  --s2:#86a8ff; --s2s:#1a2747;
+  --s3:#c19bff; --s3s:#2a1f45;
+  --s4:#7fd088; --s4s:#182f1c;
+  --s5:#ff8fa5; --s5s:#3d1a24;
+  --nul:#ff9a92; --nuls:#3f1b19; --di:#f2c261; --dis:#3a2c0c; --exe:#7fd9a4; --exes:#143021; --cl:#bfaaff; --cls:#2a2148;
+  color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#10141c; --surface:#181d28; --ink:#e9edf5; --muted:#9ba6bb; --line:#2b3344; --wash:#1f2532;
+  --s0:#aab4c8; --s0s:#232a38;
+  --s1:#4fd0c8; --s1s:#12302f;
+  --s2:#86a8ff; --s2s:#1a2747;
+  --s3:#c19bff; --s3s:#2a1f45;
+  --s4:#7fd088; --s4s:#182f1c;
+  --s5:#ff8fa5; --s5s:#3d1a24;
+  --nul:#ff9a92; --nuls:#3f1b19; --di:#f2c261; --dis:#3a2c0c; --exe:#7fd9a4; --exes:#143021; --cl:#bfaaff; --cls:#2a2148;
+  color-scheme:dark }
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5}
+.wrap{max-width:1060px;margin:0 auto;padding-block:28px 96px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:36px}
+h1,h2,h3,h4,p,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--s2);outline-offset:2px;border-radius:4px}
+
+/* En-tête */
+.top{display:flex;flex-direction:column;gap:14px}
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(34px,6vw,54px);line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
+.lede{max-width:62ch;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:14px;color:var(--muted)}
+
+/* Pastilles de sanction : la couleur dit la famille */
+.chip{display:inline-block;font-weight:700;font-size:13.5px;line-height:1.25;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.chip.nul{background:var(--nuls);color:var(--nul)}
+.chip.di{background:var(--dis);color:var(--di)}
+.chip.exe{background:var(--exes);color:var(--exe)}
+.chip.cl{background:var(--cls);color:var(--cl)}
+.art{font-family:var(--mono);font-size:12.5px;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:1px 6px;white-space:nowrap}
+.stage:not(#arrets) .art{display:none}
+.core{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--h);border:1.5px solid var(--h);border-radius:4px;padding:1px 6px;white-space:nowrap}
+
+/* Parcours : les 4 questions */
+.path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.path a{display:flex;flex-direction:column;gap:6px;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;border-top:5px solid var(--h)}
+.path b{font-family:var(--display);font-weight:600;font-size:17px;line-height:1.2}
+.path span{font-size:13.5px;color:var(--muted)}
+.path .no{color:var(--h);font-weight:700}
+
+/* Méthode */
+.method{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface)}
+.method li{padding:12px 14px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:4px;min-width:0}
+.method li:first-child{border-left:0}
+.method b{font-family:var(--display);font-weight:600;font-size:16px}
+.method span{font-size:13.5px;color:var(--muted)}
+.method i{font-style:normal;font-family:var(--mono);font-size:12px;color:var(--muted)}
+
+/* Étapes */
+.stage{display:flex;flex-direction:column;gap:16px;--h:var(--s0);--hs:var(--s0s)}
+.t0{--h:var(--s0);--hs:var(--s0s)} .t1{--h:var(--s1);--hs:var(--s1s)} .t2{--h:var(--s2);--hs:var(--s2s)}
+.t3{--h:var(--s3);--hs:var(--s3s)} .t4{--h:var(--s4);--hs:var(--s4s)} .t5{--h:var(--s5);--hs:var(--s5s)}
+.stage>h2{display:flex;align-items:center;gap:12px;font-family:var(--display);font-weight:800;font-size:clamp(24px,3.6vw,32px);letter-spacing:-.01em;line-height:1.1}
+.stage>h2 .n{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--h);color:var(--surface);font-size:20px}
+.stage>h2 small{font-family:var(--body);font-weight:400;font-size:14px;color:var(--muted);letter-spacing:0}
+
+/* Carte syllogisme */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.card>header{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:14px 18px 0}
+.card h3{font-family:var(--display);font-weight:600;font-size:21px;line-height:1.2;margin-right:auto}
+.q{padding:6px 18px 14px;font-size:17px;color:var(--h);font-weight:700}
+.syl{display:grid;grid-template-columns:1.25fr 1fr 1fr;border-top:1px solid var(--line)}
+.zone{padding:14px 18px 16px;min-width:0;border-left:1px solid var(--line);position:relative}
+.zone:first-child{border-left:0}
+.zone h4{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.zone h4 b{color:var(--h);font-weight:500}
+.maj{background:var(--hs)}
+.zbody{display:flex;flex-direction:column;gap:8px}
+.zbody ul{display:flex;flex-direction:column;gap:6px}
+.check li{padding-left:26px;position:relative}
+.check li::before{content:"";position:absolute;left:0;top:.28em;width:15px;height:15px;border:2px solid var(--h);border-radius:3px}
+.dots li{padding-left:16px;position:relative}
+.dots li::before{content:"";position:absolute;left:2px;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--h)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.never{color:var(--muted);font-size:15px}
+.foot{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
+.ex,.trap,.memo{padding:10px 18px;font-size:15.5px}
+.ex+.trap,.ex+.memo,.trap+.memo,.memo+.ex,.memo+.trap,.trap+.ex{border-top:1px dashed var(--line)}
+.tag{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;margin-right:8px;padding:1px 6px;border-radius:4px;background:var(--wash);color:var(--muted)}
+.trap .tag{background:var(--nuls);color:var(--nul)}
+.memo .tag{background:var(--hs);color:var(--h)}
+.memo b{font-family:var(--display);font-weight:800;letter-spacing:.04em;color:var(--h)}
+
+/* Tuiles */
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tiles.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.tile h3{font-family:var(--display);font-weight:600;font-size:19px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.tile p{font-size:15.5px}
+
+/* Tableaux de comparaison */
+.tw{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+caption{caption-side:top;text-align:left;padding:12px 16px 10px;font-family:var(--display);font-weight:600;font-size:19px}
+th,td{text-align:left;vertical-align:top;padding:9px 14px;border-top:1px solid var(--line)}
+thead th{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);background:var(--hs)}
+tbody th{font-weight:700;min-width:8.5em;color:var(--h)}
+td .chip{margin:1px 0}
+td .art{margin-left:2px}
+
+.eg{font-size:14.5px;color:var(--muted)}
+.eg b{color:var(--h)}
+td.eg{font-size:14.5px;color:var(--muted);min-width:11em}
+.note{font-size:15.5px;color:var(--muted);max-width:75ch}
+.note b{color:var(--ink)}
+footer{border-top:1px solid var(--line);padding-top:18px;display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--muted)}
+footer a{text-decoration:underline;text-underline-offset:2px}
+
+/* Mode test : on cache la règle et la sanction, on récite, on touche pour vérifier */
+#toggle{position:fixed;z-index:20;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));font:700 16px var(--body);color:var(--surface);background:var(--ink);border:0;border-radius:999px;padding:12px 20px;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+#toggle[aria-pressed="true"]{background:var(--s5);color:var(--surface)}
+body.test .hideable{cursor:pointer}
+body.test .hideable:not(.shown)>.zbody{visibility:hidden}
+body.test .zone.hideable:not(.shown)::after{content:"Récite, puis touche pour vérifier";position:absolute;inset:38px 18px auto 18px;font-size:14.5px;color:var(--muted);border:1.5px dashed var(--h);border-radius:8px;padding:10px 12px;background:var(--surface)}
+body.test tbody tr{cursor:pointer}
+body.test tbody tr:not(.shown) td{color:transparent}
+body.test tbody tr:not(.shown) td *{visibility:hidden}
+body.test tbody tr:not(.shown) td{background:repeating-linear-gradient(135deg,transparent 0 7px,var(--wash) 7px 9px)}
+body.test .hid:not(.shown){cursor:pointer}
+body.test .hid:not(.shown) .v{visibility:hidden}
+.teststate{display:none}
+body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-size:14px;color:var(--muted)}
+
+@media (max-width:820px){
+  .path{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .method{grid-template-columns:1fr}
+  .method li{border-left:0;border-top:1px solid var(--line);flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+  .method li:first-child{border-top:0}
+  .syl{grid-template-columns:1fr}
+  .zone{border-left:0;border-top:1px solid var(--line)}
+  .zone:first-child{border-top:0}
+  .tiles,.tiles.two{grid-template-columns:1fr}
+  .tw table{min-width:620px}
+}
+@media (max-width:460px){ .path{grid-template-columns:1fr} }
+@media print{
+  #toggle,.teststate{display:none!important}
+  body{background:#fff;font-size:11.5pt}
+  .wrap{gap:18px;padding-block:0}
+  .card,.tile,.tw,.path a,.method{break-inside:avoid}
+  .stage>h2{break-after:avoid}
+  body.test .hideable>.zbody,body.test td *{visibility:visible!important}
+}
+</style>
+
+<style>
+.box .bbody{padding:4px 18px 16px;display:flex;flex-direction:column;gap:8px}
+.box .blist{list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:4px}
+.box .blist li::marker{color:var(--h)}
+.zbody ul:not(.check){list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:4px;margin-top:4px}
+.zbody ul:not(.check) li::marker{color:var(--h)}
+.tile ul{list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:3px;font-size:15px}
+.tile ul li::marker{color:var(--h)}
+.tile ul+p{margin-top:8px}
+@media (max-width:760px){.tw table:not(:has(tr>:nth-child(3))){min-width:0}}
+</style>
+<style>
+.compare{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.compare figcaption{font-family:var(--display);font-weight:600;font-size:19px;margin-bottom:14px}
+.cgrid{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1fr) minmax(0,1fr);gap:10px}
+.ctop{font-family:var(--mono);font-weight:500;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--h);padding:0 4px;align-self:end}
+.crow{font-family:var(--display);font-weight:600;font-size:16px;line-height:1.3;color:var(--h);padding:12px 12px;border-left:4px solid var(--h);background:var(--hs);border-radius:0 10px 10px 0}
+.ccell{border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}
+.ccol{display:none}
+.chead{font-weight:700;font-size:16.5px}
+.cchecks{display:flex;flex-direction:column;gap:4px;font-size:15px}
+.cchecks li{padding-left:24px;position:relative}
+.cchecks li::before{content:"";position:absolute;left:2px;top:.35em;width:13px;height:13px;border:1.5px solid var(--h);border-radius:3px}
+.cchecks li::after{content:"";position:absolute;left:6px;top:calc(.35em + 2px);width:4px;height:7px;border:solid var(--h);border-width:0 2px 2px 0;transform:rotate(45deg)}
+@media (max-width:640px){
+  .cgrid{grid-template-columns:1fr}
+  .ccorner,.ctop{display:none}
+  .crow{margin-top:8px}
+  .ccol{display:block;font-family:var(--mono);font-weight:500;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+}
+@media print{.compare{break-inside:avoid}}
+</style>
+<div class="wrap">
+
+<header class="top">
+  <p class="eyebrow">DSCG · UE 6 · Anglais des affaires · Class 2</p>
+  <h1>Present simple et present continuous</h1>
+  <p class="lede">Révision des temps de base pour parler d'une entreprise : le présent simple pour ce qu'elle fait d'habitude, le présent continu pour ce qu'elle fait en ce moment ou de façon temporaire. Le français n'a qu'un présent : à l'oral, tu dois choisir. En entrée, un rappel des trois temps du cours (présent simple, present perfect, prétérit) et de leurs terminaisons, que le jury veut entendre.</p>
+</header>
+
+<section class="stage t1" id="rappel">
+  <h2><span class="n">1</span>Rappel : les trois temps du cours</h2>
+  <article class="card box">
+    <header><h3>Présent simple, present perfect, prétérit</h3><span class="core">Par cœur</span></header>
+    <p class="q">Quel marqueur te dit quel temps employer ?</p>
+    <div class="bbody"><p>Trois réflexes du cours, à appliquer à l'oral :</p><ul class="blist"><li><b>Present simple</b> : un <b>-s</b> à la <b>3e personne du singulier</b> (he, she, it).</li><li><b>Present perfect</b> : on l'emploie si la phrase contient <b>since</b> ou <b>for</b>.</li><li><b>Prétérit (past simple)</b> : <b>-ed</b> à la fin des verbes <b>réguliers</b>.</li><li><b>since</b> + <b>point de départ</b> (since 2022, since March) ; <b>for</b> + <b>durée</b> (for three years).</li></ul></div>
+    <div class="foot"><p class="ex"><span class="tag">Fil rouge</span>« Our CFO <b>works</b> from Lyon. We <b>have used</b> this software <b>since</b> 2022. Last year we <b>launched</b> a new range. »</p><p class="trap"><span class="tag">Piège</span>Avec une date <b>terminée</b> (yesterday, in 2019, last year), on emploie le <b>prétérit</b>, pas le present perfect.</p></div>
+  </article>
+
+  <div class="tw"><table>
+    <caption>L'orthographe des terminaisons</caption>
+    <thead><tr><th>Cas</th><th>3e pers. présent</th><th>Prétérit régulier</th></tr></thead>
+    <tbody>
+      <tr><th>Cas général</th><td>works</td><td>worked</td></tr>
+      <tr><th>Verbe en -s, -sh, -ch, -x, -o</th><td>passes, watches, goes</td><td>(passed, watched)</td></tr>
+      <tr><th>Consonne + <b>y</b></th><td>studies</td><td>studied</td></tr>
+      <tr><th>Voyelle + <b>y</b></th><td>pays</td><td>played</td></tr>
+      <tr><th>Verbe en <b>-e</b></th><td>closes</td><td>closed (un seul <b>d</b>)</td></tr>
+      <tr><th>Consonne finale doublée</th><td>stops</td><td>stopped</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot"><p class="memo"><span class="tag">Verbes irréguliers</span>Un verbe <b>irrégulier</b> a sa propre forme de prétérit (go → went) : le -ed ne s'applique qu'aux réguliers.</p></div></div>
+
+  <div class="tw"><table>
+    <caption>Prononcer les terminaisons</caption>
+    <thead><tr><th>Son</th><th>Après…</th><th>Exemples</th></tr></thead>
+    <tbody>
+      <tr><th>-s : /s/</th><td>un son sourd</td><td>works, ships</td></tr>
+      <tr><th>-s : /z/</th><td>un son voisé ou une voyelle</td><td>plans, buys</td></tr>
+      <tr><th>-s : /ɪz/</th><td>s, z, sh, ch, j</td><td>manages, produces</td></tr>
+      <tr><th>-ed : /t/</th><td>un son sourd</td><td>worked, stopped</td></tr>
+      <tr><th>-ed : /d/</th><td>un son voisé ou une voyelle</td><td>planned, closed</td></tr>
+      <tr><th>-ed : /ɪd/</th><td>t ou d</td><td>invested, needed</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot"><p class="memo"><span class="tag">Jury</span>Les terminaisons <b>-s</b> et <b>-ed</b> doivent être <b>prononcées</b> : elles disent le nombre et le temps.</p></div></div>
+</section>
+
+<section class="stage t2" id="simple">
+  <h2><span class="n">2</span>Le present simple : ce que l'entreprise fait d'habitude</h2>
+  <article class="card box">
+    <header><h3>Emplois du present simple</h3><span class="core">Par cœur</span></header>
+    <p class="q">Quand emploie-t-on le present simple ?</p>
+    <div class="bbody"><p>Le <b>present simple</b> décrit ce qui est <b>habituel, permanent ou général</b> :</p><ul class="blist"><li>ce qu'une <b>entreprise fait normalement</b> (son métier, ses marchés) ;</li><li>les <b>habitudes</b> et routines ;</li><li>les <b>faits permanents</b> ;</li><li>les <b>horaires</b> et programmes fixés.</li></ul><p>Il va avec <b>always, usually, often, sometimes, never, regularly, every month</b>.</p></div>
+    <div class="foot"><p class="ex"><span class="tag">Fil rouge</span>« Brightwave <b>sells</b> solar lamps in 12 countries. The sales team <b>meets</b> every Monday. The train <b>leaves</b> at 8:15. »</p></div>
+  </article>
+
+  <article class="card box">
+    <header><h3>Forme : phrases affirmatives, négatives et questions</h3><span class="core">Par cœur</span></header>
+    <p class="q">Comment forme-t-on la négation et la question au present simple ?</p>
+    <div class="bbody"><p><b>Affirmatif</b> : sujet + verbe, avec <b>-s</b> à he / she / it.</p><p><b>Négatif</b> : sujet + <b>do not (don't) / does not (doesn't)</b> + verbe <b>sans -s</b>.</p><p><b>Question</b> : <b>Do / Does</b> + sujet + verbe <b>sans -s</b>.</p><p><b>Question avec mot interrogatif</b> : wh- + do / does + sujet + verbe.</p></div>
+    <div class="foot"><p class="ex"><span class="tag">Fil rouge</span>« The firm <b>doesn't export</b> to Asia. <b>Does</b> the firm <b>export</b> to Asia? Where <b>does</b> it <b>sell</b>? »</p><p class="trap"><span class="tag">Piège</span>Après <b>does / doesn't</b>, le verbe perd son <b>-s</b> : « he doesn't work », jamais « he doesn't works ».</p><p class="memo"><span class="tag">Place de l'adverbe</span>L'adverbe de fréquence se place <b>avant le verbe</b>, mais <b>après be</b> : « She <b>often</b> calls », « She <b>is often</b> late ».</p></div>
+  </article>
+</section>
+
+<section class="stage t3" id="continu">
+  <h2><span class="n">3</span>Le present continuous : ce qui se passe en ce moment</h2>
+  <article class="card box">
+    <header><h3>Emplois du present continuous</h3><span class="core">Par cœur</span></header>
+    <p class="q">Quand emploie-t-on le present continuous ?</p>
+    <div class="bbody"><p>Le <b>present continuous</b> (<b>am / is / are + verbe en -ing</b>) décrit :</p><ul class="blist"><li>ce qui se passe <b>en ce moment</b> ;</li><li>une situation <b>temporaire</b> (cette année, ce trimestre) ;</li><li>une <b>évolution</b> ou une tendance en cours ;</li><li>un <b>projet arrangé</b> pour un futur proche.</li></ul><p>Il va avec <b>now, at the moment, currently, this year, this quarter</b>.</p></div>
+    <div class="foot"><p class="ex"><span class="tag">Fil rouge</span>« We <b>are testing</b> a new app this month. Prices <b>are rising</b>. We <b>are meeting</b> the auditors on Friday. »</p></div>
+  </article>
+
+  <article class="card box">
+    <header><h3>Forme du present continuous</h3></header>
+    <p class="q">Comment forme-t-on le present continuous, en négatif et en question ?</p>
+    <div class="bbody"><p><b>Affirmatif</b> : sujet + <b>am / is / are</b> + <b>-ing</b>.</p><p><b>Négatif</b> : <b>am not / isn't / aren't</b> + <b>-ing</b>.</p><p><b>Question</b> : <b>Am / Is / Are</b> + sujet + <b>-ing</b> ; avec mot interrogatif : <b>wh- + is / are + sujet + -ing</b>.</p><p><b>Orthographe du -ing</b> : on <b>supprime le e muet</b> (make → making) ; on <b>double la consonne finale</b> après une voyelle brève accentuée (run → running).</p></div>
+    <div class="foot"><p class="ex"><span class="tag">Fil rouge</span>« <b>Why are</b> costs <b>rising</b>? The team <b>isn't recruiting</b> this year. »</p></div>
+  </article>
+
+  <article class="card box">
+    <header><h3>Les verbes d'état</h3><span class="core">Par cœur</span></header>
+    <p class="q">Quels verbes ne s'emploient pas (ou presque pas) au continuous ?</p>
+    <div class="bbody"><p>Les <b>verbes d'état</b> (opinion, goût, possession, perception) restent au <b>present simple</b>, même pour « en ce moment » :</p><ul class="blist"><li><b>know, believe, understand, think</b> (= penser que) ;</li><li><b>want, need, prefer, like</b> ;</li><li><b>own, belong, cost, seem, mean, depend</b>.</li></ul></div>
+    <div class="foot"><p class="ex"><span class="tag">Fil rouge</span>« We <b>need</b> more capital » (jamais « we are needing »). « The new licence <b>costs</b> 5 000 euros. »</p><p class="trap"><span class="tag">Have et think</span><b>have</b> = posséder reste simple (« we have 80 staff »), mais <b>having</b> est possible pour une action (« we are having a meeting »). Même chose pour <b>think</b> : opinion → simple ; réfléchir à → « we are thinking about it ».</p></div>
+  </article>
+</section>
+
+<section class="stage t4" id="choix">
+  <h2><span class="n">4</span>Choisir entre les deux temps</h2>
+  <figure class="compare">
+    <figcaption>Habituel ou en cours ?</figcaption>
+    <div class="cgrid">
+      <div class="ccorner"></div><div class="ctop">Present simple</div><div class="ctop">Present continuous</div>
+      <div class="crow">Idée</div><div class="ccell"><p class="ccol">Present simple</p><p class="chead"><b>Habituel, permanent, général</b></p></div><div class="ccell"><p class="ccol">Present continuous</p><p class="chead"><b>En cours, temporaire, évolution</b></p></div>
+      <div class="crow">Exemple</div><div class="ccell"><p class="ccol">Present simple</p><p class="chead">The firm <b>exports</b> to 30 countries.</p></div><div class="ccell"><p class="ccol">Present continuous</p><p class="chead">The firm <b>is entering</b> a new market this year.</p></div>
+      <div class="crow">Mots-signaux</div><div class="ccell"><p class="ccol">Present simple</p><p class="chead">always, usually, often, every week, regularly</p></div><div class="ccell"><p class="ccol">Present continuous</p><p class="chead">now, currently, at the moment, this year, increasingly</p></div>
+      <div class="crow">Négation</div><div class="ccell"><p class="ccol">Present simple</p><p class="chead">do / does + not</p></div><div class="ccell"><p class="ccol">Present continuous</p><p class="chead">am / is / are + not</p></div>
+    </div>
+  </figure>
+
+  <article class="card box">
+    <header><h3>Traduire le présent français</h3><span class="core">Par cœur</span></header>
+    <p class="q">Comment choisir le temps anglais pour un verbe au présent français ?</p>
+    <div class="bbody"><p>Le français n'a qu'<b>un seul présent</b> : tu dois <b>décider</b> en anglais.</p><p><b>Méthode en 3 questions</b> :</p><ul class="blist"><li>Est-ce <b>habituel ou permanent</b> (ce que l'entreprise fait normalement) ? → <b>present simple</b>.</li><li>Est-ce <b>en cours</b> ou <b>temporaire</b> (en ce moment, cette année, une tendance) ? → <b>present continuous</b>.</li><li>Le verbe est-il un <b>verbe d'état</b> (need, want, know…) ? → <b>present simple</b>.</li></ul><p>Cherche aussi les <b>mots-signaux</b> : <b>actuellement</b> = <b>currently</b>, <b>généralement</b> = <b>usually</b>, <b>régulièrement</b> = <b>regularly</b>.</p></div>
+    <div class="foot"><p class="ex"><span class="tag">Fil rouge</span>« Notre filiale vend du matériel médical » → <b>sells</b> (permanent). « Nous préparons un lancement » → <b>are preparing</b> (en cours).</p><p class="trap"><span class="tag">Faux ami</span><b>actually</b> ne veut pas dire « actuellement » : il signifie « en fait ». Pour « actuellement », dis <b>currently</b> ou <b>at the moment</b>.</p><p class="memo"><span class="tag">Sur la copie</span><b>Une seule idée par verbe</b> : habituel → simple ; en ce moment ou évolution → continuous. Vérifie le <b>-s</b> et le <b>do / does</b> avant de rendre la phrase.</p></div>
+  </article>
+</section>
+
+<section class="stage t5" id="vocab">
+  <h2><span class="n">5</span>Vocabulaire de l'entreprise</h2>
+  <div class="tw"><table>
+    <caption>Vocabulaire du cours de la Class 2</caption>
+    <thead><tr><th>Anglais</th><th>Français</th><th>Exemple</th></tr></thead>
+    <tbody>
+      <tr><th>to export</th><td>exporter</td><td>« Brightwave exports lamps to Spain. »</td></tr>
+      <tr><th>market share</th><td>part de marché</td><td>« Our market share is growing. »</td></tr>
+      <tr><th>to gain market share</th><td>gagner des parts de marché</td><td>« A rival is gaining market share. »</td></tr>
+      <tr><th>sales (pl.)</th><td>les ventes</td><td>« Sales are falling this quarter. »</td></tr>
+      <tr><th>human resources (HR)</th><td>ressources humaines</td><td>« The HR team recruits twice a year. »</td></tr>
+      <tr><th>to recruit</th><td>recruter</td><td>« We are recruiting three analysts. »</td></tr>
+      <tr><th>consumer</th><td>consommateur</td><td>« Consumers expect fair prices. »</td></tr>
+      <tr><th>distributor</th><td>distributeur</td><td>« We sell through distributors. »</td></tr>
+      <tr><th>environmentally friendly</th><td>respectueux de l'environnement</td><td>« The packaging is environmentally friendly. »</td></tr>
+      <tr><th>to adapt to</th><td>s'adapter à</td><td>« We are adapting to new rules. »</td></tr>
+      <tr><th>to take part in</th><td>participer à</td><td>« She is taking part in a webinar. »</td></tr>
+      <tr><th>to meet (a client)</th><td>rencontrer (un client)</td><td>« The auditor meets her clients in March. »</td></tr>
+      <tr><th>to attach importance to</th><td>accorder de l'importance à</td><td>« Buyers attach importance to quality. »</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot"><p class="trap"><span class="tag">Faux amis</span><b>to attend</b> = assister à (pas « attendre » = to wait for). <b>to participate</b> se construit avec <b>in</b> : participate in = take part in.</p><p class="memo"><span class="tag">Place de to</span><b>adapt to</b> (+ nom), <b>take part in</b> (+ nom).</p></div></div>
+</section>
+
+<section class="stage t0" id="reciter">
+  <h2><span class="n">6</span>À réciter</h2>
+  <div class="tw"><table>
+    <caption>Les trois temps</caption>
+    <thead><tr><th>Question</th><th>Réponse</th></tr></thead>
+    <tbody>
+      <tr><th>Present simple, 3e personne</th><td>-s (he works)</td></tr>
+      <tr><th>Present perfect, marqueurs</th><td>since (point de départ) ou for (durée)</td></tr>
+      <tr><th>Prétérit régulier</th><td>-ed (worked)</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="tw"><table>
+    <caption>Présent simple ou continu</caption>
+    <thead><tr><th>Question</th><th>Réponse</th></tr></thead>
+    <tbody>
+      <tr><th>Present simple : emplois</th><td>Habituel, permanent, général, horaires</td></tr>
+      <tr><th>Present continuous : emplois</th><td>En ce moment, temporaire, évolution, projet arrangé</td></tr>
+      <tr><th>Forme du continuous</th><td>am / is / are + verbe en -ing</td></tr>
+      <tr><th>Négation, simple</th><td>do not / does not + verbe sans -s</td></tr>
+      <tr><th>Question, simple</th><td>Do / Does + sujet + verbe sans -s</td></tr>
+      <tr><th>Verbes d'état</th><td>know, want, need, like, own, cost… : jamais au continuous</td></tr>
+      <tr><th>Actuellement</th><td>currently, at the moment (pas actually)</td></tr>
+      <tr><th>Adverbe de fréquence</th><td>Avant le verbe, après be</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<footer>
+  <p>Fiche bâtie sur le support de la Class 2 (rappel des temps, révision present simple et present continuous, exercice de traduction) et sur le rapport du jury 2024 cité en Class 1 (temps, formes négatives et interrogatives, terminaisons -s et -ed). Les exemples sont inventés : les phrases d'exercice du professeur ne sont pas reprises. Hors cours, ajoutés pour la fiche : l'orthographe des terminaisons, les verbes d'état, la prononciation de -s et -ed et les faux amis actually / currently (règles de grammaire standard, à confirmer auprès de ton professeur).</p>
+</footer>
+
+</div>
+
+<button id="toggle" type="button" aria-pressed="false">Me tester</button>
+<p class="teststate" aria-live="polite">Récite la règle et la sanction, puis touche la zone pour vérifier.</p>
+
+<script>
+(function(){
+  var btn=document.getElementById('toggle');
+  function reveal(el){ el.classList.add('shown'); }
+  btn.addEventListener('click',function(){
+    var on=!document.body.classList.contains('test');
+    document.body.classList.toggle('test',on);
+    btn.setAttribute('aria-pressed',on?'true':'false');
+    btn.textContent=on?'Tout afficher':'Me tester';
+    document.querySelectorAll('.shown').forEach(function(e){e.classList.remove('shown')});
+    document.querySelectorAll('.hideable, tbody tr').forEach(function(e){
+      if(on){e.setAttribute('tabindex','0')}else{e.removeAttribute('tabindex')}
+    });
+  });
+  document.addEventListener('click',function(ev){
+    if(!document.body.classList.contains('test'))return;
+    var t=ev.target.closest('.hideable, tbody tr');
+    if(t)reveal(t);
+  });
+  document.addEventListener('keydown',function(ev){
+    if(!document.body.classList.contains('test'))return;
+    if(ev.key!=='Enter'&&ev.key!==' ')return;
+    var t=ev.target.closest&&ev.target.closest('.hideable, tbody tr');
+    if(t&&t===ev.target){ev.preventDefault();reveal(t)}
+  });
+})();
+</script>

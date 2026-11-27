@@ -1,0 +1,121 @@
+@eyebrow DSCG · UE 6 · Anglais des affaires · Class 2
+@title Present simple et present continuous
+@lede Révision des temps de base pour parler d'une entreprise : le présent simple pour ce qu'elle fait d'habitude, le présent continu pour ce qu'elle fait en ce moment ou de façon temporaire. Le français n'a qu'un présent : à l'oral, tu dois choisir. En entrée, un rappel des trois temps du cours (présent simple, present perfect, prétérit) et de leurs terminaisons, que le jury veut entendre.
+@footer Fiche bâtie sur le support de la Class 2 (rappel des temps, révision present simple et present continuous, exercice de traduction) et sur le rapport du jury 2024 cité en Class 1 (temps, formes négatives et interrogatives, terminaisons -s et -ed). Les exemples sont inventés : les phrases d'exercice du professeur ne sont pas reprises. Hors cours, ajoutés pour la fiche : l'orthographe des terminaisons, les verbes d'état, la prononciation de -s et -ed et les faux amis actually / currently (règles de grammaire standard, à confirmer auprès de ton professeur).
+
+== 1 | t1 | rappel | Rappel : les trois temps du cours
+-- box | Présent simple, present perfect, prétérit | Quel marqueur te dit quel temps employer ? | *
+txt: Trois réflexes du cours, à appliquer à l'oral :
+txt: - **Present simple** : un **-s** à la **3e personne du singulier** (he, she, it).
+txt: - **Present perfect** : on l'emploie si la phrase contient **since** ou **for**.
+txt: - **Prétérit (past simple)** : **-ed** à la fin des verbes **réguliers**.
+txt: - **since** + **point de départ** (since 2022, since March) ; **for** + **durée** (for three years).
+fil: « Our CFO **works** from Lyon. We **have used** this software **since** 2022. Last year we **launched** a new range. »
+trap: Avec une date **terminée** (yesterday, in 2019, last year), on emploie le **prétérit**, pas le present perfect.
+-- table | L'orthographe des terminaisons | Cas | 3e pers. présent | Prétérit régulier
+| Cas général | works | worked
+| Verbe en -s, -sh, -ch, -x, -o | passes, watches, goes | (passed, watched)
+| Consonne + **y** | studies | studied
+| Voyelle + **y** | pays | played
+| Verbe en **-e** | closes | closed (un seul **d**)
+| Consonne finale doublée | stops | stopped
+memo[Verbes irréguliers]: Un verbe **irrégulier** a sa propre forme de prétérit (go → went) : le -ed ne s'applique qu'aux réguliers.
+-- table | Prononcer les terminaisons | Son | Après… | Exemples
+| -s : /s/ | un son sourd | works, ships
+| -s : /z/ | un son voisé ou une voyelle | plans, buys
+| -s : /ɪz/ | s, z, sh, ch, j | manages, produces
+| -ed : /t/ | un son sourd | worked, stopped
+| -ed : /d/ | un son voisé ou une voyelle | planned, closed
+| -ed : /ɪd/ | t ou d | invested, needed
+memo[Jury]: Les terminaisons **-s** et **-ed** doivent être **prononcées** : elles disent le nombre et le temps.
+
+== 2 | t2 | simple | Le present simple : ce que l'entreprise fait d'habitude
+-- box | Emplois du present simple | Quand emploie-t-on le present simple ? | *
+txt: Le **present simple** décrit ce qui est **habituel, permanent ou général** :
+txt: - ce qu'une **entreprise fait normalement** (son métier, ses marchés) ;
+txt: - les **habitudes** et routines ;
+txt: - les **faits permanents** ;
+txt: - les **horaires** et programmes fixés.
+txt: Il va avec **always, usually, often, sometimes, never, regularly, every month**.
+fil: « Brightwave **sells** solar lamps in 12 countries. The sales team **meets** every Monday. The train **leaves** at 8:15. »
+-- box | Forme : phrases affirmatives, négatives et questions | Comment forme-t-on la négation et la question au present simple ? | *
+txt: **Affirmatif** : sujet + verbe, avec **-s** à he / she / it.
+txt: **Négatif** : sujet + **do not (don't) / does not (doesn't)** + verbe **sans -s**.
+txt: **Question** : **Do / Does** + sujet + verbe **sans -s**.
+txt: **Question avec mot interrogatif** : wh- + do / does + sujet + verbe.
+fil: « The firm **doesn't export** to Asia. **Does** the firm **export** to Asia? Where **does** it **sell**? »
+trap: Après **does / doesn't**, le verbe perd son **-s** : « he doesn't work », jamais « he doesn't works ».
+memo[Place de l'adverbe]: L'adverbe de fréquence se place **avant le verbe**, mais **après be** : « She **often** calls », « She **is often** late ».
+
+== 3 | t3 | continu | Le present continuous : ce qui se passe en ce moment
+-- box | Emplois du present continuous | Quand emploie-t-on le present continuous ? | *
+txt: Le **present continuous** (**am / is / are + verbe en -ing**) décrit :
+txt: - ce qui se passe **en ce moment** ;
+txt: - une situation **temporaire** (cette année, ce trimestre) ;
+txt: - une **évolution** ou une tendance en cours ;
+txt: - un **projet arrangé** pour un futur proche.
+txt: Il va avec **now, at the moment, currently, this year, this quarter**.
+fil: « We **are testing** a new app this month. Prices **are rising**. We **are meeting** the auditors on Friday. »
+-- box | Forme du present continuous | Comment forme-t-on le present continuous, en négatif et en question ?
+txt: **Affirmatif** : sujet + **am / is / are** + **-ing**.
+txt: **Négatif** : **am not / isn't / aren't** + **-ing**.
+txt: **Question** : **Am / Is / Are** + sujet + **-ing** ; avec mot interrogatif : **wh- + is / are + sujet + -ing**.
+txt: **Orthographe du -ing** : on **supprime le e muet** (make → making) ; on **double la consonne finale** après une voyelle brève accentuée (run → running).
+fil: « **Why are** costs **rising**? The team **isn't recruiting** this year. »
+-- box | Les verbes d'état | Quels verbes ne s'emploient pas (ou presque pas) au continuous ? | *
+txt: Les **verbes d'état** (opinion, goût, possession, perception) restent au **present simple**, même pour « en ce moment » :
+txt: - **know, believe, understand, think** (= penser que) ;
+txt: - **want, need, prefer, like** ;
+txt: - **own, belong, cost, seem, mean, depend**.
+fil: « We **need** more capital » (jamais « we are needing »). « The new licence **costs** 5 000 euros. »
+trap[Have et think]: **have** = posséder reste simple (« we have 80 staff »), mais **having** est possible pour une action (« we are having a meeting »). Même chose pour **think** : opinion → simple ; réfléchir à → « we are thinking about it ».
+
+== 4 | t4 | choix | Choisir entre les deux temps
+-- compare | Habituel ou en cours ? | Present simple | Present continuous
+row: Idée | **Habituel, permanent, général** | **En cours, temporaire, évolution**
+row: Exemple | The firm **exports** to 30 countries. | The firm **is entering** a new market this year.
+row: Mots-signaux | always, usually, often, every week, regularly | now, currently, at the moment, this year, increasingly
+row: Négation | do / does + not | am / is / are + not
+-- box | Traduire le présent français | Comment choisir le temps anglais pour un verbe au présent français ? | *
+txt: Le français n'a qu'**un seul présent** : tu dois **décider** en anglais.
+txt: **Méthode en 3 questions** :
+txt: - Est-ce **habituel ou permanent** (ce que l'entreprise fait normalement) ? → **present simple**.
+txt: - Est-ce **en cours** ou **temporaire** (en ce moment, cette année, une tendance) ? → **present continuous**.
+txt: - Le verbe est-il un **verbe d'état** (need, want, know…) ? → **present simple**.
+txt: Cherche aussi les **mots-signaux** : **actuellement** = **currently**, **généralement** = **usually**, **régulièrement** = **regularly**.
+fil: « Notre filiale vend du matériel médical » → **sells** (permanent). « Nous préparons un lancement » → **are preparing** (en cours).
+trap[Faux ami]: **actually** ne veut pas dire « actuellement » : il signifie « en fait ». Pour « actuellement », dis **currently** ou **at the moment**.
+memo[Sur la copie]: **Une seule idée par verbe** : habituel → simple ; en ce moment ou évolution → continuous. Vérifie le **-s** et le **do / does** avant de rendre la phrase.
+
+== 5 | t5 | vocab | Vocabulaire de l'entreprise
+-- table | Vocabulaire du cours de la Class 2 | Anglais | Français | Exemple
+| to export | exporter | « Brightwave exports lamps to Spain. »
+| market share | part de marché | « Our market share is growing. »
+| to gain market share | gagner des parts de marché | « A rival is gaining market share. »
+| sales (pl.) | les ventes | « Sales are falling this quarter. »
+| human resources (HR) | ressources humaines | « The HR team recruits twice a year. »
+| to recruit | recruter | « We are recruiting three analysts. »
+| consumer | consommateur | « Consumers expect fair prices. »
+| distributor | distributeur | « We sell through distributors. »
+| environmentally friendly | respectueux de l'environnement | « The packaging is environmentally friendly. »
+| to adapt to | s'adapter à | « We are adapting to new rules. »
+| to take part in | participer à | « She is taking part in a webinar. »
+| to meet (a client) | rencontrer (un client) | « The auditor meets her clients in March. »
+| to attach importance to | accorder de l'importance à | « Buyers attach importance to quality. »
+trap[Faux amis]: **to attend** = assister à (pas « attendre » = to wait for). **to participate** se construit avec **in** : participate in = take part in.
+memo[Place de to]: **adapt to** (+ nom), **take part in** (+ nom).
+
+== 6 | t0 | reciter | À réciter
+-- table | Les trois temps | Question | Réponse
+| Present simple, 3e personne | -s (he works)
+| Present perfect, marqueurs | since (point de départ) ou for (durée)
+| Prétérit régulier | -ed (worked)
+-- table | Présent simple ou continu | Question | Réponse
+| Present simple : emplois | Habituel, permanent, général, horaires
+| Present continuous : emplois | En ce moment, temporaire, évolution, projet arrangé
+| Forme du continuous | am / is / are + verbe en -ing
+| Négation, simple | do not / does not + verbe sans -s
+| Question, simple | Do / Does + sujet + verbe sans -s
+| Verbes d'état | know, want, need, like, own, cost… : jamais au continuous
+| Actuellement | currently, at the moment (pas actually)
+| Adverbe de fréquence | Avant le verbe, après be

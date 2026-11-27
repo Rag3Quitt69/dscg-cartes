@@ -1,0 +1,548 @@
+{
+ "schema": 1,
+ "deck": {
+  "id": "ue6-ch02",
+  "ue": "UE6",
+  "ueTitre": "Anglais des affaires",
+  "chapitre": 2,
+  "titre": "Present simple et present continuous",
+  "themes": [
+   {
+    "id": "rappel",
+    "titre": "Rappel : les trois temps du cours",
+    "couleur": "sarcelle",
+    "ordre": 1
+   },
+   {
+    "id": "simple",
+    "titre": "Le present simple",
+    "couleur": "bleu",
+    "ordre": 2
+   },
+   {
+    "id": "continu",
+    "titre": "Le present continuous",
+    "couleur": "violet",
+    "ordre": 3
+   },
+   {
+    "id": "choix",
+    "titre": "Choisir entre les deux temps",
+    "couleur": "vert",
+    "ordre": 4
+   },
+   {
+    "id": "vocab",
+    "titre": "Vocabulaire de l'entreprise",
+    "couleur": "rouge",
+    "ordre": 5
+   }
+  ]
+ },
+ "cards": [
+  {
+   "id": "ue6-ch02-001",
+   "theme": "rappel",
+   "type": "regle",
+   "question": "Quelle marque porte le verbe au present simple à la 3e personne du singulier ?",
+   "reponse": "Un **-s** : he works, she manages, it costs."
+  },
+  {
+   "id": "ue6-ch02-002",
+   "theme": "rappel",
+   "type": "regle",
+   "question": "Quel marqueur dans la phrase indique le present perfect, selon le cours ?",
+   "reponse": "**since** ou **for**."
+  },
+  {
+   "id": "ue6-ch02-003",
+   "theme": "rappel",
+   "type": "regle",
+   "question": "Quelle terminaison marque le prétérit des verbes réguliers ?",
+   "reponse": "**-ed** (worked, launched).\nUn verbe irrégulier a sa propre forme (go → went)."
+  },
+  {
+   "id": "ue6-ch02-004",
+   "theme": "rappel",
+   "type": "regle",
+   "question": "Quelle est la différence entre since et for ?",
+   "reponse": "**since** + point de départ (since 2022) ; **for** + durée (for three years)."
+  },
+  {
+   "id": "ue6-ch02-005",
+   "theme": "rappel",
+   "type": "qcm",
+   "question": "We ___ this software since 2022.",
+   "reponse": "« since 2022 » donne un point de départ : **present perfect** (have used).",
+   "choix": [
+    "use",
+    "used",
+    "have used",
+    "are using"
+   ],
+   "bonne": 2
+  },
+  {
+   "id": "ue6-ch02-006",
+   "theme": "rappel",
+   "type": "qcm",
+   "question": "Last year, the firm ___ a new range.",
+   "reponse": "« last year » est une date terminée : **prétérit** (launched).",
+   "choix": [
+    "has launched",
+    "launched",
+    "launches",
+    "is launching"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch02-007",
+   "theme": "rappel",
+   "type": "regle",
+   "question": "Quelle forme prend « study » à la 3e personne du present simple ?",
+   "reponse": "**studies** : consonne + y devient -ies.\nAu prétérit : **studied**."
+  },
+  {
+   "id": "ue6-ch02-008",
+   "theme": "rappel",
+   "type": "regle",
+   "question": "Quelle forme prend « go » à la 3e personne du present simple ?",
+   "reponse": "**goes** : les verbes en -o, -s, -sh, -ch, -x prennent -es."
+  },
+  {
+   "id": "ue6-ch02-009",
+   "theme": "rappel",
+   "type": "regle",
+   "question": "Comment forme-t-on le prétérit régulier de « close » et de « stop » ?",
+   "reponse": "**closed** (un seul d, car le verbe finit par e) ; **stopped** (consonne finale doublée)."
+  },
+  {
+   "id": "ue6-ch02-010",
+   "theme": "rappel",
+   "type": "regle",
+   "question": "Comment prononce-t-on la terminaison -ed après un son sourd (work, stop) ?",
+   "reponse": "**/t/** : worked, stopped."
+  },
+  {
+   "id": "ue6-ch02-011",
+   "theme": "rappel",
+   "type": "regle",
+   "question": "Comment prononce-t-on la terminaison -ed après un t ou un d (invest, need) ?",
+   "reponse": "**/ɪd/** : invested, needed (syllabe en plus)."
+  },
+  {
+   "id": "ue6-ch02-012",
+   "theme": "rappel",
+   "type": "regle",
+   "question": "Comment prononce-t-on le -s de manages, produces, watches ?",
+   "reponse": "**/ɪz/** après s, z, sh, ch, j."
+  },
+  {
+   "id": "ue6-ch02-013",
+   "theme": "rappel",
+   "type": "cas",
+   "question": "A colleague says: \"Our CFO work from Lyon.\" Correct the sentence and explain.",
+   "reponse": "**Our CFO works from Lyon.** The 3rd person singular (he, she, it, a singular noun) takes **-s** in the present simple."
+  },
+  {
+   "id": "ue6-ch02-014",
+   "theme": "rappel",
+   "type": "cas",
+   "question": "Complete with the right tense: \"We (work) with this supplier for five years.\"",
+   "reponse": "**We have worked with this supplier for five years.** « for » + a duration signals the **present perfect**."
+  },
+  {
+   "id": "ue6-ch02-015",
+   "theme": "rappel",
+   "type": "memo",
+   "question": "Quel réflexe pour les trois temps du cours ?",
+   "reponse": "**-s** (3e pers. simple) ; **since / for** (perfect) ; **-ed** (prétérit régulier)."
+  },
+  {
+   "id": "ue6-ch02-016",
+   "theme": "simple",
+   "type": "regle",
+   "question": "Pour quoi emploie-t-on le present simple ?",
+   "reponse": "Ce qui est **habituel, permanent ou général** : métier de l'entreprise, routines, faits, horaires fixes."
+  },
+  {
+   "id": "ue6-ch02-017",
+   "theme": "simple",
+   "type": "regle",
+   "question": "Quels adverbes accompagnent le present simple ?",
+   "reponse": "always, usually, often, sometimes, never, regularly, every month…"
+  },
+  {
+   "id": "ue6-ch02-018",
+   "theme": "simple",
+   "type": "regle",
+   "question": "Comment forme-t-on la négation au present simple ?",
+   "reponse": "sujet + **do not / does not** + verbe **sans -s**."
+  },
+  {
+   "id": "ue6-ch02-019",
+   "theme": "simple",
+   "type": "regle",
+   "question": "Comment forme-t-on la question au present simple ?",
+   "reponse": "**Do / Does** + sujet + verbe **sans -s**."
+  },
+  {
+   "id": "ue6-ch02-020",
+   "theme": "simple",
+   "type": "qcm",
+   "question": "Which question about the firm's exports is correct?",
+   "reponse": "Après does, le verbe est à la forme de base : **Does the firm export to Asia?**",
+   "choix": [
+    "Does the firm exports to Asia?",
+    "Do the firm export to Asia?",
+    "Does the firm export to Asia?",
+    "Is the firm export to Asia?"
+   ],
+   "bonne": 2
+  },
+  {
+   "id": "ue6-ch02-021",
+   "theme": "simple",
+   "type": "qcm",
+   "question": "Complete: \"The sales team ___ every Monday.\"",
+   "reponse": "C'est une habitude : **present simple**, 3e personne du singulier (meets).",
+   "choix": [
+    "meet",
+    "meets",
+    "is meeting",
+    "are meeting"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch02-022",
+   "theme": "simple",
+   "type": "regle",
+   "question": "Où place-t-on un adverbe de fréquence dans la phrase ?",
+   "reponse": "**Avant le verbe**, mais **après be** : she often calls ; she is often late."
+  },
+  {
+   "id": "ue6-ch02-023",
+   "theme": "simple",
+   "type": "cas",
+   "question": "Rewrite: \"He doesn't works on Fridays.\"",
+   "reponse": "**He doesn't work on Fridays.** After does / doesn't the verb loses its **-s**."
+  },
+  {
+   "id": "ue6-ch02-024",
+   "theme": "simple",
+   "type": "cas",
+   "question": "Translate: « Notre filiale vend du matériel médical dans huit pays. »",
+   "reponse": "**Our subsidiary sells medical equipment in eight countries.** C'est un fait habituel : present simple, -s à sells."
+  },
+  {
+   "id": "ue6-ch02-025",
+   "theme": "simple",
+   "type": "cas",
+   "question": "Translate: « Le train part à 8 h 15 chaque matin. »",
+   "reponse": "**The train leaves at 8:15 every morning.** Un horaire fixé s'exprime au present simple."
+  },
+  {
+   "id": "ue6-ch02-026",
+   "theme": "simple",
+   "type": "memo",
+   "question": "Quel mémo pour la négation et la question du present simple ?",
+   "reponse": "**do / does** portent la marque : le verbe reste **sans -s**."
+  },
+  {
+   "id": "ue6-ch02-027",
+   "theme": "continu",
+   "type": "regle",
+   "question": "Comment forme-t-on le present continuous ?",
+   "reponse": "**am / is / are + verbe en -ing**."
+  },
+  {
+   "id": "ue6-ch02-028",
+   "theme": "continu",
+   "type": "regle",
+   "question": "Quels sont les emplois du present continuous ?",
+   "reponse": "Ce qui se passe **en ce moment** ; une situation **temporaire** ; une **évolution** en cours ; un **projet arrangé** pour un futur proche."
+  },
+  {
+   "id": "ue6-ch02-029",
+   "theme": "continu",
+   "type": "regle",
+   "question": "Quels mots signalent le present continuous ?",
+   "reponse": "now, at the moment, currently, this year, this quarter."
+  },
+  {
+   "id": "ue6-ch02-030",
+   "theme": "continu",
+   "type": "regle",
+   "question": "Comment forme-t-on la négation au present continuous ?",
+   "reponse": "**am not / isn't / aren't** + verbe en -ing."
+  },
+  {
+   "id": "ue6-ch02-031",
+   "theme": "continu",
+   "type": "regle",
+   "question": "Comment forme-t-on une question avec un mot interrogatif au present continuous ?",
+   "reponse": "**wh- + is / are + sujet + -ing** : Why are costs rising?"
+  },
+  {
+   "id": "ue6-ch02-032",
+   "theme": "continu",
+   "type": "regle",
+   "question": "Comment écrit-on le -ing de « make » et de « run » ?",
+   "reponse": "**making** (on supprime le e muet) ; **running** (on double la consonne finale)."
+  },
+  {
+   "id": "ue6-ch02-033",
+   "theme": "continu",
+   "type": "regle",
+   "question": "Quels verbes ne s'emploient pas au continuous ?",
+   "reponse": "Les **verbes d'état** : know, believe, understand, want, need, prefer, like, own, belong, cost, seem, mean, depend."
+  },
+  {
+   "id": "ue6-ch02-034",
+   "theme": "continu",
+   "type": "qcm",
+   "question": "Which sentence about capital needs is correct?",
+   "reponse": "need est un verbe d'état : on dit **We need more capital**.",
+   "choix": [
+    "We are needing more capital.",
+    "We need more capital.",
+    "We needing more capital.",
+    "We does need more capital."
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch02-035",
+   "theme": "continu",
+   "type": "qcm",
+   "question": "Complete: \"Prices ___ this quarter.\"",
+   "reponse": "Une évolution en cours se dit au **present continuous** : are rising.",
+   "choix": [
+    "rise",
+    "rises",
+    "are rising",
+    "has risen"
+   ],
+   "bonne": 2
+  },
+  {
+   "id": "ue6-ch02-036",
+   "theme": "continu",
+   "type": "regle",
+   "question": "Dans quel cas have peut-il s'employer au continuous ?",
+   "reponse": "Pour une **action** (we are having a meeting). En sens de **posséder**, have reste simple (we have 80 staff)."
+  },
+  {
+   "id": "ue6-ch02-037",
+   "theme": "continu",
+   "type": "regle",
+   "question": "Quelle différence entre « we think it works » et « we are thinking about it » ?",
+   "reponse": "Opinion (penser que) : **simple**. Réfléchir à : **continuous**."
+  },
+  {
+   "id": "ue6-ch02-038",
+   "theme": "continu",
+   "type": "cas",
+   "question": "Translate: « Nous rencontrons les auditeurs vendredi. »",
+   "reponse": "**We are meeting the auditors on Friday.** Un projet arrangé pour un futur proche s'exprime au present continuous."
+  },
+  {
+   "id": "ue6-ch02-039",
+   "theme": "continu",
+   "type": "cas",
+   "question": "Translate: « Pourquoi les coûts augmentent-ils ce trimestre ? »",
+   "reponse": "**Why are costs rising this quarter?** Évolution en cours : wh- + are + sujet + -ing."
+  },
+  {
+   "id": "ue6-ch02-040",
+   "theme": "continu",
+   "type": "cas",
+   "question": "Correct: \"Our team isn't recruit this year.\"",
+   "reponse": "**Our team isn't recruiting this year.** After isn't the verb takes **-ing**."
+  },
+  {
+   "id": "ue6-ch02-041",
+   "theme": "continu",
+   "type": "memo",
+   "question": "Quel moyen pour reconnaître le present continuous ?",
+   "reponse": "**Be + -ing** pour ce qui est **en cours ou temporaire**."
+  },
+  {
+   "id": "ue6-ch02-042",
+   "theme": "choix",
+   "type": "regle",
+   "question": "Pourquoi faut-il choisir un temps en traduisant un présent français ?",
+   "reponse": "Le français n'a qu'**un présent** ; l'anglais distingue **habituel** (simple) et **en cours ou temporaire** (continuous)."
+  },
+  {
+   "id": "ue6-ch02-043",
+   "theme": "choix",
+   "type": "regle",
+   "question": "Quelle méthode en trois questions pour traduire un présent français ?",
+   "reponse": "1. Habituel ou permanent → **simple**.\n2. En cours, temporaire ou évolution → **continuous**.\n3. Verbe d'état → **simple**."
+  },
+  {
+   "id": "ue6-ch02-044",
+   "theme": "choix",
+   "type": "qcm",
+   "question": "« Actuellement » se traduit par…",
+   "reponse": "**currently** ou **at the moment**. « Actually » signifie « en fait ».",
+   "choix": [
+    "actually",
+    "currently",
+    "eventually",
+    "usually"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch02-045",
+   "theme": "choix",
+   "type": "regle",
+   "question": "Que signifie « actually » ?",
+   "reponse": "« **En fait** », « en réalité ». Ce n'est pas « actuellement » (currently)."
+  },
+  {
+   "id": "ue6-ch02-046",
+   "theme": "choix",
+   "type": "qcm",
+   "question": "« La responsable des achats négocie généralement ses contrats en janvier. » Quel est le bon temps ?",
+   "reponse": "« généralement » = habitude : **present simple**.",
+   "choix": [
+    "present continuous",
+    "present simple",
+    "present perfect",
+    "prétérit"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch02-047",
+   "theme": "choix",
+   "type": "qcm",
+   "question": "« Nous préparons un lancement ce mois-ci. » Quel est le bon temps ?",
+   "reponse": "« ce mois-ci » = temporaire : **present continuous**.",
+   "choix": [
+    "present simple",
+    "present continuous",
+    "prétérit",
+    "present perfect"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch02-048",
+   "theme": "choix",
+   "type": "cas",
+   "question": "Translate: « Notre groupe ne fabrique pas ses emballages ; il les achète à des fournisseurs locaux. »",
+   "reponse": "**Our group doesn't make its packaging; it buys it from local suppliers.** C'est le fonctionnement habituel de l'entreprise : present simple."
+  },
+  {
+   "id": "ue6-ch02-049",
+   "theme": "choix",
+   "type": "cas",
+   "question": "Translate: « Les prix de l'énergie montent et nous révisons actuellement notre budget. »",
+   "reponse": "**Energy prices are going up and we are currently reviewing our budget.** Évolution et situation en cours : present continuous."
+  },
+  {
+   "id": "ue6-ch02-050",
+   "theme": "choix",
+   "type": "cas",
+   "question": "Translate: « La société exporte 40 % de sa production ; cette année, elle teste un nouveau marché. »",
+   "reponse": "**The company exports 40% of its output; this year, it is testing a new market.** Habituel : simple ; temporaire : continuous."
+  },
+  {
+   "id": "ue6-ch02-051",
+   "theme": "choix",
+   "type": "memo",
+   "question": "Quelle vérification finale pour chaque verbe au présent ?",
+   "reponse": "**Une idée par verbe** : habituel → simple ; en cours → continuous. Puis le **-s** et le **do / does**."
+  },
+  {
+   "id": "ue6-ch02-052",
+   "theme": "vocab",
+   "type": "regle",
+   "question": "Comment dit-on « part de marché » en anglais ?",
+   "reponse": "**Market share.**"
+  },
+  {
+   "id": "ue6-ch02-053",
+   "theme": "vocab",
+   "type": "regle",
+   "question": "Comment dit-on « gagner des parts de marché » en anglais ?",
+   "reponse": "**To gain market share.**"
+  },
+  {
+   "id": "ue6-ch02-054",
+   "theme": "vocab",
+   "type": "regle",
+   "question": "Que signifie « human resources » ?",
+   "reponse": "**Ressources humaines** (HR)."
+  },
+  {
+   "id": "ue6-ch02-055",
+   "theme": "vocab",
+   "type": "regle",
+   "question": "Comment dit-on « respectueux de l'environnement » ?",
+   "reponse": "**Environmentally friendly.**"
+  },
+  {
+   "id": "ue6-ch02-056",
+   "theme": "vocab",
+   "type": "regle",
+   "question": "Comment dit-on « participer à une réunion » en anglais ?",
+   "reponse": "**To take part in** a meeting (ou participate in)."
+  },
+  {
+   "id": "ue6-ch02-057",
+   "theme": "vocab",
+   "type": "regle",
+   "question": "Comment dit-on « s'adapter à de nouveaux défis » ?",
+   "reponse": "**To adapt to** new challenges."
+  },
+  {
+   "id": "ue6-ch02-058",
+   "theme": "vocab",
+   "type": "regle",
+   "question": "Que signifie « to attend » ?",
+   "reponse": "**Assister à** (une réunion). Faux ami : « attendre » = to wait for."
+  },
+  {
+   "id": "ue6-ch02-059",
+   "theme": "vocab",
+   "type": "qcm",
+   "question": "« Consommateur » se dit…",
+   "reponse": "**Consumer** = consommateur (utilisateur final). **Customer** = client (celui qui achète).",
+   "choix": [
+    "consumer",
+    "customer",
+    "distributor",
+    "supplier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "ue6-ch02-060",
+   "theme": "vocab",
+   "type": "qcm",
+   "question": "« Les ventes » se dit…",
+   "reponse": "**Sales** (sales are falling).",
+   "choix": [
+    "the sells",
+    "the sales",
+    "the sale",
+    "the solds"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch02-061",
+   "theme": "vocab",
+   "type": "cas",
+   "question": "Translate: « L'équipe RH recrute deux analystes ce trimestre. »",
+   "reponse": "**The HR team is recruiting two analysts this quarter.** Temporaire : present continuous."
+  }
+ ]
+}

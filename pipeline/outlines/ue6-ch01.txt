@@ -1,0 +1,133 @@
+@eyebrow DSCG · UE 6 · Anglais des affaires · Class 1
+@title L'épreuve orale et la méthode
+@lede Ce que le jury attend à l'oral de l'UE 6 : le format (préparation, exposé, entretien), la différence entre la synthèse et le commentaire, les points de langue qui font perdre des points, et l'activité hebdomadaire du news roundup. Rien à calculer : il faut connaître le déroulé et le dire en anglais. Les remarques du jury viennent du rapport 2024 cité en cours.
+@footer Fiche bâtie sur le support de la Class 1 (règles de la classe, news roundup, format de l'épreuve, extraits du rapport du jury 2024) et sur l'arrêté du 4 août 2025. Les exemples sont inventés (entreprises fictives). Les diapositives « Themes 2026 » du cours sont des images : seule la liste des sept champs est reprise ici. L'annexe du programme n'a pas pu être relue en entier : vérifie le format et les thèmes sur le texte officiel avant l'examen (session d'octobre 2027).
+
+== 1 | t1 | epreuve | Le format de l'épreuve
+-- box | L'épreuve en un coup d'œil | Comment se déroule l'oral de l'UE 6 ? | *
+txt: **Épreuve orale** en anglais, sur un **court document écrit en anglais** tiré d'un des thèmes du programme.
+txt: - **Préparation** : **1 heure**, sans autre document que celui du jury.
+txt: - **Passage** : **30 minutes** au plus, en deux temps.
+txt: - **Exposé** : **15 minutes** au plus, en continu.
+txt: - **Entretien** avec le jury : **15 minutes** au plus.
+txt: Niveau visé : **B2**. Le document peut contenir des **chiffres**, des graphiques ou des tableaux.
+fil: Un candidat découvre un article de 400 mots sur la flambée des prix de l'énergie dans l'industrie. Il a 1 h pour préparer, puis 15 min de parole seul, puis 15 min d'échange avec le jury.
+memo[À retenir]: **1 h** de préparation, **30 min** d'oral = **15 + 15**.
+-- tiles
+tile: La finance
+tile: La comptabilité et l'audit
+tile: La gouvernance et la RSE
+tile: Les systèmes d'information et les nouvelles technologies
+tile: Le management, les ressources humaines et la stratégie
+tile: La production
+tile: Le marketing
+memo[Sept champs]: Le sujet est tiré de l'un des **sept** champs. Le jury demande **aucune impasse** : lexique, connaissances et arguments illustrés pour chacun.
+-- box | Les compétences évaluées | Quelles compétences le programme demande-t-il de maîtriser ?
+txt: - **dégager une problématique** à partir du sujet ;
+txt: - **construire un exposé structuré** ;
+txt: - **s'exprimer avec rigueur** en anglais ;
+txt: - **défendre ses positions** avec des arguments ;
+txt: - **mobiliser ses connaissances** avec pertinence ;
+txt: - **intégrer les faits d'actualité** à bon escient.
+memo[Annonce]: Le programme de l'UE 6 est **entièrement rédigé en anglais**.
+
+== 2 | t2 | expose | L'exposé : synthèse puis commentaire
+-- box | Le plan de l'exposé | Quelles étapes doit contenir l'exposé de 15 minutes ? | *
+txt: Dans cet ordre, avec des **transitions** claires :
+txt: - **Introduction** (présenter le document et la problématique de la consigne) ;
+txt: - **Synthèse** du document, qui fait ressortir les **articulations logiques** ;
+txt: - **Commentaire argumenté**, structuré en axes ;
+txt: - **Conclusion**.
+txt: Le jury recommande de **dire en anglais** le passage de la synthèse au commentaire.
+trap[Pénalité forte]: Omettre la **synthèse** : les candidats qui l'ont oubliée ont été **fortement pénalisés**, quel que soit leur niveau d'anglais.
+fil: « I have just summarised the author's argument. Now I would like to move on to my own analysis of the question. »
+-- table | Synthèse ou commentaire ? | Question | Synthèse | Commentaire argumenté
+| Ce que tu fais | Tu **reformules** les arguments de l'auteur et leur enchaînement | Tu **réponds à la problématique** avec tes idées
+| Ton avis | **Aucun** commentaire ni analyse personnelle | Oui : tu **confirmes, développes, illustres, nuances ou contredis** l'auteur
+| Ce que tu mobilises | Le texte seul | Connaissances du programme, **actualité**, expérience professionnelle
+| Forme attendue | Structure **logique** de l'auteur, pas une suite linéaire de passages | **Axes annoncés** au jury, puis respectés
+| Durée | À ne pas expédier | **Au moins 5 minutes**
+trap: Une synthèse qui **juxtapose** des morceaux du texte sans montrer leurs liens est un défaut : reformule, ne récite pas.
+-- box | Les citations | Comment citer le texte dans la synthèse ?
+txt: Reprendre un segment entier n'est admis que sous forme de **citation**, signalée comme telle, avec l'**indication des lignes** concernées.
+txt: Le reste doit être **reformulé** pour que le jury juge ta compréhension.
+ex: « As the author says in lines 12 to 14, "…" ».
+-- table | Les durées à ne pas rater | Durée | Ce que dit le jury
+| Exposé de moins de **10 minutes** | Ne permet généralement pas de montrer toute sa maîtrise
+| Commentaire de moins de **5 minutes** | Trop court : la partie argumentée est insuffisante
+| Exposé complet | **Jusqu'à 15 minutes**, synthèse et commentaire compris
+
+== 3 | t3 | entretien | L'entretien et la communication
+-- box | L'entretien avec le jury | Que fait le jury pendant l'entretien, et que doit faire le candidat ? | *
+txt: Le jury part de ton exposé et du document pour vérifier ta **compréhension**, tes **concepts**, et te faire **préciser ou nuancer**.
+txt: Tu dois **réagir, décrire, reformuler, développer, justifier, expliquer**.
+txt: **Ne répète pas** ton commentaire : pars de lui pour explorer **d'autres aspects**. Des réponses assez **développées et illustrées**.
+trap: Cette partie teste aussi la **compréhension orale** (les questions du jury) et l'**interaction**, pas seulement la parole continue.
+-- box | Le brouillon et la prise de parole | Peut-on lire ses notes pendant l'exposé ?
+txt: **Non** : la prestation exclut la lecture de notes **entièrement rédigées**. Seules l'**introduction**, les **transitions** et la **conclusion** peuvent être rédigées.
+txt: Le brouillon doit être **clair et aéré** : titres de parties surlignés, **un tiret par idée essentielle**, essentiellement non rédigé.
+txt: L'épreuve évalue d'abord la capacité à **communiquer** de façon **intelligible et efficace** un propos **structuré**.
+memo[Entraînement]: Teste ta méthode de brouillon pendant la préparation : elle doit te permettre de **t'extraire** de tes notes pour parler spontanément.
+
+== 4 | t4 | langue | Ce que le jury sanctionne en langue
+-- box | Lexique et prononciation | Quelles attentes sur le vocabulaire et la prononciation ? | *
+txt: - **Glossaire thématique** à construire et à alimenter pour les sept champs ;
+txt: - **prononciation** des termes courants, y compris de l'anglais général : **written, author, journalist, firms, measure, policy** (erreurs inacceptables au niveau B2) ;
+txt: - **chiffres et dates** dits sans erreur ni longue hésitation ;
+txt: - **connecteurs logiques** et mots de liaison, qui structurent le discours.
+-- table | Les huit points faibles de grammaire cités par le jury | Point faible | À travailler
+| 1 | Les **constructions verbales**, surtout les formes **négatives** et **interrogatives**
+| 2 | Les **temps**, et la **référence au passé**
+| 3 | Le **discours indirect**
+| 4 | La **forme passive**
+| 5 | Les **modaux**
+| 6 | L'expression du **but** et de la **cause**
+| 7 | Les **prépositions**
+| 8 | Les **pronoms relatifs**
+memo[Ordre du jury]: Verbes, temps, discours indirect, passif, modaux, but et cause, prépositions, relatifs.
+-- box | Les terminaisons à prononcer | Quelles terminaisons le jury veut-il entendre à l'oral ?
+txt: Les **-s** (singulier et pluriel, 3e personne) et les **-ed** (passé) : les omettre fait perdre le sens, car ils marquent le **nombre** et le **temps**.
+ex: « The firm acquire**d** two rivals » : sans le -ed, le jury ne sait pas si c'est passé.
+txt: Deux priorités à l'oral : prononcer **correctement** les mots courants ; réaliser les terminaisons **-s** et **-ed**.
+
+== 5 | t5 | roundup | Le news roundup hebdomadaire
+-- box | L'activité permanente | En quoi consiste le weekly news roundup, et pourquoi ? | *
+txt: À chaque cours, tu suis l'actualité **business et finance de la semaine** en anglais et tu peux être appelé **au hasard** pour un **résumé de 2 à 3 minutes**.
+txt: Tu prépares **une** actualité de la presse anglophone sur un des champs du programme (gouvernance et RSE, SI et IA, finance, comptabilité et audit, management et RH, production, marketing).
+txt: **Pourquoi** : suivre l'actualité en anglais, travailler le **vocabulaire**, la **prononciation** et la présentation, et s'entraîner à **répondre sans préparation**.
+txt: Ta préparation et tes **questions aux autres** comptent dans la note de participation.
+-- table | Les huit questions du news roundup | Question | Ce que tu expliques
+| WHY | **Pourquoi** tu as choisi cet article
+| WHAT | **Ce qui s'est passé**
+| WHO | **Qui** est concerné
+| WHERE (lieu) | **Où** cela s'est passé
+| WHEN | **Quand** cela s'est produit
+| WHY (enjeu) | **Pourquoi** c'est important
+| WHAT (débat) | Ce qui est **controversé**
+| WHERE (source) | **D'où** viennent tes informations
+memo[Après l'exposé]: Réponds aux **questions de la classe** : c'est un entraînement à l'entretien.
+-- table | Quelle source pour quel thème ? | Thème du DSCG 6 | Sources recommandées
+| Finance | Reuters, BBC, Investopedia
+| Comptabilité et audit | Financial Times, Reuters
+| Gouvernance et RSE | BBC, The Conversation, The Guardian
+| Systèmes d'information et IA | BBC, AP, The Conversation
+| Management et RH | BBC, The Guardian, Business Insider
+| Production et chaînes d'approvisionnement | Reuters, AP, BBC
+| Marketing et publicité | Business Insider, BBC, The Guardian
+trap: **Investopedia** explique des notions financières : c'est une ressource pédagogique, pas une source d'actualité. Pour le niveau B1-B2 : **BBC** (articles courts et clairs) ; **Reuters** pour les fusions, résultats et marchés.
+
+== 6 | t0 | reciter | À réciter
+-- table | L'oral de l'UE 6 | Question | Réponse
+| Type d'épreuve | Orale, en anglais, sur un document en anglais.
+| Durées | 1 h de préparation ; 30 min : exposé 15 min + entretien 15 min.
+| Niveau visé | B2.
+| Étapes de l'exposé | Introduction, synthèse, commentaire argumenté, conclusion.
+| Oubli le plus pénalisé | Omettre la synthèse.
+| Synthèse | Reformuler l'auteur, sans avis personnel, avec ses articulations logiques.
+| Commentaire | Au moins 5 min, axes annoncés, actualité, connaissances.
+| Citation | Sous forme de citation signalée, avec les lignes.
+| Notes | Pas de texte entièrement rédigé, sauf intro, transitions, conclusion.
+| Entretien | Réagir, reformuler, justifier ; ne pas répéter l'exposé.
+| Les sept champs | Finance ; comptabilité et audit ; gouvernance et RSE ; SI et technologies ; management, RH et stratégie ; production ; marketing.
+| Terminaisons | -s et -ed à prononcer.
+| News roundup | 2 à 3 minutes, huit questions, questions de la classe.

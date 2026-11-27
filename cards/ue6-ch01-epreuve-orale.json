@@ -1,0 +1,471 @@
+{
+ "schema": 1,
+ "deck": {
+  "id": "ue6-ch01",
+  "ue": "UE6",
+  "ueTitre": "Anglais des affaires",
+  "chapitre": 1,
+  "titre": "L'épreuve orale et la méthode",
+  "themes": [
+   {
+    "id": "epreuve",
+    "titre": "Le format de l'épreuve",
+    "couleur": "sarcelle",
+    "ordre": 1
+   },
+   {
+    "id": "expose",
+    "titre": "L'exposé : synthèse puis commentaire",
+    "couleur": "bleu",
+    "ordre": 2
+   },
+   {
+    "id": "entretien",
+    "titre": "L'entretien et la communication",
+    "couleur": "violet",
+    "ordre": 3
+   },
+   {
+    "id": "langue",
+    "titre": "Ce que le jury sanctionne en langue",
+    "couleur": "vert",
+    "ordre": 4
+   },
+   {
+    "id": "roundup",
+    "titre": "Le news roundup hebdomadaire",
+    "couleur": "rouge",
+    "ordre": 5
+   }
+  ]
+ },
+ "cards": [
+  {
+   "id": "ue6-ch01-001",
+   "theme": "epreuve",
+   "type": "regle",
+   "question": "Sur quel support se déroule l'oral de l'UE 6 ?",
+   "reponse": "Un **court document écrit en anglais**, tiré d'un des thèmes du programme.\nIl peut contenir des chiffres, graphiques ou tableaux."
+  },
+  {
+   "id": "ue6-ch01-002",
+   "theme": "epreuve",
+   "type": "regle",
+   "question": "Combien de temps dure la préparation de l'oral de l'UE 6, et de quels documents disposes-tu ?",
+   "reponse": "**1 heure**, sans aucun autre document que celui fourni par le jury."
+  },
+  {
+   "id": "ue6-ch01-003",
+   "theme": "epreuve",
+   "type": "qcm",
+   "question": "Comment se répartissent les 30 minutes de l'oral ?",
+   "reponse": "L'exposé dure au plus 15 minutes, l'entretien au plus 15 minutes.",
+   "choix": [
+    "10 min d'exposé, 20 min d'entretien",
+    "15 min d'exposé, 15 min d'entretien",
+    "20 min d'exposé, 10 min d'entretien",
+    "30 min d'exposé, sans entretien"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch01-004",
+   "theme": "epreuve",
+   "type": "regle",
+   "question": "Quel niveau de langue est visé par l'épreuve ?",
+   "reponse": "Le niveau **B2**."
+  },
+  {
+   "id": "ue6-ch01-005",
+   "theme": "epreuve",
+   "type": "regle",
+   "question": "Quels sont les sept champs thématiques dont le sujet peut être tiré ?",
+   "reponse": "Finance ; comptabilité et audit ; gouvernance et RSE ; systèmes d'information et nouvelles technologies.\nManagement, RH et stratégie ; production ; marketing."
+  },
+  {
+   "id": "ue6-ch01-006",
+   "theme": "epreuve",
+   "type": "qcm",
+   "question": "Lequel de ces sujets n'est PAS l'un des sept champs du programme de l'UE 6 ?",
+   "reponse": "Le droit des sociétés n'est pas un champ de l'UE 6. Les sept champs sont : finance, comptabilité et audit, gouvernance et RSE, SI et technologies, management/RH/stratégie, production, marketing.",
+   "choix": [
+    "La finance",
+    "Le marketing",
+    "Le droit des sociétés",
+    "La production"
+   ],
+   "bonne": 2
+  },
+  {
+   "id": "ue6-ch01-007",
+   "theme": "epreuve",
+   "type": "regle",
+   "question": "Quelle compétence du programme concerne l'actualité ?",
+   "reponse": "**Intégrer à bon escient** dans le discours les **faits d'actualité**."
+  },
+  {
+   "id": "ue6-ch01-008",
+   "theme": "epreuve",
+   "type": "regle",
+   "question": "Quelle compétence du programme consiste à partir du sujet donné pour cadrer l'exposé ?",
+   "reponse": "**Dégager une problématique** à partir d'un sujet donné."
+  },
+  {
+   "id": "ue6-ch01-009",
+   "theme": "epreuve",
+   "type": "regle",
+   "question": "Que doit faire le candidat à propos des champs du programme, selon le jury ?",
+   "reponse": "**Aucune impasse** : disposer du lexique, de connaissances et d'arguments illustrés pour chacun des sept champs."
+  },
+  {
+   "id": "ue6-ch01-010",
+   "theme": "epreuve",
+   "type": "cas",
+   "question": "A candidate has revised finance, marketing and HR very well but skipped production because \"it never comes up\". What does the jury advise?",
+   "reponse": "Never skip a field. The jury expects specific vocabulary, enough knowledge and illustrated arguments for **each of the seven fields**, to understand any document and analyse it with the given problem."
+  },
+  {
+   "id": "ue6-ch01-011",
+   "theme": "epreuve",
+   "type": "memo",
+   "question": "Comment retenir les durées de l'oral de l'UE 6 ?",
+   "reponse": "**1 h** de préparation, puis **30 min** = **15** d'exposé + **15** d'entretien."
+  },
+  {
+   "id": "ue6-ch01-012",
+   "theme": "expose",
+   "type": "regle",
+   "question": "Quelles sont les étapes de l'exposé de 15 minutes, dans l'ordre ?",
+   "reponse": "Introduction ; **synthèse** du document ; **commentaire argumenté** ; conclusion.\nAvec des transitions entre les parties."
+  },
+  {
+   "id": "ue6-ch01-013",
+   "theme": "expose",
+   "type": "regle",
+   "question": "Quelle erreur est la plus lourdement sanctionnée dans l'exposé, quel que soit le niveau d'anglais ?",
+   "reponse": "**Omettre la synthèse** du document support."
+  },
+  {
+   "id": "ue6-ch01-014",
+   "theme": "expose",
+   "type": "regle",
+   "question": "Que fait-on dans la synthèse du document ?",
+   "reponse": "On **reformule les arguments de l'auteur** en faisant ressortir leur **articulation logique**, **sans avis personnel**."
+  },
+  {
+   "id": "ue6-ch01-015",
+   "theme": "expose",
+   "type": "regle",
+   "question": "Que fait-on dans le commentaire argumenté ?",
+   "reponse": "On répond à la **problématique** de la consigne, par **axes annoncés** au jury, avec connaissances du programme et **actualité**."
+  },
+  {
+   "id": "ue6-ch01-016",
+   "theme": "expose",
+   "type": "qcm",
+   "question": "Dans la synthèse, quel défaut le jury cite-t-il ?",
+   "reponse": "Une présentation **linéaire** juxtapose des passages du texte sans montrer leur articulation : il faut reformuler et relier les arguments.",
+   "choix": [
+    "Reformuler les arguments de l'auteur",
+    "Juxtaposer des éléments du texte sans leurs liens",
+    "Faire ressortir la logique de l'auteur",
+    "Citer une ligne en l'indiquant"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch01-017",
+   "theme": "expose",
+   "type": "regle",
+   "question": "Comment peut-on reprendre un segment entier du texte dans la synthèse ?",
+   "reponse": "Uniquement sous forme de **citation**, clairement indiquée, avec les **lignes** concernées."
+  },
+  {
+   "id": "ue6-ch01-018",
+   "theme": "expose",
+   "type": "regle",
+   "question": "Comment les candidats peuvent-ils apporter une valeur ajoutée au texte dans le commentaire ?",
+   "reponse": "En **confirmant, développant, illustrant, nuançant ou contredisant** l'auteur, avec leurs connaissances, l'actualité ou leur expérience professionnelle."
+  },
+  {
+   "id": "ue6-ch01-019",
+   "theme": "expose",
+   "type": "regle",
+   "question": "Que recommande le jury pour passer de la synthèse au commentaire ?",
+   "reponse": "**Indiquer clairement, en anglais,** le passage de la synthèse à l'argumentation."
+  },
+  {
+   "id": "ue6-ch01-020",
+   "theme": "expose",
+   "type": "qcm",
+   "question": "Un exposé qui dure moins de 10 minutes…",
+   "reponse": "Il ne permet généralement pas d'illustrer toute sa maîtrise ; la synthèse est souvent trop rapide ou le commentaire trop court.",
+   "choix": [
+    "est apprécié pour sa concision",
+    "ne permet généralement pas de montrer toute sa maîtrise",
+    "est obligatoire",
+    "remplace l'entretien"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch01-021",
+   "theme": "expose",
+   "type": "regle",
+   "question": "Quelle durée minimale du commentaire argumenté le jury juge-t-il nécessaire ?",
+   "reponse": "Au moins **5 minutes** : en dessous, le commentaire est insuffisant."
+  },
+  {
+   "id": "ue6-ch01-022",
+   "theme": "expose",
+   "type": "cas",
+   "question": "Marta spends 11 minutes summarising the text, adds her opinions on each paragraph, then concludes in 2 minutes. What are the problems?",
+   "reponse": "Her **synthesis** contains personal comments, which belong to the commentary. Her **commentary** is missing, so she is far below the 5 minutes expected. She should summarise without opinions, then say \"Now I turn to my own analysis\" and develop axes."
+  },
+  {
+   "id": "ue6-ch01-023",
+   "theme": "expose",
+   "type": "cas",
+   "question": "Karim reads three whole sentences from the text in his summary without saying so. What should he have done?",
+   "reponse": "Use them only as **quotations**, clearly flagged, with the **line numbers**, and **reformulate** the rest so the jury can judge his understanding."
+  },
+  {
+   "id": "ue6-ch01-024",
+   "theme": "expose",
+   "type": "cas",
+   "question": "Which phrase best marks the shift from summary to commentary? (a) \"The author says that…\" (b) \"I have just summarised the text; now I would like to give my own analysis.\"",
+   "reponse": "(b). The jury recommends **announcing in English** the move from the summary to the argued commentary."
+  },
+  {
+   "id": "ue6-ch01-025",
+   "theme": "expose",
+   "type": "memo",
+   "question": "Quel plan en quatre temps pour l'exposé ?",
+   "reponse": "Intro → **synthèse** (sans avis) → **commentaire** (axes annoncés, actualité) → conclusion."
+  },
+  {
+   "id": "ue6-ch01-026",
+   "theme": "entretien",
+   "type": "regle",
+   "question": "À quoi sert l'entretien avec le jury ?",
+   "reponse": "Vérifier ta **compréhension** du texte et ta maîtrise des **concepts**, te faire **préciser et nuancer**, ou aborder **d'autres aspects** de la problématique."
+  },
+  {
+   "id": "ue6-ch01-027",
+   "theme": "entretien",
+   "type": "regle",
+   "question": "Que doit faire le candidat pendant l'entretien ?",
+   "reponse": "**Réagir, décrire, reformuler, développer, justifier, expliquer**, avec des réponses assez développées et illustrées."
+  },
+  {
+   "id": "ue6-ch01-028",
+   "theme": "entretien",
+   "type": "regle",
+   "question": "Que doit éviter le candidat dans ses réponses à l'entretien ?",
+   "reponse": "**Reprendre ce qu'il a déjà dit** dans son commentaire : il doit en partir pour explorer d'autres aspects."
+  },
+  {
+   "id": "ue6-ch01-029",
+   "theme": "entretien",
+   "type": "qcm",
+   "question": "Quelle compétence l'entretien met-il en jeu en plus de l'expression orale ?",
+   "reponse": "L'entretien met en jeu la **compréhension orale** (questions du jury) et la production orale **en interaction**.",
+   "choix": [
+    "La traduction écrite",
+    "La compréhension orale",
+    "La rédaction de notes",
+    "La lecture à voix haute"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch01-030",
+   "theme": "entretien",
+   "type": "regle",
+   "question": "Peut-on lire un exposé entièrement rédigé ?",
+   "reponse": "**Non** : seuls l'introduction, les transitions et la conclusion peuvent être rédigées."
+  },
+  {
+   "id": "ue6-ch01-031",
+   "theme": "entretien",
+   "type": "regle",
+   "question": "À quoi doit ressembler le brouillon de préparation ?",
+   "reponse": "**Clair et aéré** : titres de parties surlignés, un tiret par idée essentielle, essentiellement non rédigé."
+  },
+  {
+   "id": "ue6-ch01-032",
+   "theme": "entretien",
+   "type": "cas",
+   "question": "The jury asks: \"You said CSR can improve a firm's image. Could you give an example?\" The candidate answers: \"As I said before, CSR improves image.\" What is wrong?",
+   "reponse": "He **repeats** his commentary. He should start from it and **illustrate** with a precise example, ideally from the news, to feed the discussion."
+  },
+  {
+   "id": "ue6-ch01-033",
+   "theme": "entretien",
+   "type": "memo",
+   "question": "Quelle priorité pour juger l'oral de l'UE 6 ?",
+   "reponse": "Communiquer de façon **intelligible et efficace** un propos **structuré**."
+  },
+  {
+   "id": "ue6-ch01-034",
+   "theme": "langue",
+   "type": "regle",
+   "question": "Que recommande le jury pour le vocabulaire ?",
+   "reponse": "Se constituer un **glossaire technique thématique** et l'alimenter régulièrement."
+  },
+  {
+   "id": "ue6-ch01-035",
+   "theme": "langue",
+   "type": "regle",
+   "question": "Citez des mots courants dont la prononciation est jugée inacceptable si elle est fausse au niveau B2.",
+   "reponse": "written, author, journalist, firms, measure, policy."
+  },
+  {
+   "id": "ue6-ch01-036",
+   "theme": "langue",
+   "type": "regle",
+   "question": "Que dit le jury sur les chiffres et les dates à l'oral ?",
+   "reponse": "Ils doivent être maîtrisés : **pas d'erreur ni de longue hésitation**. Il faut s'entraîner avec des documents authentiques."
+  },
+  {
+   "id": "ue6-ch01-037",
+   "theme": "langue",
+   "type": "regle",
+   "question": "Pourquoi le jury insiste-t-il sur les connecteurs logiques ?",
+   "reponse": "Ils **structurent le discours** et facilitent les échanges avec le jury."
+  },
+  {
+   "id": "ue6-ch01-038",
+   "theme": "langue",
+   "type": "regle",
+   "question": "Quels sont les huit points de grammaire faibles cités par le jury ?",
+   "reponse": "Constructions verbales (négation, interrogation) ; temps et référence au passé ; discours indirect ; passif ;\nmodaux ; but et cause ; prépositions ; pronoms relatifs."
+  },
+  {
+   "id": "ue6-ch01-039",
+   "theme": "langue",
+   "type": "regle",
+   "question": "Quelles terminaisons grammaticales le jury veut-il entendre à l'oral ?",
+   "reponse": "Les **-s** et les **-ed** : ils marquent le singulier/pluriel et le repérage temporel."
+  },
+  {
+   "id": "ue6-ch01-040",
+   "theme": "langue",
+   "type": "qcm",
+   "question": "Quel point n'est PAS cité parmi les faiblesses récurrentes de grammaire ?",
+   "reponse": "Le jury cite : constructions verbales, temps, discours indirect, passif, modaux, but et cause, prépositions, pronoms relatifs. Les comparatifs n'en font pas partie.",
+   "choix": [
+    "Le discours indirect",
+    "La forme passive",
+    "Les comparatifs",
+    "Les pronoms relatifs"
+   ],
+   "bonne": 2
+  },
+  {
+   "id": "ue6-ch01-041",
+   "theme": "langue",
+   "type": "cas",
+   "question": "A candidate says: \"Last year the company *acquire* two rivals.\" What is the problem for the jury?",
+   "reponse": "The **-ed** is missing: the listener cannot tell it is the **past**. The jury wants the endings **-s** and **-ed** actually pronounced."
+  },
+  {
+   "id": "ue6-ch01-042",
+   "theme": "langue",
+   "type": "memo",
+   "question": "Quel ordre pour retenir les huit points de grammaire du jury ?",
+   "reponse": "Verbes, temps, discours indirect, passif, modaux, but/cause, prépositions, relatifs."
+  },
+  {
+   "id": "ue6-ch01-043",
+   "theme": "roundup",
+   "type": "regle",
+   "question": "Combien de temps dure un news roundup, et que résume-t-on ?",
+   "reponse": "**2 à 3 minutes** : une actualité business ou finance de la semaine, en anglais."
+  },
+  {
+   "id": "ue6-ch01-044",
+   "theme": "roundup",
+   "type": "regle",
+   "question": "À quoi sert le weekly news roundup ?",
+   "reponse": "Suivre l'actualité en anglais, travailler **vocabulaire, prononciation, présentation**, et s'entraîner à **répondre spontanément**."
+  },
+  {
+   "id": "ue6-ch01-045",
+   "theme": "roundup",
+   "type": "regle",
+   "question": "Quelles questions la présentation d'un news roundup doit-elle couvrir ?",
+   "reponse": "WHY chosen, WHAT happened, WHO, WHERE, WHEN, WHY it matters, WHAT is controversial, WHERE the information comes from."
+  },
+  {
+   "id": "ue6-ch01-046",
+   "theme": "roundup",
+   "type": "regle",
+   "question": "Que fait-on après son news roundup, et pourquoi est-ce important ?",
+   "reponse": "On **répond aux questions de la classe** : cela entraîne à répondre sans préparation."
+  },
+  {
+   "id": "ue6-ch01-047",
+   "theme": "roundup",
+   "type": "qcm",
+   "question": "Quelle source convient le mieux aux articles courts sur les fusions, résultats et marchés financiers ?",
+   "reponse": "Reuters : reportage concis et factuel, excellent pour fusions-acquisitions, résultats, banque et marchés.",
+   "choix": [
+    "Investopedia",
+    "Reuters",
+    "VOA Learning English",
+    "The Conversation"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch01-048",
+   "theme": "roundup",
+   "type": "qcm",
+   "question": "Quelle source est avant tout pédagogique, plutôt qu'une source d'actualité ?",
+   "reponse": "Investopedia explique des notions de finance, comptabilité et investissement : c'est une ressource éducative.",
+   "choix": [
+    "Reuters",
+    "Associated Press",
+    "Investopedia",
+    "The Guardian"
+   ],
+   "bonne": 2
+  },
+  {
+   "id": "ue6-ch01-049",
+   "theme": "roundup",
+   "type": "regle",
+   "question": "Quelles sources sont recommandées pour la gouvernance et la RSE ?",
+   "reponse": "BBC, The Conversation, The Guardian."
+  },
+  {
+   "id": "ue6-ch01-050",
+   "theme": "roundup",
+   "type": "qcm",
+   "question": "Pour un thème de comptabilité et d'audit, quelles sources le cours recommande-t-il ?",
+   "reponse": "Financial Times et Reuters.",
+   "choix": [
+    "Business Insider et The Guardian",
+    "Financial Times et Reuters",
+    "AP et The Conversation",
+    "BBC Learning English"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch01-051",
+   "theme": "roundup",
+   "type": "cas",
+   "question": "Léa has to present a news story for the next class. She picks a long academic essay and cannot explain who is involved or why it matters. What should she do?",
+   "reponse": "Choose a **short news article** (BBC, Reuters, AP) and prepare the questions: WHY chosen, WHAT, WHO, WHERE, WHEN, WHY it matters, WHAT is controversial, WHERE the source is."
+  },
+  {
+   "id": "ue6-ch01-052",
+   "theme": "roundup",
+   "type": "memo",
+   "question": "Quel moyen de retenir les questions du news roundup ?",
+   "reponse": "Les cinq W (**Why, What, Who, Where, When**) + l'**enjeu**, la **controverse** et la **source**."
+  }
+ ]
+}
