@@ -73,3 +73,4 @@ Automatique pour l'UE 1 : déposer le PDF du cours dans `Mon Drive > DSCG > UE 1
 - Ajouter une vérification quand c'est possible (autre méthode, total, équilibre débit/crédit).
 - Signaler par « Attention » les points discutables, et indiquer quand un corrigé n'a pas été validé par le prof.
 - Les corrigés restent dans le Drive privé : jamais leur contenu dans ce dépôt public.
+- Presentation obligatoire : suivre docs/MODELE-CORRIGE.md.
