@@ -1,0 +1,329 @@
+{
+ "schema": 1,
+ "deck": {
+  "id": "ue6-ch07",
+  "ue": "UE6",
+  "ueTitre": "Anglais des affaires",
+  "chapitre": 7,
+  "titre": "The Great Flattening : la disparition des cadres intermédiaires",
+  "themes": [
+   {
+    "id": "definition",
+    "titre": "Qu'est-ce que « The Great Flattening » ?",
+    "couleur": "sarcelle",
+    "ordre": 1
+   },
+   {
+    "id": "causes",
+    "titre": "Pourquoi cette tendance, et pourquoi maintenant ?",
+    "couleur": "bleu",
+    "ordre": 2
+   },
+   {
+    "id": "sujet",
+    "titre": "La question d'examen et la méthode",
+    "couleur": "violet",
+    "ordre": 3
+   }
+  ]
+ },
+ "cards": [
+  {
+   "id": "ue6-ch07-001",
+   "theme": "definition",
+   "type": "regle",
+   "question": "Que désigne « The Great Flattening » ?",
+   "reponse": "Une tendance : des entreprises **suppriment certains postes d'encadrement intermédiaire** pour devenir plus simples et plus rapides.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch07-002",
+   "theme": "definition",
+   "type": "regle",
+   "question": "Pourquoi les entreprises pensent-elles que moins de managers est une bonne chose ?",
+   "reponse": "Ils permettraient de **décider plus vite** et d'**économiser de l'argent**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch07-003",
+   "theme": "definition",
+   "type": "regle",
+   "question": "Quel est l'objectif du « flattening » selon le cours ?",
+   "reponse": "Rendre les entreprises plus **flexibles** et plus **efficaces**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch07-004",
+   "theme": "definition",
+   "type": "regle",
+   "question": "Les résultats de la « Great Flattening » sont-ils toujours positifs ?",
+   "reponse": "**Non** : « the results are not always positive ». Prévois le **pour** et le **contre**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch07-005",
+   "theme": "definition",
+   "type": "regle",
+   "question": "Que signifie « middle management » ?",
+   "reponse": "L'**encadrement intermédiaire**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch07-006",
+   "theme": "definition",
+   "type": "regle",
+   "question": "Comment dit-on « supprimer des postes » en anglais ?",
+   "reponse": "**to remove jobs** : Companies remove some management jobs.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch07-007",
+   "theme": "definition",
+   "type": "regle",
+   "question": "Que signifie « levels of authority » ?",
+   "reponse": "Les **niveaux hiérarchiques**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch07-008",
+   "theme": "definition",
+   "type": "qcm",
+   "question": "Quel est le sens de « middle management jobs » ?",
+   "reponse": "**Postes d'encadrement intermédiaire.**",
+   "source": "",
+   "choix": [
+    "postes de direction générale",
+    "postes d'encadrement intermédiaire",
+    "postes d'ouvriers",
+    "postes d'actionnaires"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch07-009",
+   "theme": "definition",
+   "type": "qcm",
+   "question": "Que fait une entreprise qui pratique le « flattening » ?",
+   "reponse": "Elle **supprime** certains postes d'encadrement intermédiaire.",
+   "source": "",
+   "choix": [
+    "Elle ajoute des niveaux hiérarchiques",
+    "Elle supprime des niveaux de management",
+    "Elle supprime tous ses salariés",
+    "Elle augmente les salaires"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch07-010",
+   "theme": "definition",
+   "type": "cas",
+   "question": "Traduis : « Certaines entreprises suppriment des postes de managers. »",
+   "reponse": "**Some companies remove management jobs.**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch07-011",
+   "theme": "definition",
+   "type": "memo",
+   "question": "Comment résumer « The Great Flattening » en une phrase ?",
+   "reponse": "Des entreprises **suppriment des cadres intermédiaires** pour être plus rapides et moins chères, mais **les résultats ne sont pas toujours positifs**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch07-012",
+   "theme": "causes",
+   "type": "regle",
+   "question": "Quelle est la première cause de la « Great Flattening » ?",
+   "reponse": "Les entreprises veulent **réduire leurs coûts** parce que les **profits sont sous pression**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch07-013",
+   "theme": "causes",
+   "type": "regle",
+   "question": "Quel rôle jouent l'IA et l'automatisation dans cette tendance ?",
+   "reponse": "Elles peuvent désormais effectuer **certaines tâches de gestion**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch07-014",
+   "theme": "causes",
+   "type": "regle",
+   "question": "Que préfèrent beaucoup de jeunes salariés, notamment la Gen Z ?",
+   "reponse": "Des lieux de travail avec **moins de niveaux d'autorité**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch07-015",
+   "theme": "causes",
+   "type": "regle",
+   "question": "Que pensent certains dirigeants des managers ?",
+   "reponse": "**Trop de managers ralentissent le travail.**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch07-016",
+   "theme": "causes",
+   "type": "regle",
+   "question": "Comment dit-on « les profits sont sous pression » ?",
+   "reponse": "**profits are under pressure**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch07-017",
+   "theme": "causes",
+   "type": "regle",
+   "question": "Comment dit-on « ralentir » en anglais ?",
+   "reponse": "**to slow down** : Too many managers slow down work.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch07-018",
+   "theme": "causes",
+   "type": "qcm",
+   "question": "Laquelle de ces propositions N'EST PAS une cause citée par le cours ?",
+   "reponse": "Les profits sont **sous pression** : ce n'est pas une hausse des profits.",
+   "source": "",
+   "choix": [
+    "Réduction des coûts",
+    "IA et automatisation",
+    "Préférence des jeunes pour moins de hiérarchie",
+    "Augmentation des profits"
+   ],
+   "bonne": 3
+  },
+  {
+   "id": "ue6-ch07-019",
+   "theme": "causes",
+   "type": "qcm",
+   "question": "Quelle cause est liée aux technologies ?",
+   "reponse": "**AI and automation** peuvent faire certaines tâches de gestion.",
+   "source": "",
+   "choix": [
+    "Gen Z",
+    "AI and automation",
+    "profits under pressure",
+    "slow managers"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch07-020",
+   "theme": "causes",
+   "type": "qcm",
+   "question": "Quelle phrase est correcte sur les managers qui ralentissent le travail ?",
+   "reponse": "managers est pluriel : **slow down**.",
+   "source": "",
+   "choix": [
+    "Too many managers slows down work",
+    "Too many managers slow down work",
+    "Too many manager slow down work",
+    "Too many managers slowing down work"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch07-021",
+   "theme": "causes",
+   "type": "cas",
+   "question": "Traduis : « Les profits sont sous pression. »",
+   "reponse": "**Profits are under pressure.**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch07-022",
+   "theme": "causes",
+   "type": "cas",
+   "question": "Traduis : « L'objectif est de rendre les entreprises plus flexibles et plus efficaces. »",
+   "reponse": "**The goal is to make companies more flexible and efficient.**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch07-023",
+   "theme": "causes",
+   "type": "memo",
+   "question": "Comment retenir les quatre causes ?",
+   "reponse": "**Coûts**, **IA**, **Gen Z**, **lenteur** : costs, AI, Gen Z, slow managers.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch07-024",
+   "theme": "sujet",
+   "type": "regle",
+   "question": "Que signifie « To what extent » dans un sujet d'examen ?",
+   "reponse": "« Jusqu'à quel point ? » : on attend une réponse **nuancée**, pas un oui ou non.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch07-025",
+   "theme": "sujet",
+   "type": "regle",
+   "question": "Quelle est la question d'examen de la Class 7 ?",
+   "reponse": "« **To what extent is the manager's role essential to the success of a company whatever its structure ?** »",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch07-026",
+   "theme": "sujet",
+   "type": "regle",
+   "question": "Que signifie « whatever its structure » dans le sujet ?",
+   "reponse": "**Quelle que soit sa structure** : même plate ou allégée.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch07-027",
+   "theme": "sujet",
+   "type": "regle",
+   "question": "Comment commencer le commentaire après la synthèse ?",
+   "reponse": "En signalant clairement en anglais le passage, par exemple I would now like to comment on... (phrase ajoutée).",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch07-028",
+   "theme": "sujet",
+   "type": "qcm",
+   "question": "Que faut-il éviter dans la synthèse de l'article ?",
+   "reponse": "La synthèse ne contient **aucun avis personnel** : il relève du commentaire.",
+   "source": "",
+   "choix": [
+    "Reformuler",
+    "Citer avec indication des lignes",
+    "Donner son avis personnel",
+    "Structurer logiquement"
+   ],
+   "bonne": 2
+  },
+  {
+   "id": "ue6-ch07-029",
+   "theme": "sujet",
+   "type": "qcm",
+   "question": "Que signifie « the manager's role is essential » ?",
+   "reponse": "**Essential** = essentiel.",
+   "source": "",
+   "choix": [
+    "le rôle du manager est essentiel",
+    "le rôle du manager est rare",
+    "le rôle du manager est facultatif",
+    "le rôle du manager est supprimé"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "ue6-ch07-030",
+   "theme": "sujet",
+   "type": "cas",
+   "question": "Traduis : « Dans quelle mesure le rôle du manager est-il essentiel ? »",
+   "reponse": "**To what extent is the manager's role essential ?**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch07-031",
+   "theme": "sujet",
+   "type": "memo",
+   "question": "Quel plan pour l'exposé sur la Great Flattening ?",
+   "reponse": "**Synthèse** de l'article, puis **commentaire** en deux axes (ce que les managers apportent ; ce que la structure plate change et ses limites), avec **actualité** et **exemples**. (piste à compléter avec l'article)",
+   "source": ""
+  }
+ ]
+}

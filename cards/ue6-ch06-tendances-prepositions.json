@@ -1,0 +1,793 @@
+{
+ "schema": 1,
+ "deck": {
+  "id": "ue6-ch06",
+  "ue": "UE6",
+  "ueTitre": "Anglais des affaires",
+  "chapitre": 6,
+  "titre": "Décrire des tendances : verbes, noms et prépositions",
+  "themes": [
+   {
+    "id": "verbes",
+    "titre": "Les verbes de tendance",
+    "couleur": "sarcelle",
+    "ordre": 1
+   },
+   {
+    "id": "noms",
+    "titre": "Verbes et noms",
+    "couleur": "bleu",
+    "ordre": 2
+   },
+   {
+    "id": "prepositions",
+    "titre": "Les prépositions des chiffres",
+    "couleur": "violet",
+    "ordre": 3
+   },
+   {
+    "id": "periodes",
+    "titre": "Périodes et comparaisons",
+    "couleur": "vert",
+    "ordre": 4
+   },
+   {
+    "id": "chiffres",
+    "titre": "Dire les chiffres",
+    "couleur": "rouge",
+    "ordre": 5
+   }
+  ]
+ },
+ "cards": [
+  {
+   "id": "ue6-ch06-001",
+   "theme": "verbes",
+   "type": "regle",
+   "question": "Que signifie « to rocket » pour un chiffre ?",
+   "reponse": "**Monter en flèche** (hausse très forte).",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-002",
+   "theme": "verbes",
+   "type": "regle",
+   "question": "Que signifie « to plummet » ?",
+   "reponse": "**Chuter** (baisse brutale).",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-003",
+   "theme": "verbes",
+   "type": "regle",
+   "question": "Que signifie « to level off » ?",
+   "reponse": "**Se stabiliser**, cesser de monter ou de baisser.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-004",
+   "theme": "verbes",
+   "type": "regle",
+   "question": "Que signifie « to fluctuate » ?",
+   "reponse": "**Fluctuer**, varier tantôt à la hausse, tantôt à la baisse.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-005",
+   "theme": "verbes",
+   "type": "regle",
+   "question": "Que signifie « to peak » ?",
+   "reponse": "**Atteindre un sommet**, un maximum.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-006",
+   "theme": "verbes",
+   "type": "regle",
+   "question": "Que signifie « to recover » ?",
+   "reponse": "**Se redresser**, remonter après une baisse.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-007",
+   "theme": "verbes",
+   "type": "regle",
+   "question": "Que signifie « to halve » ?",
+   "reponse": "**Diviser par deux**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-008",
+   "theme": "verbes",
+   "type": "regle",
+   "question": "Que signifie « to triple » ?",
+   "reponse": "**Tripler**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-009",
+   "theme": "verbes",
+   "type": "regle",
+   "question": "Comment dit-on « diminuer, baisser » avec deux verbes courants ?",
+   "reponse": "**to fall**, **to drop**, **to decrease**, **to decline**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-010",
+   "theme": "verbes",
+   "type": "regle",
+   "question": "Comment dit-on « augmenter » avec deux verbes courants ?",
+   "reponse": "**to increase**, **to rise**, **to jump**, **to gain**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-011",
+   "theme": "verbes",
+   "type": "qcm",
+   "question": "Quel verbe exprime une chute brutale ?",
+   "reponse": "**to plummet** = chuter.",
+   "source": "",
+   "choix": [
+    "to level off",
+    "to plummet",
+    "to improve",
+    "to peak"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch06-012",
+   "theme": "verbes",
+   "type": "qcm",
+   "question": "Quel verbe exprime une stabilisation ?",
+   "reponse": "**to level off** = se stabiliser.",
+   "source": "",
+   "choix": [
+    "to level off",
+    "to rocket",
+    "to halve",
+    "to triple"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "ue6-ch06-013",
+   "theme": "verbes",
+   "type": "qcm",
+   "question": "Quel verbe signifie « diviser par deux » ?",
+   "reponse": "**to halve**.",
+   "source": "",
+   "choix": [
+    "to double",
+    "to triple",
+    "to halve",
+    "to peak"
+   ],
+   "bonne": 2
+  },
+  {
+   "id": "ue6-ch06-014",
+   "theme": "verbes",
+   "type": "qcm",
+   "question": "Quel verbe n'a PAS d'objet : « Sales ___ by 10 % » ?",
+   "reponse": "**rose** (rise, rose, risen) n'a pas d'objet : Sales rose by 10 %.",
+   "source": "",
+   "choix": [
+    "raised",
+    "rose",
+    "rised",
+    "raising"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch06-015",
+   "theme": "verbes",
+   "type": "qcm",
+   "question": "Quel verbe a un objet : « We ___ our prices by 5 % » ?",
+   "reponse": "**raised** (raise, régulier) : We raised our prices.",
+   "source": "",
+   "choix": [
+    "rose",
+    "raised",
+    "risen",
+    "rising"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch06-016",
+   "theme": "verbes",
+   "type": "cas",
+   "question": "Complète : « Orders ___ (tripler) from 100 to 300. »",
+   "reponse": "**tripled** (Orders tripled from 100 to 300.)",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-017",
+   "theme": "verbes",
+   "type": "cas",
+   "question": "Complète : « Defects ___ (diviser par deux) from 200 to 100. »",
+   "reponse": "**halved**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-018",
+   "theme": "verbes",
+   "type": "cas",
+   "question": "Traduis : « Les ventes ont chuté en mars. »",
+   "reponse": "**Sales plummeted in March.** (phrase ajoutée)",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-019",
+   "theme": "verbes",
+   "type": "cas",
+   "question": "Traduis : « Les ventes ont baissé de 10 % en 2025. »",
+   "reponse": "**Sales fell by 10 % in 2025.**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-020",
+   "theme": "verbes",
+   "type": "memo",
+   "question": "Comment classer les verbes de tendance ?",
+   "reponse": "**Hausse** (increase, rise, jump, rocket), **baisse** (fall, drop, plummet), **stable** (level off), **sommet** (peak), **variation** (fluctuate), **rebond** (recover).",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-021",
+   "theme": "verbes",
+   "type": "memo",
+   "question": "Quelle différence entre « rise » et « raise » ?",
+   "reponse": "**rise** : sans objet, irrégulier (rose, risen). **raise** : avec objet (raised).",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-022",
+   "theme": "noms",
+   "type": "regle",
+   "question": "Quel est le nom de « to improve » ?",
+   "reponse": "**an improvement**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-023",
+   "theme": "noms",
+   "type": "regle",
+   "question": "Quel est le nom de « to recover » ?",
+   "reponse": "**a recovery**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-024",
+   "theme": "noms",
+   "type": "regle",
+   "question": "Quel est le nom de « to fluctuate » ?",
+   "reponse": "**a fluctuation**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-025",
+   "theme": "noms",
+   "type": "regle",
+   "question": "Quel est le nom de « to rise » ?",
+   "reponse": "**a rise** (a rise in prices).",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-026",
+   "theme": "noms",
+   "type": "regle",
+   "question": "Quel est le nom de « to increase » ? Où est l'accent ?",
+   "reponse": "**an increase**, accent sur la **1ʳᵉ syllabe** (ÍNcrease). Le verbe : inCRÉASE.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-027",
+   "theme": "noms",
+   "type": "regle",
+   "question": "Quel est le nom de « to peak » ?",
+   "reponse": "**a peak**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-028",
+   "theme": "noms",
+   "type": "regle",
+   "question": "Quel est le nom de « to fall » ?",
+   "reponse": "**a fall** (a fall in profits).",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-029",
+   "theme": "noms",
+   "type": "regle",
+   "question": "Pour quels verbes de tendance n'existe-t-il pas de nom courant ?",
+   "reponse": "**rocket, plummet, double, triple, halve**. **Level off** donne a levelling off (britannique).",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-030",
+   "theme": "noms",
+   "type": "qcm",
+   "question": "Quelle préposition : « There was an increase ___ sales. »",
+   "reponse": "**in** : le domaine qui change.",
+   "source": "",
+   "choix": [
+    "of",
+    "in",
+    "by",
+    "to"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch06-031",
+   "theme": "noms",
+   "type": "qcm",
+   "question": "Quelle préposition : « There was an increase ___ 10 %. »",
+   "reponse": "**of** : l'ampleur.",
+   "source": "",
+   "choix": [
+    "in",
+    "of",
+    "by",
+    "to"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch06-032",
+   "theme": "noms",
+   "type": "qcm",
+   "question": "Quelle phrase est correcte ?",
+   "reponse": "Verbe + **by** : Costs fell by 5 %.",
+   "source": "",
+   "choix": [
+    "Costs fell of 5 %",
+    "Costs fell by 5 %",
+    "Costs fell in 5 %",
+    "Costs fell on 5 %"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch06-033",
+   "theme": "noms",
+   "type": "qcm",
+   "question": "Lequel est un nom correct ?",
+   "reponse": "**an improvement**.",
+   "source": "",
+   "choix": [
+    "an improve",
+    "an improvement",
+    "an improved",
+    "an improving"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch06-034",
+   "theme": "noms",
+   "type": "cas",
+   "question": "Complète : « There was a decrease ___ production. »",
+   "reponse": "**in** (a decrease in production)",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-035",
+   "theme": "noms",
+   "type": "cas",
+   "question": "Complète : « A reduction ___ €5,000. »",
+   "reponse": "**of** (a reduction of €5,000)",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-036",
+   "theme": "noms",
+   "type": "memo",
+   "question": "Comment choisir entre « in » et « of » après un nom de tendance ?",
+   "reponse": "**in** = quoi (le domaine : sales). **of** = combien (l'ampleur : 10 %).",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-037",
+   "theme": "prepositions",
+   "type": "regle",
+   "question": "Quelle préposition indique de combien un chiffre a changé ?",
+   "reponse": "**by** : Sales increased by 10 %.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-038",
+   "theme": "prepositions",
+   "type": "regle",
+   "question": "Quelle préposition indique le chiffre atteint ?",
+   "reponse": "**to** : Sales increased to €1 million.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-039",
+   "theme": "prepositions",
+   "type": "regle",
+   "question": "Quelle préposition indique le chiffre de départ ?",
+   "reponse": "**from** : Sales increased from €800,000 to €1 million.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-040",
+   "theme": "prepositions",
+   "type": "regle",
+   "question": "Quelle préposition indique un niveau ou un taux précis ?",
+   "reponse": "**at** : The unemployment rate stands at 6 %.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-041",
+   "theme": "prepositions",
+   "type": "regle",
+   "question": "Que signifie « between » avec des chiffres ?",
+   "reponse": "Entre **deux points** : between 4,000 and 4,500 units.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-042",
+   "theme": "prepositions",
+   "type": "regle",
+   "question": "À quoi servent « of » et « on » dans « 20 % of... » et « spend on... » ?",
+   "reponse": "**of** : une part (20 % of our production). **on** : la dépense (We spent €10,000 on production).",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-043",
+   "theme": "prepositions",
+   "type": "qcm",
+   "question": "« Sales increased ___ 15 % last year. »",
+   "reponse": "De combien : **by**.",
+   "source": "",
+   "choix": [
+    "by",
+    "to",
+    "at",
+    "from"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "ue6-ch06-044",
+   "theme": "prepositions",
+   "type": "qcm",
+   "question": "« Sales grew ___ €800,000 to €1 million. »",
+   "reponse": "Départ : **from**.",
+   "source": "",
+   "choix": [
+    "at",
+    "from",
+    "of",
+    "by"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch06-045",
+   "theme": "prepositions",
+   "type": "qcm",
+   "question": "« Production remained stable ___ 4,000 units. »",
+   "reponse": "Niveau stable : **at**.",
+   "source": "",
+   "choix": [
+    "at",
+    "by",
+    "to",
+    "in"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "ue6-ch06-046",
+   "theme": "prepositions",
+   "type": "qcm",
+   "question": "« Costs fell ___ €40,000. » (chiffre final)",
+   "reponse": "Chiffre atteint : **to**.",
+   "source": "",
+   "choix": [
+    "by",
+    "to",
+    "from",
+    "of"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch06-047",
+   "theme": "prepositions",
+   "type": "qcm",
+   "question": "« Production increased ___ 5,000 units. » (écart)",
+   "reponse": "L'écart : **by**.",
+   "source": "",
+   "choix": [
+    "by",
+    "to",
+    "in",
+    "at"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "ue6-ch06-048",
+   "theme": "prepositions",
+   "type": "cas",
+   "question": "Complète : « Sales increased ___ €800,000 ___ €1 million. »",
+   "reponse": "**from … to** (Sales increased from €800,000 to €1 million.)",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-049",
+   "theme": "prepositions",
+   "type": "cas",
+   "question": "Complète : « The production rate remained ___ 80 %. »",
+   "reponse": "**at**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-050",
+   "theme": "prepositions",
+   "type": "cas",
+   "question": "Traduis : « Les ventes ont augmenté de 25 %, passant à 1 million d'euros. »",
+   "reponse": "**Sales increased by 25 %, to €1 million.** (chiffres inventés)",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-051",
+   "theme": "prepositions",
+   "type": "cas",
+   "question": "Complète : « Production is currently ___ 5,000 units. »",
+   "reponse": "**at**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-052",
+   "theme": "prepositions",
+   "type": "memo",
+   "question": "Quel moyen mnémotechnique du cours pour les prépositions de chiffres ?",
+   "reponse": "**BY** = de combien ? **TO** = chiffre final. **FROM** = chiffre de départ. **AT** = niveau actuel. **IN** = quel domaine ?",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-053",
+   "theme": "periodes",
+   "type": "regle",
+   "question": "Quelle préposition pour un mois ou une année ?",
+   "reponse": "**in** : in January, in 2026.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-054",
+   "theme": "periodes",
+   "type": "regle",
+   "question": "Quelle préposition pour une période ?",
+   "reponse": "**during** : during the first quarter. Ou **over** : over the last six months.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-055",
+   "theme": "periodes",
+   "type": "regle",
+   "question": "Comment dit-on « du début à la fin » d'une période ?",
+   "reponse": "**from … to** : from January to March.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-056",
+   "theme": "periodes",
+   "type": "regle",
+   "question": "Quelle préposition marque un point de départ jusqu'à maintenant ?",
+   "reponse": "**since** : since January.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-057",
+   "theme": "periodes",
+   "type": "regle",
+   "question": "Comment dit-on « comparé à l'an dernier » ?",
+   "reponse": "**compared with** (ou **compared to**) : compared with last year.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-058",
+   "theme": "periodes",
+   "type": "qcm",
+   "question": "« Revenue has grown ___ January. »",
+   "reponse": "Point de départ jusqu'à maintenant : **since**.",
+   "source": "",
+   "choix": [
+    "for",
+    "since",
+    "during",
+    "between"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch06-059",
+   "theme": "periodes",
+   "type": "qcm",
+   "question": "« Costs have fallen ___ the last six months. »",
+   "reponse": "Une période : **over**.",
+   "source": "",
+   "choix": [
+    "over",
+    "in",
+    "at",
+    "since"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "ue6-ch06-060",
+   "theme": "periodes",
+   "type": "qcm",
+   "question": "« Production improved ___ the second quarter. »",
+   "reponse": "Une période : **during**.",
+   "source": "",
+   "choix": [
+    "during",
+    "at",
+    "of",
+    "by"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "ue6-ch06-061",
+   "theme": "periodes",
+   "type": "cas",
+   "question": "Traduis : « Les ventes ont augmenté en mars. »",
+   "reponse": "**Sales increased in March.**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-062",
+   "theme": "periodes",
+   "type": "cas",
+   "question": "Complète : « Production remained stable ___ 2025 and 2026. »",
+   "reponse": "**between** (between 2025 and 2026)",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-063",
+   "theme": "periodes",
+   "type": "memo",
+   "question": "Comment structurer la description d'un graphique ?",
+   "reponse": "**Période**, **verbe**, **by / to / from**, **comparaison**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-064",
+   "theme": "chiffres",
+   "type": "regle",
+   "question": "Comment dit-on 14 et 40 en anglais, et où est l'accent ?",
+   "reponse": "**fourteen** (accent sur -TEEN) et **forty**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-065",
+   "theme": "chiffres",
+   "type": "regle",
+   "question": "Comment dit-on 17 et 70 en anglais ?",
+   "reponse": "**seventeen** et **seventy**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-066",
+   "theme": "chiffres",
+   "type": "regle",
+   "question": "Comment dit-on 2,500 en anglais ?",
+   "reponse": "**two thousand five hundred** ou **twenty-five hundred**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-067",
+   "theme": "chiffres",
+   "type": "regle",
+   "question": "Comment dit-on 2,560 en anglais britannique ?",
+   "reponse": "**two thousand five hundred and sixty**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-068",
+   "theme": "chiffres",
+   "type": "regle",
+   "question": "Comment dit-on 3,400,000 ?",
+   "reponse": "**three million four hundred thousand** (ou three point four million).",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-069",
+   "theme": "chiffres",
+   "type": "regle",
+   "question": "Comment dit-on 225,800 ?",
+   "reponse": "**two hundred and twenty-five thousand, eight hundred**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-070",
+   "theme": "chiffres",
+   "type": "regle",
+   "question": "Comment dit-on 2.25 ?",
+   "reponse": "**two point two five** : les décimales se lisent **chiffre par chiffre**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-071",
+   "theme": "chiffres",
+   "type": "regle",
+   "question": "Comment dit-on $2.55 et £3.99 ?",
+   "reponse": "**two dollars fifty-five** et **three pounds ninety-nine**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-072",
+   "theme": "chiffres",
+   "type": "regle",
+   "question": "Comment dit-on 42.89 % ?",
+   "reponse": "**forty-two point eight nine per cent**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-073",
+   "theme": "chiffres",
+   "type": "regle",
+   "question": "Comment lit-on une adresse courriel ?",
+   "reponse": "**@** = at, **.** = dot : george dot jones at bbc dot co dot uk.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-074",
+   "theme": "chiffres",
+   "type": "qcm",
+   "question": "Comment dit-on 3.897 ?",
+   "reponse": "On lit les décimales **chiffre par chiffre** : three point eight nine seven.",
+   "source": "",
+   "choix": [
+    "three point eight ninety-seven",
+    "three point eight nine seven",
+    "three eight nine seven",
+    "three comma eight nine seven"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch06-075",
+   "theme": "chiffres",
+   "type": "qcm",
+   "question": "En anglais, qu'indiquent les virgules d'un nombre comme 25,600 ?",
+   "reponse": "Les virgules séparent les **milliers** ; le **point** est la virgule décimale.",
+   "source": "",
+   "choix": [
+    "Les décimales",
+    "Les milliers",
+    "Les centaines",
+    "Rien"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch06-076",
+   "theme": "chiffres",
+   "type": "cas",
+   "question": "Écris en toutes lettres : 25,600",
+   "reponse": "**twenty-five thousand six hundred**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch06-077",
+   "theme": "chiffres",
+   "type": "cas",
+   "question": "Écris en toutes lettres : 33.3 %",
+   "reponse": "**thirty-three point three per cent**",
+   "source": ""
+  }
+ ]
+}

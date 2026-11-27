@@ -1,0 +1,309 @@
+<title>The Great Flattening : la disparition des cadres intermédiaires</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout : chaque notion est une bande à trois colonnes fixes, Majeure | Mineure | Conclusion.
+   La position ne change jamais, pour que la mémoire spatiale aide. Une teinte par étape de la vie du contrat. */
+:root{
+  --bg:#f4f6fa; --surface:#ffffff; --ink:#172033; --muted:#566178; --line:#dce1ea; --wash:#eef1f6;
+  --s0:#44506a; --s0s:#e9ecf2;
+  --s1:#0b7a75; --s1s:#dff3f1;
+  --s2:#2a5bd7; --s2s:#e3ebfd;
+  --s3:#7440c4; --s3s:#efe6fb;
+  --s4:#33793a; --s4s:#e3f2e4;
+  --s5:#bf3350; --s5s:#fbe5ea;
+  --nul:#b3261e; --nuls:#fde7e5; --di:#8a5a00; --dis:#fdf0d0; --exe:#1f6f43; --exes:#def3e6; --cl:#5b3fb5; --cls:#ebe6fb;
+  --display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --body:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#10141c; --surface:#181d28; --ink:#e9edf5; --muted:#9ba6bb; --line:#2b3344; --wash:#1f2532;
+  --s0:#aab4c8; --s0s:#232a38;
+  --s1:#4fd0c8; --s1s:#12302f;
+  --s2:#86a8ff; --s2s:#1a2747;
+  --s3:#c19bff; --s3s:#2a1f45;
+  --s4:#7fd088; --s4s:#182f1c;
+  --s5:#ff8fa5; --s5s:#3d1a24;
+  --nul:#ff9a92; --nuls:#3f1b19; --di:#f2c261; --dis:#3a2c0c; --exe:#7fd9a4; --exes:#143021; --cl:#bfaaff; --cls:#2a2148;
+  color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#10141c; --surface:#181d28; --ink:#e9edf5; --muted:#9ba6bb; --line:#2b3344; --wash:#1f2532;
+  --s0:#aab4c8; --s0s:#232a38;
+  --s1:#4fd0c8; --s1s:#12302f;
+  --s2:#86a8ff; --s2s:#1a2747;
+  --s3:#c19bff; --s3s:#2a1f45;
+  --s4:#7fd088; --s4s:#182f1c;
+  --s5:#ff8fa5; --s5s:#3d1a24;
+  --nul:#ff9a92; --nuls:#3f1b19; --di:#f2c261; --dis:#3a2c0c; --exe:#7fd9a4; --exes:#143021; --cl:#bfaaff; --cls:#2a2148;
+  color-scheme:dark }
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5}
+.wrap{max-width:1060px;margin:0 auto;padding-block:28px 96px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:36px}
+h1,h2,h3,h4,p,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--s2);outline-offset:2px;border-radius:4px}
+
+/* En-tête */
+.top{display:flex;flex-direction:column;gap:14px}
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(34px,6vw,54px);line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
+.lede{max-width:62ch;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:14px;color:var(--muted)}
+
+/* Pastilles de sanction : la couleur dit la famille */
+.chip{display:inline-block;font-weight:700;font-size:13.5px;line-height:1.25;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.chip.nul{background:var(--nuls);color:var(--nul)}
+.chip.di{background:var(--dis);color:var(--di)}
+.chip.exe{background:var(--exes);color:var(--exe)}
+.chip.cl{background:var(--cls);color:var(--cl)}
+.art{font-family:var(--mono);font-size:12.5px;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:1px 6px;white-space:nowrap}
+.stage:not(#arrets) .art{display:none}
+.core{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--h);border:1.5px solid var(--h);border-radius:4px;padding:1px 6px;white-space:nowrap}
+
+/* Parcours : les 4 questions */
+.path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.path a{display:flex;flex-direction:column;gap:6px;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;border-top:5px solid var(--h)}
+.path b{font-family:var(--display);font-weight:600;font-size:17px;line-height:1.2}
+.path span{font-size:13.5px;color:var(--muted)}
+.path .no{color:var(--h);font-weight:700}
+
+/* Méthode */
+.method{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface)}
+.method li{padding:12px 14px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:4px;min-width:0}
+.method li:first-child{border-left:0}
+.method b{font-family:var(--display);font-weight:600;font-size:16px}
+.method span{font-size:13.5px;color:var(--muted)}
+.method i{font-style:normal;font-family:var(--mono);font-size:12px;color:var(--muted)}
+
+/* Étapes */
+.stage{display:flex;flex-direction:column;gap:16px;--h:var(--s0);--hs:var(--s0s)}
+.t0{--h:var(--s0);--hs:var(--s0s)} .t1{--h:var(--s1);--hs:var(--s1s)} .t2{--h:var(--s2);--hs:var(--s2s)}
+.t3{--h:var(--s3);--hs:var(--s3s)} .t4{--h:var(--s4);--hs:var(--s4s)} .t5{--h:var(--s5);--hs:var(--s5s)}
+.stage>h2{display:flex;align-items:center;gap:12px;font-family:var(--display);font-weight:800;font-size:clamp(24px,3.6vw,32px);letter-spacing:-.01em;line-height:1.1}
+.stage>h2 .n{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--h);color:var(--surface);font-size:20px}
+.stage>h2 small{font-family:var(--body);font-weight:400;font-size:14px;color:var(--muted);letter-spacing:0}
+
+/* Carte syllogisme */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.card>header{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:14px 18px 0}
+.card h3{font-family:var(--display);font-weight:600;font-size:21px;line-height:1.2;margin-right:auto}
+.q{padding:6px 18px 14px;font-size:17px;color:var(--h);font-weight:700}
+.syl{display:grid;grid-template-columns:1.25fr 1fr 1fr;border-top:1px solid var(--line)}
+.zone{padding:14px 18px 16px;min-width:0;border-left:1px solid var(--line);position:relative}
+.zone:first-child{border-left:0}
+.zone h4{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.zone h4 b{color:var(--h);font-weight:500}
+.maj{background:var(--hs)}
+.zbody{display:flex;flex-direction:column;gap:8px}
+.zbody ul{display:flex;flex-direction:column;gap:6px}
+.check li{padding-left:26px;position:relative}
+.check li::before{content:"";position:absolute;left:0;top:.28em;width:15px;height:15px;border:2px solid var(--h);border-radius:3px}
+.dots li{padding-left:16px;position:relative}
+.dots li::before{content:"";position:absolute;left:2px;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--h)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.never{color:var(--muted);font-size:15px}
+.foot{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
+.ex,.trap,.memo{padding:10px 18px;font-size:15.5px}
+.ex+.trap,.ex+.memo,.trap+.memo,.memo+.ex,.memo+.trap,.trap+.ex{border-top:1px dashed var(--line)}
+.tag{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;margin-right:8px;padding:1px 6px;border-radius:4px;background:var(--wash);color:var(--muted)}
+.trap .tag{background:var(--nuls);color:var(--nul)}
+.memo .tag{background:var(--hs);color:var(--h)}
+.memo b{font-family:var(--display);font-weight:800;letter-spacing:.04em;color:var(--h)}
+
+/* Tuiles */
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tiles.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.tile h3{font-family:var(--display);font-weight:600;font-size:19px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.tile p{font-size:15.5px}
+
+/* Tableaux de comparaison */
+.tw{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+caption{caption-side:top;text-align:left;padding:12px 16px 10px;font-family:var(--display);font-weight:600;font-size:19px}
+th,td{text-align:left;vertical-align:top;padding:9px 14px;border-top:1px solid var(--line)}
+thead th{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);background:var(--hs)}
+tbody th{font-weight:700;min-width:8.5em;color:var(--h)}
+td .chip{margin:1px 0}
+td .art{margin-left:2px}
+
+.eg{font-size:14.5px;color:var(--muted)}
+.eg b{color:var(--h)}
+td.eg{font-size:14.5px;color:var(--muted);min-width:11em}
+.note{font-size:15.5px;color:var(--muted);max-width:75ch}
+.note b{color:var(--ink)}
+footer{border-top:1px solid var(--line);padding-top:18px;display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--muted)}
+footer a{text-decoration:underline;text-underline-offset:2px}
+
+/* Mode test : on cache la règle et la sanction, on récite, on touche pour vérifier */
+#toggle{position:fixed;z-index:20;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));font:700 16px var(--body);color:var(--surface);background:var(--ink);border:0;border-radius:999px;padding:12px 20px;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+#toggle[aria-pressed="true"]{background:var(--s5);color:var(--surface)}
+body.test .hideable{cursor:pointer}
+body.test .hideable:not(.shown)>.zbody{visibility:hidden}
+body.test .zone.hideable:not(.shown)::after{content:"Récite, puis touche pour vérifier";position:absolute;inset:38px 18px auto 18px;font-size:14.5px;color:var(--muted);border:1.5px dashed var(--h);border-radius:8px;padding:10px 12px;background:var(--surface)}
+body.test tbody tr{cursor:pointer}
+body.test tbody tr:not(.shown) td{color:transparent}
+body.test tbody tr:not(.shown) td *{visibility:hidden}
+body.test tbody tr:not(.shown) td{background:repeating-linear-gradient(135deg,transparent 0 7px,var(--wash) 7px 9px)}
+body.test .hid:not(.shown){cursor:pointer}
+body.test .hid:not(.shown) .v{visibility:hidden}
+.teststate{display:none}
+body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-size:14px;color:var(--muted)}
+
+@media (max-width:820px){
+  .path{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .method{grid-template-columns:1fr}
+  .method li{border-left:0;border-top:1px solid var(--line);flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+  .method li:first-child{border-top:0}
+  .syl{grid-template-columns:1fr}
+  .zone{border-left:0;border-top:1px solid var(--line)}
+  .zone:first-child{border-top:0}
+  .tiles,.tiles.two{grid-template-columns:1fr}
+  .tw table{min-width:620px}
+}
+@media (max-width:460px){ .path{grid-template-columns:1fr} }
+@media print{
+  #toggle,.teststate{display:none!important}
+  body{background:#fff;font-size:11.5pt}
+  .wrap{gap:18px;padding-block:0}
+  .card,.tile,.tw,.path a,.method{break-inside:avoid}
+  .stage>h2{break-after:avoid}
+  body.test .hideable>.zbody,body.test td *{visibility:visible!important}
+}
+</style>
+
+<style>
+.box .bbody{padding:4px 18px 16px;display:flex;flex-direction:column;gap:8px}
+.box .blist{list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:4px}
+.box .blist li::marker{color:var(--h)}
+.zbody ul:not(.check){list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:4px;margin-top:4px}
+.zbody ul:not(.check) li::marker{color:var(--h)}
+.tile ul{list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:3px;font-size:15px}
+.tile ul li::marker{color:var(--h)}
+.tile ul+p{margin-top:8px}
+@media (max-width:760px){.tw table:not(:has(tr>:nth-child(3))){min-width:0}}
+</style>
+<div class="wrap">
+
+<header class="top">
+  <p class="eyebrow">DSCG · UE 6 · Anglais des affaires · Class 7</p>
+  <h1>The Great Flattening : la disparition des cadres intermédiaires</h1>
+  <p class="lede">Class 7 aborde un thème de management : « The Great Flattening », la tendance des entreprises à <b>supprimer des postes d'encadrement intermédiaire</b> pour être plus simples et plus rapides. Le cours donne la définition, quatre raisons, et une question de type examen : <b>« To what extent is the manager's role essential to the success of a company whatever its structure ? »</b>.</p>
+</header>
+
+<section class="stage t1" id="definition">
+  <h2><span class="n">1</span>Qu'est-ce que « The Great Flattening » ?</h2>
+  <article class="card box">
+    <header><h3>Définition</h3><span class="core">Par cœur</span></header>
+    <p class="q">Que désigne « The Great Flattening » ?</p>
+    <div class="bbody"><p>Une <b>tendance</b> : des entreprises <b>suppriment certains postes de cadres intermédiaires</b> (middle management) pour créer des organisations <b>plus simples et plus rapides</b>.</p><p>Beaucoup d'entreprises pensent que <b>moins de managers</b> permet de <b>décider plus vite</b> et d'<b>économiser de l'argent</b>.</p><p>Objectif affiché : des entreprises plus <b>flexibles</b> et plus <b>efficaces</b>.</p></div>
+    <div class="foot"><p class="trap"><span class="tag">Piège</span>Le diaporama précise : « <b>However, the results are not always positive.</b> » Les résultats ne sont pas toujours positifs : prépare toujours le <b>pour</b> et le <b>contre</b>.</p></div>
+  </article>
+
+  <div class="tw"><table>
+    <caption>Le vocabulaire du cours</caption>
+    <thead><tr><th>Anglais</th><th>Français</th><th>Exemple</th></tr></thead>
+    <tbody>
+      <tr><th>middle management</th><td>encadrement intermédiaire</td><td>Middle management jobs are being cut. (ajouté)</td></tr>
+      <tr><th>to remove jobs</th><td>supprimer des postes</td><td>Companies remove some management jobs.</td></tr>
+      <tr><th>levels of authority</th><td>niveaux hiérarchiques</td><td>Fewer levels of authority.</td></tr>
+      <tr><th>a flat organisation</th><td>une organisation « à plat »</td><td>A flat organisation has few levels. (ajouté)</td></tr>
+      <tr><th>decision-making</th><td>prise de décision</td><td>Faster decision-making. (ajouté)</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="stage t2" id="causes">
+  <h2><span class="n">2</span>Pourquoi cette tendance, et pourquoi maintenant ?</h2>
+  <article class="card box">
+    <header><h3>Les quatre raisons du cours</h3><span class="core">Par cœur</span></header>
+    <p class="q">Quelles sont les causes de la « Great Flattening » ?</p>
+    <div class="bbody"><p><b>Coûts</b> : les entreprises veulent <b>réduire leurs coûts</b> parce que les <b>profits sont sous pression</b>.</p><p><b>IA et automatisation</b> : elles peuvent désormais faire <b>certaines tâches de gestion</b>.</p><p><b>Jeunes salariés</b>, notamment la <b>Gen Z</b> : ils préfèrent des lieux de travail avec <b>moins de niveaux d'autorité</b>.</p><p><b>Lenteur</b> : certains dirigeants pensent que <b>trop de managers ralentissent</b> le travail.</p></div>
+    <div class="foot"><p class="ex"><span class="tag">Fil rouge</span>Une entreprise inventée supprime deux niveaux hiérarchiques : les décisions passent de 3 jours à 1 jour. (exemple ajouté, chiffres inventés)</p></div>
+  </article>
+
+  <div class="tw"><table>
+    <caption>Vocabulaire des causes</caption>
+    <thead><tr><th>Anglais</th><th>Français</th><th>Exemple</th></tr></thead>
+    <tbody>
+      <tr><th>to reduce costs</th><td>réduire les coûts</td><td>Companies want to reduce costs.</td></tr>
+      <tr><th>profits are under pressure</th><td>les profits sont sous pression</td><td>Profits are under pressure.</td></tr>
+      <tr><th>automation</th><td>automatisation</td><td>AI and automation can do some management tasks.</td></tr>
+      <tr><th>to slow down</th><td>ralentir</td><td>Too many managers slow down work.</td></tr>
+      <tr><th>flexible / efficient</th><td>flexible / efficace</td><td>The goal is to make companies more flexible and efficient.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot"><p class="trap"><span class="tag">Piège</span><b>Gen Z</b> désigne les jeunes générations nées à partir de la fin des années 1990 (précision ajoutée ; le cours ne donne pas de dates).</p></div></div>
+</section>
+
+<section class="stage t3" id="sujet">
+  <h2><span class="n">3</span>La question d'examen et la méthode</h2>
+  <article class="card box">
+    <header><h3>Lire le sujet</h3><span class="core">Par cœur</span></header>
+    <p class="q">Comment lire « To what extent is the manager's role essential ... whatever its structure ? »</p>
+    <div class="bbody"><p><b>To what extent</b> : on attend une réponse <b>nuancée</b>, pas un oui ou non. Jusqu'à quel point ?</p><p>Le sujet joint <b>rôle du manager</b> et <b>structure de l'entreprise</b> : le rôle reste-t-il essentiel <b>même quand la structure est plate</b> ?</p><p>Position défendable : le manager reste <b>important</b>, mais son rôle <b>change</b> avec la structure. (piste ajoutée, à confronter à l'article)</p></div>
+    
+  </article>
+
+  <article class="card box">
+    <header><h3>Plan en trois temps (piste)</h3></header>
+    <p class="q">Quel plan pour un exposé de 15 minutes ?</p>
+    <div class="bbody"><p><b>1. Synthèse</b> de l'article : cause, définition, résultats (d'après le texte lu).</p><p><b>2. Commentaire</b>, axe 1 : ce que les managers <b>apportent</b> à l'entreprise (idées à tirer de l'article).</p><p><b>3. Commentaire</b>, axe 2 : ce que <b>change</b> la structure plate, et les <b>limites</b> de la suppression des managers.</p><p>Ajoute des <b>faits d'actualité</b> et un <b>exemple d'entreprise</b>, comme demandé par le jury.</p></div>
+    <div class="foot"><p class="memo"><span class="tag">Rappel Class 1</span>Synthèse sans avis personnel, puis commentaire annoncé en anglais, puis conclusion.</p><p class="ex"><span class="tag">Ajouté</span>« The author argues that... I would now like to comment on... »</p></div>
+  </article>
+</section>
+
+<section class="stage t0" id="reciter">
+  <h2><span class="n">4</span>À réciter</h2>
+  <div class="tw"><table>
+    <caption>Class 7 en un coup d'œil</caption>
+    <thead><tr><th>Question</th><th>Réponse</th></tr></thead>
+    <tbody>
+      <tr><th>Qu'est-ce que The Great Flattening ?</th><td>Suppression de postes d'encadrement intermédiaire</td></tr>
+      <tr><th>Quel but ?</th><td>Organisations plus simples, plus rapides, moins chères</td></tr>
+      <tr><th>Quatre causes</th><td>Coûts, IA et automatisation, Gen Z, lenteur des managers</td></tr>
+      <tr><th>Résultat</th><td>Pas toujours positif</td></tr>
+      <tr><th>Sujet d'examen</th><td>To what extent is the manager's role essential to the success of a company whatever its structure ?</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<footer>
+  <p>Sources : diaporama de la Class 7 (Drive, UE 6 Anglais). L'article « The Great Flattening: What happens when middle management disappears? » est lu en classe mais n'est pas dans le Drive : seul le résumé du diaporama est repris, sans argument ni chiffre de l'article. Programme : arrêté du 4 août 2025 (UE 6, thème management, ressources humaines et stratégie). Les pistes d'argumentation et les phrases marquées « ajouté » sont proposées pour t'entraîner et sont à compléter avec l'article.</p>
+</footer>
+
+</div>
+
+<button id="toggle" type="button" aria-pressed="false">Me tester</button>
+<p class="teststate" aria-live="polite">Récite la règle et la sanction, puis touche la zone pour vérifier.</p>
+
+<script>
+(function(){
+  var btn=document.getElementById('toggle');
+  function reveal(el){ el.classList.add('shown'); }
+  btn.addEventListener('click',function(){
+    var on=!document.body.classList.contains('test');
+    document.body.classList.toggle('test',on);
+    btn.setAttribute('aria-pressed',on?'true':'false');
+    btn.textContent=on?'Tout afficher':'Me tester';
+    document.querySelectorAll('.shown').forEach(function(e){e.classList.remove('shown')});
+    document.querySelectorAll('.hideable, tbody tr').forEach(function(e){
+      if(on){e.setAttribute('tabindex','0')}else{e.removeAttribute('tabindex')}
+    });
+  });
+  document.addEventListener('click',function(ev){
+    if(!document.body.classList.contains('test'))return;
+    var t=ev.target.closest('.hideable, tbody tr');
+    if(t)reveal(t);
+  });
+  document.addEventListener('keydown',function(ev){
+    if(!document.body.classList.contains('test'))return;
+    if(ev.key!=='Enter'&&ev.key!==' ')return;
+    var t=ev.target.closest&&ev.target.closest('.hideable, tbody tr');
+    if(t&&t===ev.target){ev.preventDefault();reveal(t)}
+  });
+})();
+</script>

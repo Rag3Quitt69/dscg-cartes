@@ -1,0 +1,53 @@
+@eyebrow DSCG · UE 6 · Anglais des affaires · Class 7
+@title The Great Flattening : la disparition des cadres intermédiaires
+@lede Class 7 aborde un thème de management : « The Great Flattening », la tendance des entreprises à **supprimer des postes d'encadrement intermédiaire** pour être plus simples et plus rapides. Le cours donne la définition, quatre raisons, et une question de type examen : **« To what extent is the manager's role essential to the success of a company whatever its structure ? »**.
+@footer Sources : diaporama de la Class 7 (Drive, UE 6 Anglais). L'article « The Great Flattening: What happens when middle management disappears? » est lu en classe mais n'est pas dans le Drive : seul le résumé du diaporama est repris, sans argument ni chiffre de l'article. Programme : arrêté du 4 août 2025 (UE 6, thème management, ressources humaines et stratégie). Les pistes d'argumentation et les phrases marquées « ajouté » sont proposées pour t'entraîner et sont à compléter avec l'article.
+
+== 1 | t1 | definition | Qu'est-ce que « The Great Flattening » ?
+-- box | Définition | Que désigne « The Great Flattening » ? | *
+txt: Une **tendance** : des entreprises **suppriment certains postes de cadres intermédiaires** (middle management) pour créer des organisations **plus simples et plus rapides**.
+txt: Beaucoup d'entreprises pensent que **moins de managers** permet de **décider plus vite** et d'**économiser de l'argent**.
+txt: Objectif affiché : des entreprises plus **flexibles** et plus **efficaces**.
+trap: Le diaporama précise : « **However, the results are not always positive.** » Les résultats ne sont pas toujours positifs : prépare toujours le **pour** et le **contre**.
+-- table | Le vocabulaire du cours | Anglais | Français | Exemple
+| middle management | encadrement intermédiaire | Middle management jobs are being cut. (ajouté)
+| to remove jobs | supprimer des postes | Companies remove some management jobs.
+| levels of authority | niveaux hiérarchiques | Fewer levels of authority.
+| a flat organisation | une organisation « à plat » | A flat organisation has few levels. (ajouté)
+| decision-making | prise de décision | Faster decision-making. (ajouté)
+
+== 2 | t2 | causes | Pourquoi cette tendance, et pourquoi maintenant ?
+-- box | Les quatre raisons du cours | Quelles sont les causes de la « Great Flattening » ? | *
+txt: **Coûts** : les entreprises veulent **réduire leurs coûts** parce que les **profits sont sous pression**.
+txt: **IA et automatisation** : elles peuvent désormais faire **certaines tâches de gestion**.
+txt: **Jeunes salariés**, notamment la **Gen Z** : ils préfèrent des lieux de travail avec **moins de niveaux d'autorité**.
+txt: **Lenteur** : certains dirigeants pensent que **trop de managers ralentissent** le travail.
+fil: Une entreprise inventée supprime deux niveaux hiérarchiques : les décisions passent de 3 jours à 1 jour. (exemple ajouté, chiffres inventés)
+-- table | Vocabulaire des causes | Anglais | Français | Exemple
+| to reduce costs | réduire les coûts | Companies want to reduce costs.
+| profits are under pressure | les profits sont sous pression | Profits are under pressure.
+| automation | automatisation | AI and automation can do some management tasks.
+| to slow down | ralentir | Too many managers slow down work.
+| flexible / efficient | flexible / efficace | The goal is to make companies more flexible and efficient.
+trap: **Gen Z** désigne les jeunes générations nées à partir de la fin des années 1990 (précision ajoutée ; le cours ne donne pas de dates).
+
+== 3 | t3 | sujet | La question d'examen et la méthode
+-- box | Lire le sujet | Comment lire « To what extent is the manager's role essential ... whatever its structure ? » | *
+txt: **To what extent** : on attend une réponse **nuancée**, pas un oui ou non. Jusqu'à quel point ?
+txt: Le sujet joint **rôle du manager** et **structure de l'entreprise** : le rôle reste-t-il essentiel **même quand la structure est plate** ?
+txt: Position défendable : le manager reste **important**, mais son rôle **change** avec la structure. (piste ajoutée, à confronter à l'article)
+-- box | Plan en trois temps (piste) | Quel plan pour un exposé de 15 minutes ? 
+txt: **1. Synthèse** de l'article : cause, définition, résultats (d'après le texte lu).
+txt: **2. Commentaire**, axe 1 : ce que les managers **apportent** à l'entreprise (idées à tirer de l'article).
+txt: **3. Commentaire**, axe 2 : ce que **change** la structure plate, et les **limites** de la suppression des managers.
+txt: Ajoute des **faits d'actualité** et un **exemple d'entreprise**, comme demandé par le jury.
+memo[Rappel Class 1]: Synthèse sans avis personnel, puis commentaire annoncé en anglais, puis conclusion.
+ex[Ajouté]: « The author argues that... I would now like to comment on... »
+
+== 4 | t0 | reciter | À réciter
+-- table | Class 7 en un coup d'œil | Question | Réponse
+| Qu'est-ce que The Great Flattening ? | Suppression de postes d'encadrement intermédiaire
+| Quel but ? | Organisations plus simples, plus rapides, moins chères
+| Quatre causes | Coûts, IA et automatisation, Gen Z, lenteur des managers
+| Résultat | Pas toujours positif
+| Sujet d'examen | To what extent is the manager's role essential to the success of a company whatever its structure ?
