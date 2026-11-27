@@ -5,11 +5,12 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "npm run validate:cards && tsc -b && vite build",
+    "build": "npm run validate:cards && npm run validate:exercices && tsc -b && vite build",
     "preview": "vite preview",
     "test": "TZ=Europe/Paris vitest run",
     "test:watch": "TZ=Europe/Paris vitest",
     "validate:cards": "node scripts/validate-cards.ts",
+    "validate:exercices": "node scripts/validate-exercices.ts",
     "lock:refresh": "rm -rf node_modules package-lock.json && npm install"
   },
   "dependencies": {

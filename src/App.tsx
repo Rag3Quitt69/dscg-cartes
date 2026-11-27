@@ -5,6 +5,7 @@ import { CardScreen } from './screens/CardScreen.tsx';
 import { DashboardScreen } from './screens/DashboardScreen.tsx';
 import { DecksScreen } from './screens/DecksScreen.tsx';
 import { FicheScreen } from './screens/FicheScreen.tsx';
+import { ExercicesScreen } from './screens/ExercicesScreen.tsx';
 import { FichesScreen } from './screens/FichesScreen.tsx';
 import { NotFound } from './screens/NotFound.tsx';
 import { QuizRoute } from './screens/QuizScreen.tsx';
@@ -44,6 +45,7 @@ const router = createHashRouter([
       { path: '/paquets', element: <DecksScreen /> },
       { path: '/paquets/:deckId/:themeId', element: <ThemeScreen /> },
       { path: '/fiches', element: <FichesScreen /> },
+      { path: '/exercices', element: <ExercicesScreen /> },
       { path: '/carte/:cardId', element: <CardScreen /> },
       { path: '/tableau', element: <DashboardScreen /> },
       { path: '/reglages', element: <SettingsScreen /> },
