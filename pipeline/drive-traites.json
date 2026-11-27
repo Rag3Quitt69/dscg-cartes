@@ -898,5 +898,50 @@
   "doublonDe": null,
   "date": "2026-11-27",
   "note": "Corrige fusionne (prof + corrige detaille + notes de cours), seul corrige retenu pour cet enonce"
+ },
+ {
+  "driveId": "1xiXIn_AN5lKOhHDd1tGDLqnDdGqjtrhTCY8SrnuG9lA",
+  "titre": "Corrigé – Exercices chap 3 sur le périmètre de conso",
+  "ue": "UE4",
+  "md5": null,
+  "taille": null,
+  "modifiedTime": "2026-11-27T15:45:50Z",
+  "categorie": "corrige",
+  "statut": "exercice",
+  "deckId": null,
+  "exerciceId": "ue4-ch03-ex01",
+  "doublonDe": null,
+  "date": "2026-11-27",
+  "note": "Corrige redige par Claude (pas de correction du prof disponible)"
+ },
+ {
+  "driveId": "1OUUaeLgWMzzACaR1bJJ1Y3CSZWXZXdgFEIs0DYDesa8",
+  "titre": "Corrigé – Exercices CHAP 3 pourcentage contrôle",
+  "ue": "UE4",
+  "md5": null,
+  "taille": null,
+  "modifiedTime": "2026-11-27T15:45:50Z",
+  "categorie": "corrige",
+  "statut": "exercice",
+  "deckId": null,
+  "exerciceId": "ue4-ch03-ex02",
+  "doublonDe": null,
+  "date": "2026-11-27",
+  "note": "Corrige redige par Claude (pas de correction du prof disponible)"
+ },
+ {
+  "driveId": "1FpYsJpa33qmmaYQ4QEzwHp-wLTVKMZtqD3FdXgIBRbI",
+  "titre": "Corrigé – Exercices chap 3 pourcentage d intérêts",
+  "ue": "UE4",
+  "md5": null,
+  "taille": null,
+  "modifiedTime": "2026-11-27T15:45:50Z",
+  "categorie": "corrige",
+  "statut": "exercice",
+  "deckId": null,
+  "exerciceId": "ue4-ch03-ex03",
+  "doublonDe": null,
+  "date": "2026-11-27",
+  "note": "Corrige redige par Claude (pas de correction du prof disponible)"
  }
 ]
