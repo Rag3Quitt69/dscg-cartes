@@ -48,3 +48,12 @@ Celles de la section « Corrigés d'exercices » de `CLAUDE.md` :
 - Expliquer chaque étape intermédiaire et pourquoi on en a besoin.
 - Ne rien inventer ; signaler par « Attention » ce qui est discutable.
 - Aucun contenu du prof ni des corrigés dans le dépôt public.
+
+## Schémas (facultatif)
+
+Un schéma est bienvenu quand il rend le raisonnement plus clair, sans obligation. Exemples : organigramme d'un groupe avec les pourcentages, chaîne de détention, frise chronologique, arbre de décision, schéma de flux (contrats, opérations).
+
+- **Format** : dans le Google Doc, un schéma en texte (flèches et pourcentages, par exemple `IF ── 60 % ──▶ ACACIA ── 30 % ──▶ SAPIN`) dans un paragraphe en police à chasse fixe, ou un tableau. Une image est possible si elle s'importe correctement dans le document : relire le document après création.
+- **Schémas du cours ou de l'énoncé** : on peut les reprendre dans le corrigé (document privé du Drive), en citant la source (« Schéma repris du cours, chapitre N »). Ne jamais les copier dans ce dépôt public.
+- **Placement** : sous le titre « Données utiles » ou « Application » de la question concernée, avec une phrase qui dit ce qu'il montre.
+- Un schéma ne remplace jamais le calcul détaillé : il le complète.

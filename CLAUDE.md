@@ -74,3 +74,4 @@ Automatique pour l'UE 1 : déposer le PDF du cours dans `Mon Drive > DSCG > UE 1
 - Signaler par « Attention » les points discutables, et indiquer quand un corrigé n'a pas été validé par le prof.
 - Les corrigés restent dans le Drive privé : jamais leur contenu dans ce dépôt public.
 - Presentation obligatoire : suivre docs/MODELE-CORRIGE.md.
+- Schémas bienvenus quand ils aident (organigrammes, chaînes de détention, arbres de décision), y compris ceux du cours dans le corrigé privé ; facultatif. Voir docs/MODELE-CORRIGE.md.
