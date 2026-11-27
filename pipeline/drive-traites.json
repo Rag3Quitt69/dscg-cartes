@@ -174,12 +174,13 @@
   "md5": null,
   "taille": 15243,
   "modifiedTime": "2026-11-26T10:14:30.364Z",
-  "statut": "deja-couvert",
+  "statut": "doublon",
   "deckId": "ue1-ch02",
-  "doublonDe": null,
+  "doublonDe": "19ihlSz1eJN93tL7XtXtcjhXrZjpvY58iCJ7BqADbwPw",
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)",
-  "categorie": "corrige"
+  "note": "Remplace par le corrige unique fusionne",
+  "categorie": "corrige",
+  "exerciceId": null
  },
  {
   "driveId": "15zjGkCrNKLVP-9i_j0Z7gKCg4XSiJklCfY72Peyhf1E",
@@ -188,12 +189,13 @@
   "md5": null,
   "taille": 3651,
   "modifiedTime": "2026-11-26T13:48:19.965Z",
-  "statut": "deja-couvert",
+  "statut": "doublon",
   "deckId": "ue1-ch02",
-  "doublonDe": null,
+  "doublonDe": "19ihlSz1eJN93tL7XtXtcjhXrZjpvY58iCJ7BqADbwPw",
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)",
-  "categorie": "corrige"
+  "note": "Remplace par le corrige unique fusionne",
+  "categorie": "corrige",
+  "exerciceId": null
  },
  {
   "driveId": "1pt-2Cqq1A5Aah3bkVcbXiAhDSGRj_0Do",
@@ -202,12 +204,13 @@
   "md5": null,
   "taille": 67927,
   "modifiedTime": "2026-11-26T13:55:34.824Z",
-  "statut": "deja-couvert",
+  "statut": "doublon",
   "deckId": "ue1-ch02",
-  "doublonDe": null,
+  "doublonDe": "19ihlSz1eJN93tL7XtXtcjhXrZjpvY58iCJ7BqADbwPw",
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)",
-  "categorie": "corrige"
+  "note": "Remplace par le corrige unique fusionne",
+  "categorie": "corrige",
+  "exerciceId": null
  },
  {
   "driveId": "1IgAQW039FmjI9quXZjRErPMQp9fhTl2a",
@@ -880,5 +883,20 @@
   "date": "2026-11-27",
   "note": "Exercices chapitre 3 (pourcentage d'intérêts)",
   "categorie": "enonce"
+ },
+ {
+  "driveId": "19ihlSz1eJN93tL7XtXtcjhXrZjpvY58iCJ7BqADbwPw",
+  "titre": "Corrigé unique – Fiche d'exercices Chapitre 2 : Les contrats spéciaux",
+  "ue": "UE1",
+  "md5": null,
+  "taille": null,
+  "modifiedTime": "2026-11-27T15:33:53Z",
+  "categorie": "corrige",
+  "statut": "exercice",
+  "deckId": null,
+  "exerciceId": "ue1-ch02-ex01",
+  "doublonDe": null,
+  "date": "2026-11-27",
+  "note": "Corrige fusionne (prof + corrige detaille + notes de cours), seul corrige retenu pour cet enonce"
  }
 ]
