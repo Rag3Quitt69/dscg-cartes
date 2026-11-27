@@ -1,0 +1,341 @@
+<title>Le present perfect : présenter ventes et production</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout : chaque notion est une bande à trois colonnes fixes, Majeure | Mineure | Conclusion.
+   La position ne change jamais, pour que la mémoire spatiale aide. Une teinte par étape de la vie du contrat. */
+:root{
+  --bg:#f4f6fa; --surface:#ffffff; --ink:#172033; --muted:#566178; --line:#dce1ea; --wash:#eef1f6;
+  --s0:#44506a; --s0s:#e9ecf2;
+  --s1:#0b7a75; --s1s:#dff3f1;
+  --s2:#2a5bd7; --s2s:#e3ebfd;
+  --s3:#7440c4; --s3s:#efe6fb;
+  --s4:#33793a; --s4s:#e3f2e4;
+  --s5:#bf3350; --s5s:#fbe5ea;
+  --nul:#b3261e; --nuls:#fde7e5; --di:#8a5a00; --dis:#fdf0d0; --exe:#1f6f43; --exes:#def3e6; --cl:#5b3fb5; --cls:#ebe6fb;
+  --display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --body:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#10141c; --surface:#181d28; --ink:#e9edf5; --muted:#9ba6bb; --line:#2b3344; --wash:#1f2532;
+  --s0:#aab4c8; --s0s:#232a38;
+  --s1:#4fd0c8; --s1s:#12302f;
+  --s2:#86a8ff; --s2s:#1a2747;
+  --s3:#c19bff; --s3s:#2a1f45;
+  --s4:#7fd088; --s4s:#182f1c;
+  --s5:#ff8fa5; --s5s:#3d1a24;
+  --nul:#ff9a92; --nuls:#3f1b19; --di:#f2c261; --dis:#3a2c0c; --exe:#7fd9a4; --exes:#143021; --cl:#bfaaff; --cls:#2a2148;
+  color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#10141c; --surface:#181d28; --ink:#e9edf5; --muted:#9ba6bb; --line:#2b3344; --wash:#1f2532;
+  --s0:#aab4c8; --s0s:#232a38;
+  --s1:#4fd0c8; --s1s:#12302f;
+  --s2:#86a8ff; --s2s:#1a2747;
+  --s3:#c19bff; --s3s:#2a1f45;
+  --s4:#7fd088; --s4s:#182f1c;
+  --s5:#ff8fa5; --s5s:#3d1a24;
+  --nul:#ff9a92; --nuls:#3f1b19; --di:#f2c261; --dis:#3a2c0c; --exe:#7fd9a4; --exes:#143021; --cl:#bfaaff; --cls:#2a2148;
+  color-scheme:dark }
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5}
+.wrap{max-width:1060px;margin:0 auto;padding-block:28px 96px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:36px}
+h1,h2,h3,h4,p,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--s2);outline-offset:2px;border-radius:4px}
+
+/* En-tête */
+.top{display:flex;flex-direction:column;gap:14px}
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(34px,6vw,54px);line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
+.lede{max-width:62ch;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:14px;color:var(--muted)}
+
+/* Pastilles de sanction : la couleur dit la famille */
+.chip{display:inline-block;font-weight:700;font-size:13.5px;line-height:1.25;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.chip.nul{background:var(--nuls);color:var(--nul)}
+.chip.di{background:var(--dis);color:var(--di)}
+.chip.exe{background:var(--exes);color:var(--exe)}
+.chip.cl{background:var(--cls);color:var(--cl)}
+.art{font-family:var(--mono);font-size:12.5px;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:1px 6px;white-space:nowrap}
+.stage:not(#arrets) .art{display:none}
+.core{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--h);border:1.5px solid var(--h);border-radius:4px;padding:1px 6px;white-space:nowrap}
+
+/* Parcours : les 4 questions */
+.path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.path a{display:flex;flex-direction:column;gap:6px;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;border-top:5px solid var(--h)}
+.path b{font-family:var(--display);font-weight:600;font-size:17px;line-height:1.2}
+.path span{font-size:13.5px;color:var(--muted)}
+.path .no{color:var(--h);font-weight:700}
+
+/* Méthode */
+.method{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface)}
+.method li{padding:12px 14px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:4px;min-width:0}
+.method li:first-child{border-left:0}
+.method b{font-family:var(--display);font-weight:600;font-size:16px}
+.method span{font-size:13.5px;color:var(--muted)}
+.method i{font-style:normal;font-family:var(--mono);font-size:12px;color:var(--muted)}
+
+/* Étapes */
+.stage{display:flex;flex-direction:column;gap:16px;--h:var(--s0);--hs:var(--s0s)}
+.t0{--h:var(--s0);--hs:var(--s0s)} .t1{--h:var(--s1);--hs:var(--s1s)} .t2{--h:var(--s2);--hs:var(--s2s)}
+.t3{--h:var(--s3);--hs:var(--s3s)} .t4{--h:var(--s4);--hs:var(--s4s)} .t5{--h:var(--s5);--hs:var(--s5s)}
+.stage>h2{display:flex;align-items:center;gap:12px;font-family:var(--display);font-weight:800;font-size:clamp(24px,3.6vw,32px);letter-spacing:-.01em;line-height:1.1}
+.stage>h2 .n{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--h);color:var(--surface);font-size:20px}
+.stage>h2 small{font-family:var(--body);font-weight:400;font-size:14px;color:var(--muted);letter-spacing:0}
+
+/* Carte syllogisme */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.card>header{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:14px 18px 0}
+.card h3{font-family:var(--display);font-weight:600;font-size:21px;line-height:1.2;margin-right:auto}
+.q{padding:6px 18px 14px;font-size:17px;color:var(--h);font-weight:700}
+.syl{display:grid;grid-template-columns:1.25fr 1fr 1fr;border-top:1px solid var(--line)}
+.zone{padding:14px 18px 16px;min-width:0;border-left:1px solid var(--line);position:relative}
+.zone:first-child{border-left:0}
+.zone h4{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.zone h4 b{color:var(--h);font-weight:500}
+.maj{background:var(--hs)}
+.zbody{display:flex;flex-direction:column;gap:8px}
+.zbody ul{display:flex;flex-direction:column;gap:6px}
+.check li{padding-left:26px;position:relative}
+.check li::before{content:"";position:absolute;left:0;top:.28em;width:15px;height:15px;border:2px solid var(--h);border-radius:3px}
+.dots li{padding-left:16px;position:relative}
+.dots li::before{content:"";position:absolute;left:2px;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--h)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.never{color:var(--muted);font-size:15px}
+.foot{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
+.ex,.trap,.memo{padding:10px 18px;font-size:15.5px}
+.ex+.trap,.ex+.memo,.trap+.memo,.memo+.ex,.memo+.trap,.trap+.ex{border-top:1px dashed var(--line)}
+.tag{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;margin-right:8px;padding:1px 6px;border-radius:4px;background:var(--wash);color:var(--muted)}
+.trap .tag{background:var(--nuls);color:var(--nul)}
+.memo .tag{background:var(--hs);color:var(--h)}
+.memo b{font-family:var(--display);font-weight:800;letter-spacing:.04em;color:var(--h)}
+
+/* Tuiles */
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tiles.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.tile h3{font-family:var(--display);font-weight:600;font-size:19px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.tile p{font-size:15.5px}
+
+/* Tableaux de comparaison */
+.tw{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+caption{caption-side:top;text-align:left;padding:12px 16px 10px;font-family:var(--display);font-weight:600;font-size:19px}
+th,td{text-align:left;vertical-align:top;padding:9px 14px;border-top:1px solid var(--line)}
+thead th{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);background:var(--hs)}
+tbody th{font-weight:700;min-width:8.5em;color:var(--h)}
+td .chip{margin:1px 0}
+td .art{margin-left:2px}
+
+.eg{font-size:14.5px;color:var(--muted)}
+.eg b{color:var(--h)}
+td.eg{font-size:14.5px;color:var(--muted);min-width:11em}
+.note{font-size:15.5px;color:var(--muted);max-width:75ch}
+.note b{color:var(--ink)}
+footer{border-top:1px solid var(--line);padding-top:18px;display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--muted)}
+footer a{text-decoration:underline;text-underline-offset:2px}
+
+/* Mode test : on cache la règle et la sanction, on récite, on touche pour vérifier */
+#toggle{position:fixed;z-index:20;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));font:700 16px var(--body);color:var(--surface);background:var(--ink);border:0;border-radius:999px;padding:12px 20px;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+#toggle[aria-pressed="true"]{background:var(--s5);color:var(--surface)}
+body.test .hideable{cursor:pointer}
+body.test .hideable:not(.shown)>.zbody{visibility:hidden}
+body.test .zone.hideable:not(.shown)::after{content:"Récite, puis touche pour vérifier";position:absolute;inset:38px 18px auto 18px;font-size:14.5px;color:var(--muted);border:1.5px dashed var(--h);border-radius:8px;padding:10px 12px;background:var(--surface)}
+body.test tbody tr{cursor:pointer}
+body.test tbody tr:not(.shown) td{color:transparent}
+body.test tbody tr:not(.shown) td *{visibility:hidden}
+body.test tbody tr:not(.shown) td{background:repeating-linear-gradient(135deg,transparent 0 7px,var(--wash) 7px 9px)}
+body.test .hid:not(.shown){cursor:pointer}
+body.test .hid:not(.shown) .v{visibility:hidden}
+.teststate{display:none}
+body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-size:14px;color:var(--muted)}
+
+@media (max-width:820px){
+  .path{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .method{grid-template-columns:1fr}
+  .method li{border-left:0;border-top:1px solid var(--line);flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+  .method li:first-child{border-top:0}
+  .syl{grid-template-columns:1fr}
+  .zone{border-left:0;border-top:1px solid var(--line)}
+  .zone:first-child{border-top:0}
+  .tiles,.tiles.two{grid-template-columns:1fr}
+  .tw table{min-width:620px}
+}
+@media (max-width:460px){ .path{grid-template-columns:1fr} }
+@media print{
+  #toggle,.teststate{display:none!important}
+  body{background:#fff;font-size:11.5pt}
+  .wrap{gap:18px;padding-block:0}
+  .card,.tile,.tw,.path a,.method{break-inside:avoid}
+  .stage>h2{break-after:avoid}
+  body.test .hideable>.zbody,body.test td *{visibility:visible!important}
+}
+</style>
+
+<style>
+.box .bbody{padding:4px 18px 16px;display:flex;flex-direction:column;gap:8px}
+.box .blist{list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:4px}
+.box .blist li::marker{color:var(--h)}
+.zbody ul:not(.check){list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:4px;margin-top:4px}
+.zbody ul:not(.check) li::marker{color:var(--h)}
+.tile ul{list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:3px;font-size:15px}
+.tile ul li::marker{color:var(--h)}
+.tile ul+p{margin-top:8px}
+@media (max-width:760px){.tw table:not(:has(tr>:nth-child(3))){min-width:0}}
+</style>
+<div class="wrap">
+
+<header class="top">
+  <p class="eyebrow">DSCG · UE 6 · Anglais des affaires · Class 4</p>
+  <h1>Le present perfect : présenter ventes et production</h1>
+  <p class="lede">Class 4 apprend à présenter des <b>résultats</b> : ce qui s'est passé récemment et compte <b>encore maintenant</b>. Le <b>present perfect</b> s'oppose au <b>past simple</b>, qui date l'action. Le cours illustre le temps avec des chiffres de ventes et de production, et ouvre le thème gouvernance et RSE (cas Satyam, repris en Class 5). Les exemples marqués « ajouté » ne viennent pas du diaporama.</p>
+</header>
+
+<section class="stage t1" id="forme">
+  <h2><span class="n">1</span>Former le present perfect</h2>
+  <article class="card box">
+    <header><h3>Pourquoi et comment</h3><span class="core">Par cœur</span></header>
+    <p class="q">Pourquoi et comment emploie-t-on le present perfect ?</p>
+    <div class="bbody"><p>On l'emploie pour parler d'une chose <b>passée mais encore importante maintenant</b>.</p><p>Forme : <b>HAVE / HAS + participe passé</b>.</p><p><b>Négation</b> : <b>haven't / hasn't</b> + participe passé.</p><p><b>Question</b> : <b>have / has</b> placé <b>avant le sujet</b>.</p></div>
+    <div class="foot"><p class="ex"><span class="tag">Fil rouge</span>We have increased our sales. Production has improved. The company has opened a new factory.</p></div>
+  </article>
+
+  <div class="tw"><table>
+    <caption>Les trois formes</caption>
+    <thead><tr><th>Forme</th><th>Modèle</th><th>Exemple</th></tr></thead>
+    <tbody>
+      <tr><th>Affirmative</th><td>have / has + participe passé</td><td><b>Production has improved.</b></td></tr>
+      <tr><th>Négative</th><td>haven't / hasn't + participe passé</td><td><b>Sales haven't increased</b> this month. / <b>Production hasn't reached</b> its target.</td></tr>
+      <tr><th>Question</th><td>Have / Has + sujet + participe passé ?</td><td><b>Have sales increased ?</b> / <b>Has production improved ?</b></td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot"><p class="trap"><span class="tag">Ajouté</span><b>has</b> pour he / she / it (production has improved), <b>have</b> pour I / you / we / they et les pluriels (sales have increased).</p></div></div>
+</section>
+
+<section class="stage t2" id="emplois">
+  <h2><span class="n">2</span>Les trois emplois en affaires</h2>
+  <article class="card box">
+    <header><h3>A. Décrire un changement ou une tendance</h3><span class="core">Par cœur</span></header>
+    <p class="q">Comment dire qu'un chiffre a évolué ?</p>
+    <div class="bbody"><p>On décrit un changement <b>sur une période</b>. Ce qui compte, c'est le <b>résultat aujourd'hui</b>, pas le moment précis du changement.</p></div>
+    <div class="foot"><p class="ex"><span class="tag">Fil rouge</span>Sales <b>have increased</b> by 15 %. Production <b>has decreased</b> by 5 %. The number of orders <b>has improved</b>.</p></div>
+  </article>
+
+  <article class="card box">
+    <header><h3>B. Annoncer une réussite</h3><span class="core">Par cœur</span></header>
+    <p class="q">Comment présenter ce que l'entreprise a atteint ?</p>
+    <div class="bbody"><p>Pour expliquer ce que l'entreprise a <b>réalisé</b>, avec des résultats positifs.</p></div>
+    <div class="foot"><p class="ex"><span class="tag">Fil rouge</span>We <b>have reached</b> our annual sales target. We <b>have gained</b> 50 new customers. We <b>have reduced</b> delivery times.</p></div>
+  </article>
+
+  <article class="card box">
+    <header><h3>C. Parler d'une période non terminée</h3><span class="core">Par cœur</span></header>
+    <p class="q">Quel temps quand la période n'est pas finie ?</p>
+    <div class="bbody"><p>La période <b>n'est pas terminée</b> : les résultats peuvent encore changer.</p></div>
+    <div class="foot"><p class="ex"><span class="tag">Fil rouge</span>We <b>have sold</b> 5,000 products <b>this month</b>. We <b>have produced</b> 20,000 units <b>this year</b>. <b>So far</b>, we <b>have received</b> 150 orders.</p><p class="memo"><span class="tag">Mémo</span>Signaux : <b>this month, this year, so far, since, for</b>.</p></div>
+  </article>
+</section>
+
+<section class="stage t3" id="contraste">
+  <h2><span class="n">3</span>Present perfect ou past simple ?</h2>
+  <div class="tw"><table>
+    <caption>Le contraste du cours</caption>
+    <thead><tr><th>Temps</th><th>Quand</th><th>Exemple</th></tr></thead>
+    <tbody>
+      <tr><th>Present perfect</th><td>Résultat ou lien avec le <b>présent</b>, pas de moment précis fini</td><td>Sales <b>have increased</b> this year. We <b>have produced</b> 5,000 units this month. We <b>have reached</b> our target.</td></tr>
+      <tr><th>Past simple</th><td>Action <b>terminée</b>, à un moment précis du passé</td><td>Sales <b>increased</b> last year. We <b>produced</b> 5,000 units last month. We <b>reached</b> our target in June.</td></tr>
+    </tbody>
+  </table></div>
+
+  <article class="card box">
+    <header><h3>La règle à retenir</h3><span class="core">Par cœur</span></header>
+    <p class="q">Present perfect : pas de moment précis fini. Past simple : moment précis fini.</p>
+    <div class="bbody"><p><b>Present perfect</b> : pas de moment précis terminé. We have sold 2,000 units <b>this month</b>.</p><p><b>Past simple</b> : moment précis terminé. We sold 2,000 units <b>last month</b>.</p><p>En principe, on <b>n'emploie pas</b> le present perfect avec des expressions de temps <b>terminé</b> : <b>yesterday, last week, in 2024, two days ago</b>.</p></div>
+    <div class="foot"><p class="trap"><span class="tag">Piège</span>Sales have increased in 2024 est faux ; dis Sales increased in 2024. (exemple ajouté)</p></div>
+  </article>
+
+  <div class="tiles two">
+    <div class="tile"><h3>Les quatre temps de l'exercice</h3><p>Present simple : habitude.</p><p>Present continuous : en cours.</p><p>Present perfect simple : lien avec le présent.</p><p>Present perfect continuous : durée jusqu'à maintenant.</p></div>
+    <div class="tile"><h3>Et le past simple ?</h3><p>Il date l'action : -ed pour les verbes réguliers.</p><p class="eg"><b>Ex.</b> They <b>reduced</b> costs <b>in June</b>. (ajouté)</p></div>
+  </div>
+  <div class="card"><div class="foot"><p class="memo"><span class="tag">Remarque</span>Le diaporama ne détaille pas ici le present perfect continuous : sa règle est dans des captures d'écran non lues. Complète avec tes notes de cours.</p></div></div>
+</section>
+
+<section class="stage t4" id="gouvernance">
+  <h2><span class="n">4</span>Ouverture : gouvernance et RSE</h2>
+  <article class="card box">
+    <header><h3>Un thème de la suite</h3></header>
+    <p class="q">De quoi parle la fin de la Class 4 ?</p>
+    <div class="bbody"><p>Le thème annoncé : <b>Governance and CSR</b>, avec la question <b>« CSR and Corporate Governance: Two sides of the same coin? »</b>.</p><p>Un travail à la maison : regarder la vidéo <b>« Satyam Scandal »</b>.</p><p>Le contenu est développé en <b>Class 5</b>.</p></div>
+    <div class="foot"><p class="trap"><span class="tag">Ajouté</span>Ne mélange pas les cartes : le cas Satyam est traité dans la fiche de la Class 5.</p></div>
+  </article>
+</section>
+
+<section class="stage t0" id="reciter">
+  <h2><span class="n">5</span>À réciter</h2>
+  <div class="tw"><table>
+    <caption>Present perfect : l'essentiel</caption>
+    <thead><tr><th>Question</th><th>Réponse</th></tr></thead>
+    <tbody>
+      <tr><th>Forme</th><td>have / has + participe passé</td></tr>
+      <tr><th>Négation</th><td>haven't / hasn't</td></tr>
+      <tr><th>Question</th><td>have / has avant le sujet</td></tr>
+      <tr><th>Emploi 1</th><td>Changement ou tendance</td></tr>
+      <tr><th>Emploi 2</th><td>Réussite, résultat</td></tr>
+      <tr><th>Emploi 3</th><td>Période non terminée (this month, this year, so far)</td></tr>
+      <tr><th>Avec past simple</th><td>Moment précis fini : past simple</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="tw"><table>
+    <caption>Vocabulaire des ventes et de la production</caption>
+    <thead><tr><th>Anglais</th><th>Français</th><th>Exemple</th></tr></thead>
+    <tbody>
+      <tr><th>to reach a target</th><td>atteindre un objectif</td><td>We have reached our annual sales target.</td></tr>
+      <tr><th>to reduce</th><td>réduire</td><td>We have reduced delivery times.</td></tr>
+      <tr><th>to gain customers</th><td>gagner des clients</td><td>We have gained 50 new customers.</td></tr>
+      <tr><th>delivery time</th><td>délai de livraison</td><td>Delivery times have fallen. (ajouté)</td></tr>
+      <tr><th>so far</th><td>jusqu'à présent</td><td>So far, we have received 150 orders.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<footer>
+  <p>Sources : diaporama de la Class 4 (Drive, UE 6 Anglais) : leçon « The Present Perfect Tense: Presenting Sales and Production Data ». Programme : arrêté du 4 août 2025 (UE 6 Anglais des affaires). Les exercices de choix du temps et la vidéo « Satyam Scandal » du diaporama ne sont pas reproduits ; les exemples marqués « ajouté » sont inventés.</p>
+</footer>
+
+</div>
+
+<button id="toggle" type="button" aria-pressed="false">Me tester</button>
+<p class="teststate" aria-live="polite">Récite la règle et la sanction, puis touche la zone pour vérifier.</p>
+
+<script>
+(function(){
+  var btn=document.getElementById('toggle');
+  function reveal(el){ el.classList.add('shown'); }
+  btn.addEventListener('click',function(){
+    var on=!document.body.classList.contains('test');
+    document.body.classList.toggle('test',on);
+    btn.setAttribute('aria-pressed',on?'true':'false');
+    btn.textContent=on?'Tout afficher':'Me tester';
+    document.querySelectorAll('.shown').forEach(function(e){e.classList.remove('shown')});
+    document.querySelectorAll('.hideable, tbody tr').forEach(function(e){
+      if(on){e.setAttribute('tabindex','0')}else{e.removeAttribute('tabindex')}
+    });
+  });
+  document.addEventListener('click',function(ev){
+    if(!document.body.classList.contains('test'))return;
+    var t=ev.target.closest('.hideable, tbody tr');
+    if(t)reveal(t);
+  });
+  document.addEventListener('keydown',function(ev){
+    if(!document.body.classList.contains('test'))return;
+    if(ev.key!=='Enter'&&ev.key!==' ')return;
+    var t=ev.target.closest&&ev.target.closest('.hideable, tbody tr');
+    if(t&&t===ev.target){ev.preventDefault();reveal(t)}
+  });
+})();
+</script>

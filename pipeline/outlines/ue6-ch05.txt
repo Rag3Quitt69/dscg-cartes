@@ -1,0 +1,88 @@
+@eyebrow DSCG · UE 6 · Anglais des affaires · Class 5
+@title Gouvernance d'entreprise et RSE : deux faces d'une même pièce
+@lede Class 5 lit l'article « CSR and Corporate Governance: Two Sides of the Same Coin » et le travaille par une fiche d'exercices (vocabulaire, compréhension, traduction, oral de 5 minutes) avec son corrigé. L'idée à défendre : **sans bonne gouvernance interne, pas de RSE crédible**. Le cas **Satyam** sert de preuve, et un plan en cinq étapes permet de répondre à l'oral.
+@footer Sources : diaporama de la Class 5, article support (Management Study Guide, daté du 25 septembre 2026), fiche d'exercices et corrigé (Class 5 Worksheet and COMPLETED, Drive, UE 6 Anglais). Programme : arrêté du 4 août 2025 (UE 6, thème gouvernance et RSE). Aucun chiffre n'est donné sur Satyam par l'article : ne cite pas de montant. Les phrases marquées « ajouté » sont inventées pour l'usage.
+
+== 1 | t1 | idee | L'idée centrale : la gouvernance d'abord
+-- box | Gouvernance et RSE : deux faces d'une même pièce | Quel est le lien entre gouvernance et RSE ? | *
+txt: La **RSE** (corporate social responsibility) est une **extension naturelle** de la bonne gouvernance, pas une initiative séparée.
+txt: Une entreprise **bien gouvernée en interne** est capable d'être crédiblement responsable **à l'extérieur** : être un « bon citoyen », c'est les deux.
+txt: Une entreprise qui ne pratique pas la bonne gouvernance en interne ne maintiendra pas une vraie conscience sociale, **même avec un beau discours RSE**.
+txt: Le **conseil d'administration** et la direction sont les derniers arbitres : ils portent la responsabilité de gérer l'entreprise efficacement **et** de tenir compte des enjeux sociaux et environnementaux, **pas seulement du minimum légal**.
+fil: Une entreprise publie un beau rapport RSE mais ses comptes ne sont pas contrôlés : le rapport n'a pas de base solide. (exemple ajouté)
+-- box | Ce qu'est une bonne gouvernance interne | Quels piliers soutiennent la RSE ? 
+txt: **Comptabilité transparente**.
+txt: **Vrai contrôle** des pratiques d'affaires.
+txt: **Audit indépendant** régulier.
+txt: Ce sont les mêmes mécanismes (contrôles internes, reporting transparent, responsabilité) dont l'entreprise a besoin pour tout le reste.
+trap: **Cause et effet** : une bonne gouvernance **ne garantit pas** une vraie RSE (une entreprise bien gouvernée peut sous-investir socialement). Mais une gouvernance faible rend la RSE **impossible à tenir** dans la durée.
+
+== 2 | t2 | satyam | Le cas Satyam (et Enron)
+-- box | Satyam Computer Services | Que s'est-il passé chez Satyam ? | *
+txt: **Qui** : une société informatique indienne (software firm), jadis réputée.
+txt: **Image** : un vrai acteur RSE en apparence : il finançait des **fondations caritatives** et un service d'ambulances réputé, le **108 Ambulance Service**.
+txt: **Fait** : une **fraude comptable de plusieurs milliards de dollars** éclate en **2009**.
+txt: **Conséquence** : les programmes caritatifs et communautaires financés par l'entreprise **s'effondrent** avec le reste de l'activité, et sa crédibilité aussi.
+txt: **Leçon** : la RSE bâtie sur une gouvernance faible n'a **aucun fondement réel**.
+trap: L'article ne donne **aucun montant précis** : ne cite pas de chiffre en dehors du texte.
+-- box | Enron : le même schéma | Quel parallèle l'article fait-il avec Enron ? 
+txt: Une entreprise qui affichait des signes extérieurs d'**engagement envers ses parties prenantes**, alors que ses pratiques comptables internes étaient **fondamentalement malhonnêtes**.
+txt: Investisseurs et régulateurs auraient dû y voir un **signal d'alerte** bien plus tôt.
+
+== 3 | t3 | acteurs | Actionnaires, parties prenantes, lanceurs d'alerte
+-- box | Le rôle des actionnaires et des parties prenantes | Comment poussent-ils vers une meilleure gouvernance ? | *
+txt: Salariés, actionnaires et autres parties prenantes ne sont **pas des observateurs passifs**.
+txt: **Shareholder activism** et **stakeholder involvement** : le pouvoir collectif d'orienter le conseil et la direction vers une meilleure gouvernance et une RSE plus crédible.
+txt: **Consommateurs** et **groupes de pression** : ils agissent en « votant avec leur portefeuille » et en gardant l'attention du public sur les actes des entreprises.
+-- box | Les lanceurs d'alerte | Pourquoi protéger les whistleblowers ? | *
+txt: Un **whistleblower** signale une activité illégale ou malhonnête.
+txt: **Protection** des lanceurs d'alerte et **mécanismes internes de réclamation** : un salarié doit pouvoir signaler un problème **sans crainte**.
+txt: Une entreprise qui rend cela sûr détecte plus tôt un échec « à la Satyam », avant le scandale public.
+fil: Un comptable découvre des écritures fictives et peut le signaler en interne sans risque pour son emploi : le problème est traité tôt. (exemple ajouté)
+
+== 4 | t4 | signaux | Signaux d'alerte, nuance et oral
+-- box | Quatre signaux que la RSE dépasse la gouvernance | Que regarder quand on évalue une entreprise ? | *
+txt: Un message **RSE** très visible, mais un conseil **peu indépendant** ou un **actionnariat concentré** sans contrôle externe.
+txt: Des dépenses RSE **difficiles à vérifier** face aux comptes audités.
+txt: Des **règlements avec les régulateurs** ou des résultats **retraités**, parallèlement à un programme RSE actif : les problèmes sont gérés par l'image, pas corrigés.
+txt: Une **rémunération des dirigeants** qui récompense le court terme alors que le discours vante le long terme.
+trap: Aucun de ces signes **ne prouve** une fraude à lui seul : ensemble, ils invitent à une **prudence raisonnable**.
+-- box | Plan de réponse à l'oral (5 minutes) | Peut-on être socialement responsable sans être bien géré ? | *
+txt: **Question** : Can a company be socially responsible if it is not well-managed ?
+txt: **Position** : non, pas durablement ; la bonne gestion est **nécessaire** mais **pas suffisante**.
+txt: **Plan** : 1. introduction (définitions) → 2. good management → 3. Satyam → 4. stakeholders → 5. conclusion.
+txt: **Nuance** : une entreprise bien gérée peut ne pas investir dans le social ou l'environnement.
+memo[Conseil]: Apprends le **plan en cinq étapes**, pas chaque phrase par cœur.
+ex[Ajouté]: « Good governance is necessary for CSR, but it is not sufficient. »
+
+== 5 | t5 | vocab | Vocabulaire et traductions
+-- table | Le vocabulaire du corrigé | Anglais | Français | Synonyme ou définition
+| corporate governance | gouvernance d'entreprise | company oversight and control
+| social responsibility | responsabilité sociale | ethical commitment
+| board of directors | conseil d'administration | a group responsible for supervising and guiding a company
+| shareholders | actionnaires | people who own shares in a company
+| stakeholders | parties prenantes | people or groups affected by a company's activities
+| whistleblower | lanceur d'alerte | a person who reports illegal or dishonest activity
+| accounting fraud | fraude comptable | financial deception
+| financial statements | états financiers | financial reports
+| internal controls | contrôles internes | monitoring procedures
+| transparency | transparence | openness
+| audit | audit | an official check of a company's accounts
+trap[Attention]: **Shareholders** (actionnaires, détiennent des parts) ≠ **stakeholders** (parties prenantes : tous ceux que l'entreprise touche).
+-- table | Phrases clés à traduire | Français | Anglais
+| La gouvernance d'entreprise est essentielle au bon fonctionnement d'une société. | **Corporate governance is essential to the proper functioning of a company.**
+| Notre entreprise investit actuellement dans des projets sociaux et environnementaux. | **Our company is currently investing in social and environmental projects.**
+| Les actionnaires demandent régulièrement des informations financières fiables. | **Shareholders regularly ask for reliable financial information.**
+| Les salariés doivent pouvoir signaler les problèmes sans avoir peur. | **Employees must be able to report problems without fear.**
+| Une bonne communication ne suffit pas : les entreprises doivent aussi agir de manière responsable. | **Good communication is not enough: companies must also act responsibly.**
+memo[Rappel]: Present continuous pour **currently** ; present simple pour **regularly**.
+
+== 6 | t0 | reciter | À réciter
+-- table | Gouvernance et RSE en un coup d'œil | Question | Réponse
+| Lien gouvernance / RSE | Deux faces d'une même pièce ; gouvernance d'abord
+| Cas Satyam | Éditeur indien, RSE réelle, fraude comptable révélée en 2009, programmes effondrés
+| Parallèle | Enron : engagement affiché, comptes malhonnêtes
+| Rôle des actionnaires | Activisme actionnarial, implication des parties prenantes
+| Lanceurs d'alerte | Protection, mécanismes internes sûrs
+| Bonne gouvernance = bonne RSE ? | Non automatiquement : nécessaire, pas suffisant
+| Plan de l'oral | Introduction, good management, Satyam, stakeholders, conclusion

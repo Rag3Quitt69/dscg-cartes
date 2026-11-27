@@ -1,0 +1,352 @@
+<title>Gouvernance d'entreprise et RSE : deux faces d'une même pièce</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout : chaque notion est une bande à trois colonnes fixes, Majeure | Mineure | Conclusion.
+   La position ne change jamais, pour que la mémoire spatiale aide. Une teinte par étape de la vie du contrat. */
+:root{
+  --bg:#f4f6fa; --surface:#ffffff; --ink:#172033; --muted:#566178; --line:#dce1ea; --wash:#eef1f6;
+  --s0:#44506a; --s0s:#e9ecf2;
+  --s1:#0b7a75; --s1s:#dff3f1;
+  --s2:#2a5bd7; --s2s:#e3ebfd;
+  --s3:#7440c4; --s3s:#efe6fb;
+  --s4:#33793a; --s4s:#e3f2e4;
+  --s5:#bf3350; --s5s:#fbe5ea;
+  --nul:#b3261e; --nuls:#fde7e5; --di:#8a5a00; --dis:#fdf0d0; --exe:#1f6f43; --exes:#def3e6; --cl:#5b3fb5; --cls:#ebe6fb;
+  --display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --body:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#10141c; --surface:#181d28; --ink:#e9edf5; --muted:#9ba6bb; --line:#2b3344; --wash:#1f2532;
+  --s0:#aab4c8; --s0s:#232a38;
+  --s1:#4fd0c8; --s1s:#12302f;
+  --s2:#86a8ff; --s2s:#1a2747;
+  --s3:#c19bff; --s3s:#2a1f45;
+  --s4:#7fd088; --s4s:#182f1c;
+  --s5:#ff8fa5; --s5s:#3d1a24;
+  --nul:#ff9a92; --nuls:#3f1b19; --di:#f2c261; --dis:#3a2c0c; --exe:#7fd9a4; --exes:#143021; --cl:#bfaaff; --cls:#2a2148;
+  color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#10141c; --surface:#181d28; --ink:#e9edf5; --muted:#9ba6bb; --line:#2b3344; --wash:#1f2532;
+  --s0:#aab4c8; --s0s:#232a38;
+  --s1:#4fd0c8; --s1s:#12302f;
+  --s2:#86a8ff; --s2s:#1a2747;
+  --s3:#c19bff; --s3s:#2a1f45;
+  --s4:#7fd088; --s4s:#182f1c;
+  --s5:#ff8fa5; --s5s:#3d1a24;
+  --nul:#ff9a92; --nuls:#3f1b19; --di:#f2c261; --dis:#3a2c0c; --exe:#7fd9a4; --exes:#143021; --cl:#bfaaff; --cls:#2a2148;
+  color-scheme:dark }
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5}
+.wrap{max-width:1060px;margin:0 auto;padding-block:28px 96px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:36px}
+h1,h2,h3,h4,p,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--s2);outline-offset:2px;border-radius:4px}
+
+/* En-tête */
+.top{display:flex;flex-direction:column;gap:14px}
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(34px,6vw,54px);line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
+.lede{max-width:62ch;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:14px;color:var(--muted)}
+
+/* Pastilles de sanction : la couleur dit la famille */
+.chip{display:inline-block;font-weight:700;font-size:13.5px;line-height:1.25;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.chip.nul{background:var(--nuls);color:var(--nul)}
+.chip.di{background:var(--dis);color:var(--di)}
+.chip.exe{background:var(--exes);color:var(--exe)}
+.chip.cl{background:var(--cls);color:var(--cl)}
+.art{font-family:var(--mono);font-size:12.5px;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:1px 6px;white-space:nowrap}
+.stage:not(#arrets) .art{display:none}
+.core{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--h);border:1.5px solid var(--h);border-radius:4px;padding:1px 6px;white-space:nowrap}
+
+/* Parcours : les 4 questions */
+.path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.path a{display:flex;flex-direction:column;gap:6px;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;border-top:5px solid var(--h)}
+.path b{font-family:var(--display);font-weight:600;font-size:17px;line-height:1.2}
+.path span{font-size:13.5px;color:var(--muted)}
+.path .no{color:var(--h);font-weight:700}
+
+/* Méthode */
+.method{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface)}
+.method li{padding:12px 14px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:4px;min-width:0}
+.method li:first-child{border-left:0}
+.method b{font-family:var(--display);font-weight:600;font-size:16px}
+.method span{font-size:13.5px;color:var(--muted)}
+.method i{font-style:normal;font-family:var(--mono);font-size:12px;color:var(--muted)}
+
+/* Étapes */
+.stage{display:flex;flex-direction:column;gap:16px;--h:var(--s0);--hs:var(--s0s)}
+.t0{--h:var(--s0);--hs:var(--s0s)} .t1{--h:var(--s1);--hs:var(--s1s)} .t2{--h:var(--s2);--hs:var(--s2s)}
+.t3{--h:var(--s3);--hs:var(--s3s)} .t4{--h:var(--s4);--hs:var(--s4s)} .t5{--h:var(--s5);--hs:var(--s5s)}
+.stage>h2{display:flex;align-items:center;gap:12px;font-family:var(--display);font-weight:800;font-size:clamp(24px,3.6vw,32px);letter-spacing:-.01em;line-height:1.1}
+.stage>h2 .n{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--h);color:var(--surface);font-size:20px}
+.stage>h2 small{font-family:var(--body);font-weight:400;font-size:14px;color:var(--muted);letter-spacing:0}
+
+/* Carte syllogisme */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.card>header{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:14px 18px 0}
+.card h3{font-family:var(--display);font-weight:600;font-size:21px;line-height:1.2;margin-right:auto}
+.q{padding:6px 18px 14px;font-size:17px;color:var(--h);font-weight:700}
+.syl{display:grid;grid-template-columns:1.25fr 1fr 1fr;border-top:1px solid var(--line)}
+.zone{padding:14px 18px 16px;min-width:0;border-left:1px solid var(--line);position:relative}
+.zone:first-child{border-left:0}
+.zone h4{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.zone h4 b{color:var(--h);font-weight:500}
+.maj{background:var(--hs)}
+.zbody{display:flex;flex-direction:column;gap:8px}
+.zbody ul{display:flex;flex-direction:column;gap:6px}
+.check li{padding-left:26px;position:relative}
+.check li::before{content:"";position:absolute;left:0;top:.28em;width:15px;height:15px;border:2px solid var(--h);border-radius:3px}
+.dots li{padding-left:16px;position:relative}
+.dots li::before{content:"";position:absolute;left:2px;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--h)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.never{color:var(--muted);font-size:15px}
+.foot{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
+.ex,.trap,.memo{padding:10px 18px;font-size:15.5px}
+.ex+.trap,.ex+.memo,.trap+.memo,.memo+.ex,.memo+.trap,.trap+.ex{border-top:1px dashed var(--line)}
+.tag{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;margin-right:8px;padding:1px 6px;border-radius:4px;background:var(--wash);color:var(--muted)}
+.trap .tag{background:var(--nuls);color:var(--nul)}
+.memo .tag{background:var(--hs);color:var(--h)}
+.memo b{font-family:var(--display);font-weight:800;letter-spacing:.04em;color:var(--h)}
+
+/* Tuiles */
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tiles.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.tile h3{font-family:var(--display);font-weight:600;font-size:19px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.tile p{font-size:15.5px}
+
+/* Tableaux de comparaison */
+.tw{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+caption{caption-side:top;text-align:left;padding:12px 16px 10px;font-family:var(--display);font-weight:600;font-size:19px}
+th,td{text-align:left;vertical-align:top;padding:9px 14px;border-top:1px solid var(--line)}
+thead th{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);background:var(--hs)}
+tbody th{font-weight:700;min-width:8.5em;color:var(--h)}
+td .chip{margin:1px 0}
+td .art{margin-left:2px}
+
+.eg{font-size:14.5px;color:var(--muted)}
+.eg b{color:var(--h)}
+td.eg{font-size:14.5px;color:var(--muted);min-width:11em}
+.note{font-size:15.5px;color:var(--muted);max-width:75ch}
+.note b{color:var(--ink)}
+footer{border-top:1px solid var(--line);padding-top:18px;display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--muted)}
+footer a{text-decoration:underline;text-underline-offset:2px}
+
+/* Mode test : on cache la règle et la sanction, on récite, on touche pour vérifier */
+#toggle{position:fixed;z-index:20;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));font:700 16px var(--body);color:var(--surface);background:var(--ink);border:0;border-radius:999px;padding:12px 20px;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+#toggle[aria-pressed="true"]{background:var(--s5);color:var(--surface)}
+body.test .hideable{cursor:pointer}
+body.test .hideable:not(.shown)>.zbody{visibility:hidden}
+body.test .zone.hideable:not(.shown)::after{content:"Récite, puis touche pour vérifier";position:absolute;inset:38px 18px auto 18px;font-size:14.5px;color:var(--muted);border:1.5px dashed var(--h);border-radius:8px;padding:10px 12px;background:var(--surface)}
+body.test tbody tr{cursor:pointer}
+body.test tbody tr:not(.shown) td{color:transparent}
+body.test tbody tr:not(.shown) td *{visibility:hidden}
+body.test tbody tr:not(.shown) td{background:repeating-linear-gradient(135deg,transparent 0 7px,var(--wash) 7px 9px)}
+body.test .hid:not(.shown){cursor:pointer}
+body.test .hid:not(.shown) .v{visibility:hidden}
+.teststate{display:none}
+body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-size:14px;color:var(--muted)}
+
+@media (max-width:820px){
+  .path{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .method{grid-template-columns:1fr}
+  .method li{border-left:0;border-top:1px solid var(--line);flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+  .method li:first-child{border-top:0}
+  .syl{grid-template-columns:1fr}
+  .zone{border-left:0;border-top:1px solid var(--line)}
+  .zone:first-child{border-top:0}
+  .tiles,.tiles.two{grid-template-columns:1fr}
+  .tw table{min-width:620px}
+}
+@media (max-width:460px){ .path{grid-template-columns:1fr} }
+@media print{
+  #toggle,.teststate{display:none!important}
+  body{background:#fff;font-size:11.5pt}
+  .wrap{gap:18px;padding-block:0}
+  .card,.tile,.tw,.path a,.method{break-inside:avoid}
+  .stage>h2{break-after:avoid}
+  body.test .hideable>.zbody,body.test td *{visibility:visible!important}
+}
+</style>
+
+<style>
+.box .bbody{padding:4px 18px 16px;display:flex;flex-direction:column;gap:8px}
+.box .blist{list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:4px}
+.box .blist li::marker{color:var(--h)}
+.zbody ul:not(.check){list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:4px;margin-top:4px}
+.zbody ul:not(.check) li::marker{color:var(--h)}
+.tile ul{list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:3px;font-size:15px}
+.tile ul li::marker{color:var(--h)}
+.tile ul+p{margin-top:8px}
+@media (max-width:760px){.tw table:not(:has(tr>:nth-child(3))){min-width:0}}
+</style>
+<div class="wrap">
+
+<header class="top">
+  <p class="eyebrow">DSCG · UE 6 · Anglais des affaires · Class 5</p>
+  <h1>Gouvernance d'entreprise et RSE : deux faces d'une même pièce</h1>
+  <p class="lede">Class 5 lit l'article « CSR and Corporate Governance: Two Sides of the Same Coin » et le travaille par une fiche d'exercices (vocabulaire, compréhension, traduction, oral de 5 minutes) avec son corrigé. L'idée à défendre : <b>sans bonne gouvernance interne, pas de RSE crédible</b>. Le cas <b>Satyam</b> sert de preuve, et un plan en cinq étapes permet de répondre à l'oral.</p>
+</header>
+
+<section class="stage t1" id="idee">
+  <h2><span class="n">1</span>L'idée centrale : la gouvernance d'abord</h2>
+  <article class="card box">
+    <header><h3>Gouvernance et RSE : deux faces d'une même pièce</h3><span class="core">Par cœur</span></header>
+    <p class="q">Quel est le lien entre gouvernance et RSE ?</p>
+    <div class="bbody"><p>La <b>RSE</b> (corporate social responsibility) est une <b>extension naturelle</b> de la bonne gouvernance, pas une initiative séparée.</p><p>Une entreprise <b>bien gouvernée en interne</b> est capable d'être crédiblement responsable <b>à l'extérieur</b> : être un « bon citoyen », c'est les deux.</p><p>Une entreprise qui ne pratique pas la bonne gouvernance en interne ne maintiendra pas une vraie conscience sociale, <b>même avec un beau discours RSE</b>.</p><p>Le <b>conseil d'administration</b> et la direction sont les derniers arbitres : ils portent la responsabilité de gérer l'entreprise efficacement <b>et</b> de tenir compte des enjeux sociaux et environnementaux, <b>pas seulement du minimum légal</b>.</p></div>
+    <div class="foot"><p class="ex"><span class="tag">Fil rouge</span>Une entreprise publie un beau rapport RSE mais ses comptes ne sont pas contrôlés : le rapport n'a pas de base solide. (exemple ajouté)</p></div>
+  </article>
+
+  <article class="card box">
+    <header><h3>Ce qu'est une bonne gouvernance interne</h3></header>
+    <p class="q">Quels piliers soutiennent la RSE ?</p>
+    <div class="bbody"><p><b>Comptabilité transparente</b>.</p><p><b>Vrai contrôle</b> des pratiques d'affaires.</p><p><b>Audit indépendant</b> régulier.</p><p>Ce sont les mêmes mécanismes (contrôles internes, reporting transparent, responsabilité) dont l'entreprise a besoin pour tout le reste.</p></div>
+    <div class="foot"><p class="trap"><span class="tag">Piège</span><b>Cause et effet</b> : une bonne gouvernance <b>ne garantit pas</b> une vraie RSE (une entreprise bien gouvernée peut sous-investir socialement). Mais une gouvernance faible rend la RSE <b>impossible à tenir</b> dans la durée.</p></div>
+  </article>
+</section>
+
+<section class="stage t2" id="satyam">
+  <h2><span class="n">2</span>Le cas Satyam (et Enron)</h2>
+  <article class="card box">
+    <header><h3>Satyam Computer Services</h3><span class="core">Par cœur</span></header>
+    <p class="q">Que s'est-il passé chez Satyam ?</p>
+    <div class="bbody"><p><b>Qui</b> : une société informatique indienne (software firm), jadis réputée.</p><p><b>Image</b> : un vrai acteur RSE en apparence : il finançait des <b>fondations caritatives</b> et un service d'ambulances réputé, le <b>108 Ambulance Service</b>.</p><p><b>Fait</b> : une <b>fraude comptable de plusieurs milliards de dollars</b> éclate en <b>2009</b>.</p><p><b>Conséquence</b> : les programmes caritatifs et communautaires financés par l'entreprise <b>s'effondrent</b> avec le reste de l'activité, et sa crédibilité aussi.</p><p><b>Leçon</b> : la RSE bâtie sur une gouvernance faible n'a <b>aucun fondement réel</b>.</p></div>
+    <div class="foot"><p class="trap"><span class="tag">Piège</span>L'article ne donne <b>aucun montant précis</b> : ne cite pas de chiffre en dehors du texte.</p></div>
+  </article>
+
+  <article class="card box">
+    <header><h3>Enron : le même schéma</h3></header>
+    <p class="q">Quel parallèle l'article fait-il avec Enron ?</p>
+    <div class="bbody"><p>Une entreprise qui affichait des signes extérieurs d'<b>engagement envers ses parties prenantes</b>, alors que ses pratiques comptables internes étaient <b>fondamentalement malhonnêtes</b>.</p><p>Investisseurs et régulateurs auraient dû y voir un <b>signal d'alerte</b> bien plus tôt.</p></div>
+    
+  </article>
+</section>
+
+<section class="stage t3" id="acteurs">
+  <h2><span class="n">3</span>Actionnaires, parties prenantes, lanceurs d'alerte</h2>
+  <article class="card box">
+    <header><h3>Le rôle des actionnaires et des parties prenantes</h3><span class="core">Par cœur</span></header>
+    <p class="q">Comment poussent-ils vers une meilleure gouvernance ?</p>
+    <div class="bbody"><p>Salariés, actionnaires et autres parties prenantes ne sont <b>pas des observateurs passifs</b>.</p><p><b>Shareholder activism</b> et <b>stakeholder involvement</b> : le pouvoir collectif d'orienter le conseil et la direction vers une meilleure gouvernance et une RSE plus crédible.</p><p><b>Consommateurs</b> et <b>groupes de pression</b> : ils agissent en « votant avec leur portefeuille » et en gardant l'attention du public sur les actes des entreprises.</p></div>
+    
+  </article>
+
+  <article class="card box">
+    <header><h3>Les lanceurs d'alerte</h3><span class="core">Par cœur</span></header>
+    <p class="q">Pourquoi protéger les whistleblowers ?</p>
+    <div class="bbody"><p>Un <b>whistleblower</b> signale une activité illégale ou malhonnête.</p><p><b>Protection</b> des lanceurs d'alerte et <b>mécanismes internes de réclamation</b> : un salarié doit pouvoir signaler un problème <b>sans crainte</b>.</p><p>Une entreprise qui rend cela sûr détecte plus tôt un échec « à la Satyam », avant le scandale public.</p></div>
+    <div class="foot"><p class="ex"><span class="tag">Fil rouge</span>Un comptable découvre des écritures fictives et peut le signaler en interne sans risque pour son emploi : le problème est traité tôt. (exemple ajouté)</p></div>
+  </article>
+</section>
+
+<section class="stage t4" id="signaux">
+  <h2><span class="n">4</span>Signaux d'alerte, nuance et oral</h2>
+  <article class="card box">
+    <header><h3>Quatre signaux que la RSE dépasse la gouvernance</h3><span class="core">Par cœur</span></header>
+    <p class="q">Que regarder quand on évalue une entreprise ?</p>
+    <div class="bbody"><p>Un message <b>RSE</b> très visible, mais un conseil <b>peu indépendant</b> ou un <b>actionnariat concentré</b> sans contrôle externe.</p><p>Des dépenses RSE <b>difficiles à vérifier</b> face aux comptes audités.</p><p>Des <b>règlements avec les régulateurs</b> ou des résultats <b>retraités</b>, parallèlement à un programme RSE actif : les problèmes sont gérés par l'image, pas corrigés.</p><p>Une <b>rémunération des dirigeants</b> qui récompense le court terme alors que le discours vante le long terme.</p></div>
+    <div class="foot"><p class="trap"><span class="tag">Piège</span>Aucun de ces signes <b>ne prouve</b> une fraude à lui seul : ensemble, ils invitent à une <b>prudence raisonnable</b>.</p></div>
+  </article>
+
+  <article class="card box">
+    <header><h3>Plan de réponse à l'oral (5 minutes)</h3><span class="core">Par cœur</span></header>
+    <p class="q">Peut-on être socialement responsable sans être bien géré ?</p>
+    <div class="bbody"><p><b>Question</b> : Can a company be socially responsible if it is not well-managed ?</p><p><b>Position</b> : non, pas durablement ; la bonne gestion est <b>nécessaire</b> mais <b>pas suffisante</b>.</p><p><b>Plan</b> : 1. introduction (définitions) → 2. good management → 3. Satyam → 4. stakeholders → 5. conclusion.</p><p><b>Nuance</b> : une entreprise bien gérée peut ne pas investir dans le social ou l'environnement.</p></div>
+    <div class="foot"><p class="memo"><span class="tag">Conseil</span>Apprends le <b>plan en cinq étapes</b>, pas chaque phrase par cœur.</p><p class="ex"><span class="tag">Ajouté</span>« Good governance is necessary for CSR, but it is not sufficient. »</p></div>
+  </article>
+</section>
+
+<section class="stage t5" id="vocab">
+  <h2><span class="n">5</span>Vocabulaire et traductions</h2>
+  <div class="tw"><table>
+    <caption>Le vocabulaire du corrigé</caption>
+    <thead><tr><th>Anglais</th><th>Français</th><th>Synonyme ou définition</th></tr></thead>
+    <tbody>
+      <tr><th>corporate governance</th><td>gouvernance d'entreprise</td><td>company oversight and control</td></tr>
+      <tr><th>social responsibility</th><td>responsabilité sociale</td><td>ethical commitment</td></tr>
+      <tr><th>board of directors</th><td>conseil d'administration</td><td>a group responsible for supervising and guiding a company</td></tr>
+      <tr><th>shareholders</th><td>actionnaires</td><td>people who own shares in a company</td></tr>
+      <tr><th>stakeholders</th><td>parties prenantes</td><td>people or groups affected by a company's activities</td></tr>
+      <tr><th>whistleblower</th><td>lanceur d'alerte</td><td>a person who reports illegal or dishonest activity</td></tr>
+      <tr><th>accounting fraud</th><td>fraude comptable</td><td>financial deception</td></tr>
+      <tr><th>financial statements</th><td>états financiers</td><td>financial reports</td></tr>
+      <tr><th>internal controls</th><td>contrôles internes</td><td>monitoring procedures</td></tr>
+      <tr><th>transparency</th><td>transparence</td><td>openness</td></tr>
+      <tr><th>audit</th><td>audit</td><td>an official check of a company's accounts</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot"><p class="trap"><span class="tag">Attention</span><b>Shareholders</b> (actionnaires, détiennent des parts) ≠ <b>stakeholders</b> (parties prenantes : tous ceux que l'entreprise touche).</p></div></div>
+
+  <div class="tw"><table>
+    <caption>Phrases clés à traduire</caption>
+    <thead><tr><th>Français</th><th>Anglais</th></tr></thead>
+    <tbody>
+      <tr><th>La gouvernance d'entreprise est essentielle au bon fonctionnement d'une société.</th><td><b>Corporate governance is essential to the proper functioning of a company.</b></td></tr>
+      <tr><th>Notre entreprise investit actuellement dans des projets sociaux et environnementaux.</th><td><b>Our company is currently investing in social and environmental projects.</b></td></tr>
+      <tr><th>Les actionnaires demandent régulièrement des informations financières fiables.</th><td><b>Shareholders regularly ask for reliable financial information.</b></td></tr>
+      <tr><th>Les salariés doivent pouvoir signaler les problèmes sans avoir peur.</th><td><b>Employees must be able to report problems without fear.</b></td></tr>
+      <tr><th>Une bonne communication ne suffit pas : les entreprises doivent aussi agir de manière responsable.</th><td><b>Good communication is not enough: companies must also act responsibly.</b></td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot"><p class="memo"><span class="tag">Rappel</span>Present continuous pour <b>currently</b> ; present simple pour <b>regularly</b>.</p></div></div>
+</section>
+
+<section class="stage t0" id="reciter">
+  <h2><span class="n">6</span>À réciter</h2>
+  <div class="tw"><table>
+    <caption>Gouvernance et RSE en un coup d'œil</caption>
+    <thead><tr><th>Question</th><th>Réponse</th></tr></thead>
+    <tbody>
+      <tr><th>Lien gouvernance / RSE</th><td>Deux faces d'une même pièce ; gouvernance d'abord</td></tr>
+      <tr><th>Cas Satyam</th><td>Éditeur indien, RSE réelle, fraude comptable révélée en 2009, programmes effondrés</td></tr>
+      <tr><th>Parallèle</th><td>Enron : engagement affiché, comptes malhonnêtes</td></tr>
+      <tr><th>Rôle des actionnaires</th><td>Activisme actionnarial, implication des parties prenantes</td></tr>
+      <tr><th>Lanceurs d'alerte</th><td>Protection, mécanismes internes sûrs</td></tr>
+      <tr><th>Bonne gouvernance = bonne RSE ?</th><td>Non automatiquement : nécessaire, pas suffisant</td></tr>
+      <tr><th>Plan de l'oral</th><td>Introduction, good management, Satyam, stakeholders, conclusion</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<footer>
+  <p>Sources : diaporama de la Class 5, article support (Management Study Guide, daté du 25 septembre 2026), fiche d'exercices et corrigé (Class 5 Worksheet and COMPLETED, Drive, UE 6 Anglais). Programme : arrêté du 4 août 2025 (UE 6, thème gouvernance et RSE). Aucun chiffre n'est donné sur Satyam par l'article : ne cite pas de montant. Les phrases marquées « ajouté » sont inventées pour l'usage.</p>
+</footer>
+
+</div>
+
+<button id="toggle" type="button" aria-pressed="false">Me tester</button>
+<p class="teststate" aria-live="polite">Récite la règle et la sanction, puis touche la zone pour vérifier.</p>
+
+<script>
+(function(){
+  var btn=document.getElementById('toggle');
+  function reveal(el){ el.classList.add('shown'); }
+  btn.addEventListener('click',function(){
+    var on=!document.body.classList.contains('test');
+    document.body.classList.toggle('test',on);
+    btn.setAttribute('aria-pressed',on?'true':'false');
+    btn.textContent=on?'Tout afficher':'Me tester';
+    document.querySelectorAll('.shown').forEach(function(e){e.classList.remove('shown')});
+    document.querySelectorAll('.hideable, tbody tr').forEach(function(e){
+      if(on){e.setAttribute('tabindex','0')}else{e.removeAttribute('tabindex')}
+    });
+  });
+  document.addEventListener('click',function(ev){
+    if(!document.body.classList.contains('test'))return;
+    var t=ev.target.closest('.hideable, tbody tr');
+    if(t)reveal(t);
+  });
+  document.addEventListener('keydown',function(ev){
+    if(!document.body.classList.contains('test'))return;
+    if(ev.key!=='Enter'&&ev.key!==' ')return;
+    var t=ev.target.closest&&ev.target.closest('.hideable, tbody tr');
+    if(t&&t===ev.target){ev.preventDefault();reveal(t)}
+  });
+})();
+</script>

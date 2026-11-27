@@ -1,0 +1,574 @@
+{
+ "schema": 1,
+ "deck": {
+  "id": "ue6-ch05",
+  "ue": "UE6",
+  "ueTitre": "Anglais des affaires",
+  "chapitre": 5,
+  "titre": "Gouvernance d'entreprise et RSE : deux faces d'une même pièce",
+  "themes": [
+   {
+    "id": "idee",
+    "titre": "L'idée centrale : la gouvernance d'abord",
+    "couleur": "sarcelle",
+    "ordre": 1
+   },
+   {
+    "id": "satyam",
+    "titre": "Le cas Satyam (et Enron)",
+    "couleur": "bleu",
+    "ordre": 2
+   },
+   {
+    "id": "acteurs",
+    "titre": "Actionnaires, parties prenantes, lanceurs d'alerte",
+    "couleur": "violet",
+    "ordre": 3
+   },
+   {
+    "id": "signaux",
+    "titre": "Signaux d'alerte, nuance et oral",
+    "couleur": "vert",
+    "ordre": 4
+   },
+   {
+    "id": "vocab",
+    "titre": "Vocabulaire et traductions",
+    "couleur": "rouge",
+    "ordre": 5
+   }
+  ]
+ },
+ "cards": [
+  {
+   "id": "ue6-ch05-001",
+   "theme": "idee",
+   "type": "regle",
+   "question": "Que signifie l'expression « two sides of the same coin » appliquée à la gouvernance et à la RSE ?",
+   "reponse": "La RSE est une **extension naturelle** de la bonne gouvernance : les deux sont **inséparables**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-002",
+   "theme": "idee",
+   "type": "regle",
+   "question": "Que signifie « CSR » ?",
+   "reponse": "**Corporate Social Responsibility** : la responsabilité sociétale (ou sociale) de l'entreprise.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-003",
+   "theme": "idee",
+   "type": "regle",
+   "question": "Pourquoi la gouvernance doit-elle venir avant la RSE selon l'article ?",
+   "reponse": "La RSE bâtie sur une gouvernance interne faible **n'a pas de fondement réel** : elle s'effondre quand l'échec de gouvernance apparaît.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-004",
+   "theme": "idee",
+   "type": "regle",
+   "question": "Qui porte la responsabilité finale des actions de l'entreprise ?",
+   "reponse": "Le **conseil d'administration** (board of directors) et la direction générale.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-005",
+   "theme": "idee",
+   "type": "regle",
+   "question": "Quels sont les trois piliers d'une bonne gouvernance interne cités ?",
+   "reponse": "**Comptabilité transparente**, **contrôle réel** des pratiques, **audit indépendant** régulier.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-006",
+   "theme": "idee",
+   "type": "regle",
+   "question": "Une bonne gouvernance garantit-elle une vraie RSE ?",
+   "reponse": "**Non** : une entreprise bien gouvernée peut sous-investir dans le social. Mais une gouvernance faible rend la RSE **impossible à tenir** durablement.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-007",
+   "theme": "idee",
+   "type": "qcm",
+   "question": "Pour l'article, la RSE est :",
+   "reponse": "La RSE est une **extension naturelle** de la bonne gouvernance.",
+   "source": "",
+   "choix": [
+    "une initiative séparée de la gouvernance",
+    "une extension naturelle de la bonne gouvernance",
+    "un substitut à la gouvernance",
+    "une obligation légale uniquement"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch05-008",
+   "theme": "idee",
+   "type": "qcm",
+   "question": "Que doit viser le conseil d'administration au-delà de la loi ?",
+   "reponse": "Il doit gérer efficacement **et** être attentif aux enjeux sociaux et environnementaux, **pas seulement conforme au minimum légal**.",
+   "source": "",
+   "choix": [
+    "Seulement le minimum légal",
+    "Une gestion efficace et une vraie attention aux enjeux sociaux et environnementaux",
+    "Uniquement les profits à court terme",
+    "Rien de plus que la conformité"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch05-009",
+   "theme": "idee",
+   "type": "qcm",
+   "question": "Quel est le lien de causalité défendu par l'article ?",
+   "reponse": "La gouvernance **faible** rend la RSE **impossible à tenir** ; la bonne gouvernance ne la garantit pas.",
+   "source": "",
+   "choix": [
+    "Bonne gouvernance garantit toujours la RSE",
+    "Gouvernance faible rend la RSE impossible à tenir",
+    "La RSE crée la bonne gouvernance",
+    "Gouvernance et RSE sont indépendantes"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch05-010",
+   "theme": "idee",
+   "type": "cas",
+   "question": "Traduis : « La gouvernance d'entreprise est essentielle au bon fonctionnement d'une société. »",
+   "reponse": "**Corporate governance is essential to the proper functioning of a company.**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-011",
+   "theme": "idee",
+   "type": "memo",
+   "question": "Comment résumer en une formule le lien gouvernance / RSE ?",
+   "reponse": "**Governance first**, CSR second : une bonne gouvernance est **nécessaire** mais **pas suffisante** pour une vraie RSE.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-012",
+   "theme": "satyam",
+   "type": "regle",
+   "question": "Qu'était Satyam Computer Services ?",
+   "reponse": "Une société **informatique indienne**, autrefois réputée.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-013",
+   "theme": "satyam",
+   "type": "regle",
+   "question": "Quelle image RSE Satyam avait-elle ?",
+   "reponse": "Un vrai acteur RSE en apparence : fondations caritatives et le **108 Ambulance Service**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-014",
+   "theme": "satyam",
+   "type": "regle",
+   "question": "Quel scandale a frappé Satyam, et quand ?",
+   "reponse": "Une **fraude comptable de plusieurs milliards de dollars**, révélée en **2009**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-015",
+   "theme": "satyam",
+   "type": "regle",
+   "question": "Qu'est-il arrivé aux programmes RSE de Satyam après la fraude ?",
+   "reponse": "Ils se sont **effondrés** avec le reste de l'activité, et la crédibilité de l'entreprise aussi.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-016",
+   "theme": "satyam",
+   "type": "regle",
+   "question": "Quelle leçon tirer du cas Satyam ?",
+   "reponse": "La RSE bâtie sur une gouvernance faible **n'a aucun fondement réel** : elle peut sembler crédible un temps, puis s'effondre.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-017",
+   "theme": "satyam",
+   "type": "regle",
+   "question": "Quel parallèle l'article fait-il avec Enron ?",
+   "reponse": "Enron affichait des signes d'**engagement envers ses parties prenantes** tandis que ses pratiques comptables étaient **malhonnêtes**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-018",
+   "theme": "satyam",
+   "type": "qcm",
+   "question": "Comment s'appelait le service d'ambulances financé par Satyam ?",
+   "reponse": "Le **108 Ambulance Service**.",
+   "source": "",
+   "choix": [
+    "999 Ambulance Service",
+    "108 Ambulance Service",
+    "112 Ambulance Service",
+    "911 Ambulance Service"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch05-019",
+   "theme": "satyam",
+   "type": "qcm",
+   "question": "En quelle année la fraude de Satyam a-t-elle été révélée ?",
+   "reponse": "En **2009**.",
+   "source": "",
+   "choix": [
+    "2001",
+    "2005",
+    "2009",
+    "2015"
+   ],
+   "bonne": 2
+  },
+  {
+   "id": "ue6-ch05-020",
+   "theme": "satyam",
+   "type": "qcm",
+   "question": "Que s'est-il passé à Satyam après la révélation de la fraude ?",
+   "reponse": "Les programmes caritatifs et communautaires se sont **effondrés**.",
+   "source": "",
+   "choix": [
+    "Les programmes RSE ont doublé",
+    "Les programmes RSE se sont effondrés",
+    "Rien n'a changé",
+    "La fraude a été niée"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch05-021",
+   "theme": "satyam",
+   "type": "cas",
+   "question": "Traduis : « La fraude comptable a ruiné la réputation de l'entreprise. »",
+   "reponse": "**The accounting fraud damaged the company's reputation.** (reprise de la phrase du cours sur Satyam)",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-022",
+   "theme": "satyam",
+   "type": "memo",
+   "question": "Quel enchaînement retenir pour présenter Satyam à l'oral ?",
+   "reponse": "**Qui** (société informatique indienne) → **image** (RSE réelle) → **fraude 2009** → **effondrement** → **leçon**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-023",
+   "theme": "acteurs",
+   "type": "regle",
+   "question": "Quel rôle jouent actionnaires et parties prenantes dans la gouvernance ?",
+   "reponse": "Ils ne sont **pas passifs** : par l'activisme actionnarial et l'implication des parties prenantes, ils orientent conseil et direction vers une meilleure gouvernance.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-024",
+   "theme": "acteurs",
+   "type": "regle",
+   "question": "Comment les consommateurs et les groupes de pression agissent-ils ?",
+   "reponse": "En « **votant avec leur portefeuille** » et en gardant l'attention du public sur les actes des entreprises.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-025",
+   "theme": "acteurs",
+   "type": "regle",
+   "question": "Qu'est-ce qu'un whistleblower ?",
+   "reponse": "Un **lanceur d'alerte** : une personne qui signale une activité illégale ou malhonnête.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-026",
+   "theme": "acteurs",
+   "type": "regle",
+   "question": "Pourquoi protéger les lanceurs d'alerte et prévoir des mécanismes de réclamation internes ?",
+   "reponse": "Pour qu'un salarié puisse **signaler un problème sans crainte** : on détecte plus tôt un échec « à la Satyam ».",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-027",
+   "theme": "acteurs",
+   "type": "qcm",
+   "question": "Quel terme désigne les personnes qui possèdent des parts d'une société ?",
+   "reponse": "**Shareholders** = actionnaires.",
+   "source": "",
+   "choix": [
+    "stakeholders",
+    "shareholders",
+    "whistleblowers",
+    "auditors"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch05-028",
+   "theme": "acteurs",
+   "type": "qcm",
+   "question": "Quel terme désigne les personnes ou groupes affectés par l'activité d'une entreprise ?",
+   "reponse": "**Stakeholders** = parties prenantes.",
+   "source": "",
+   "choix": [
+    "shareholders",
+    "stakeholders",
+    "directors",
+    "auditors"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch05-029",
+   "theme": "acteurs",
+   "type": "cas",
+   "question": "Traduis : « Les salariés doivent pouvoir signaler les problèmes sans avoir peur. »",
+   "reponse": "**Employees must be able to report problems without fear.**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-030",
+   "theme": "acteurs",
+   "type": "cas",
+   "question": "Traduis : « Les actionnaires demandent régulièrement des informations financières fiables. »",
+   "reponse": "**Shareholders regularly ask for reliable financial information.**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-031",
+   "theme": "signaux",
+   "type": "regle",
+   "question": "Quels sont les deux premiers signaux d'alerte d'une RSE en avance sur la gouvernance ?",
+   "reponse": "Un message RSE visible avec un conseil **peu indépendant** ou un actionnariat **concentré** ; des dépenses RSE **difficiles à vérifier** dans les comptes audités.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-032",
+   "theme": "signaux",
+   "type": "regle",
+   "question": "Quels sont les deux derniers signaux d'alerte ?",
+   "reponse": "Des **règlements avec les régulateurs** ou des résultats **retraités** malgré un programme RSE actif ; une **rémunération** des dirigeants qui récompense le court terme.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-033",
+   "theme": "signaux",
+   "type": "regle",
+   "question": "Un seul signal d'alerte prouve-t-il une fraude ?",
+   "reponse": "**Non** : ensemble, ils invitent à la **prudence** (scepticism), sans prouver une fraude.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-034",
+   "theme": "signaux",
+   "type": "regle",
+   "question": "Quelle position défendre à l'oral pour « Can a company be socially responsible if it is not well-managed ? »",
+   "reponse": "**Non, pas durablement** : la bonne gestion est **nécessaire mais pas suffisante**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-035",
+   "theme": "signaux",
+   "type": "regle",
+   "question": "Quel plan en cinq étapes pour l'oral de 5 minutes sur la gouvernance ?",
+   "reponse": "**Introduction**, **good management**, **Satyam case**, **stakeholders**, **conclusion**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-036",
+   "theme": "signaux",
+   "type": "qcm",
+   "question": "Quelle phrase résume la nuance de l'oral ?",
+   "reponse": "« Good governance is **necessary** for CSR, but **not sufficient**. »",
+   "source": "",
+   "choix": [
+    "Good governance is necessary but not sufficient",
+    "Good governance is useless",
+    "Governance and CSR are unrelated",
+    "CSR replaces governance"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "ue6-ch05-037",
+   "theme": "signaux",
+   "type": "qcm",
+   "question": "Lequel de ces éléments est un signal d'alerte ?",
+   "reponse": "Des **résultats retraités** parallèles à un programme RSE actif.",
+   "source": "",
+   "choix": [
+    "Un conseil très indépendant",
+    "Des dépenses RSE clairement détaillées",
+    "Des résultats retraités avec un programme RSE actif",
+    "Une rémunération liée au long terme"
+   ],
+   "bonne": 2
+  },
+  {
+   "id": "ue6-ch05-038",
+   "theme": "signaux",
+   "type": "memo",
+   "question": "Comment ne pas apprendre l'oral par cœur ?",
+   "reponse": "Apprends le **plan en 5 étapes** : introduction, good management, Satyam, stakeholders, conclusion.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-039",
+   "theme": "vocab",
+   "type": "regle",
+   "question": "Que signifie « corporate governance » ?",
+   "reponse": "**Gouvernance d'entreprise**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-040",
+   "theme": "vocab",
+   "type": "regle",
+   "question": "Comment dit-on « conseil d'administration » en anglais ?",
+   "reponse": "**board of directors**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-041",
+   "theme": "vocab",
+   "type": "regle",
+   "question": "Comment dit-on « actionnaires » en anglais ?",
+   "reponse": "**shareholders**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-042",
+   "theme": "vocab",
+   "type": "regle",
+   "question": "Comment dit-on « parties prenantes » en anglais ?",
+   "reponse": "**stakeholders**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-043",
+   "theme": "vocab",
+   "type": "regle",
+   "question": "Comment dit-on « lanceur d'alerte » en anglais ?",
+   "reponse": "**whistleblower**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-044",
+   "theme": "vocab",
+   "type": "regle",
+   "question": "Comment dit-on « fraude comptable » en anglais ?",
+   "reponse": "**accounting fraud**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-045",
+   "theme": "vocab",
+   "type": "regle",
+   "question": "Comment dit-on « états financiers » en anglais ?",
+   "reponse": "**financial statements**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-046",
+   "theme": "vocab",
+   "type": "regle",
+   "question": "Comment dit-on « contrôles internes » en anglais ?",
+   "reponse": "**internal controls**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-047",
+   "theme": "vocab",
+   "type": "regle",
+   "question": "Que signifie « transparency » ?",
+   "reponse": "**Transparence** (openness).",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-048",
+   "theme": "vocab",
+   "type": "regle",
+   "question": "Que signifie « audit » ?",
+   "reponse": "Un **contrôle officiel** des comptes d'une entreprise.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-049",
+   "theme": "vocab",
+   "type": "qcm",
+   "question": "Quel mot complète : « The accounting ___ at Satyam damaged the company's reputation. »",
+   "reponse": "**fraud** : l'accounting fraud de Satyam.",
+   "source": "",
+   "choix": [
+    "fraud",
+    "transparent",
+    "responsibility",
+    "employees"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "ue6-ch05-050",
+   "theme": "vocab",
+   "type": "qcm",
+   "question": "Quel mot complète : « Companies should be ___ about how they use money for CSR. »",
+   "reponse": "**transparent** : être transparent sur l'usage des fonds RSE.",
+   "source": "",
+   "choix": [
+    "fraud",
+    "transparent",
+    "employees",
+    "responsibility"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch05-051",
+   "theme": "vocab",
+   "type": "qcm",
+   "question": "Quel mot complète : « The board of directors has an important ___ for company decisions. »",
+   "reponse": "**responsibility** : la responsabilité des décisions.",
+   "source": "",
+   "choix": [
+    "responsibility",
+    "fraud",
+    "employees",
+    "transparent"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "ue6-ch05-052",
+   "theme": "vocab",
+   "type": "qcm",
+   "question": "Quel mot complète : « ___ should be able to report problems without fear. »",
+   "reponse": "**Employees** (salariés).",
+   "source": "",
+   "choix": [
+    "Employees",
+    "Fraud",
+    "Responsibility",
+    "Transparent"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "ue6-ch05-053",
+   "theme": "vocab",
+   "type": "cas",
+   "question": "Traduis : « Notre entreprise investit actuellement dans des projets sociaux et environnementaux. »",
+   "reponse": "**Our company is currently investing in social and environmental projects.**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch05-054",
+   "theme": "vocab",
+   "type": "cas",
+   "question": "Traduis : « Une bonne communication ne suffit pas : les entreprises doivent aussi agir de manière responsable. »",
+   "reponse": "**Good communication is not enough: companies must also act responsibly.**",
+   "source": ""
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+@eyebrow DSCG · UE 6 · Anglais des affaires · Class 4
+@title Le present perfect : présenter ventes et production
+@lede Class 4 apprend à présenter des **résultats** : ce qui s'est passé récemment et compte **encore maintenant**. Le **present perfect** s'oppose au **past simple**, qui date l'action. Le cours illustre le temps avec des chiffres de ventes et de production, et ouvre le thème gouvernance et RSE (cas Satyam, repris en Class 5). Les exemples marqués « ajouté » ne viennent pas du diaporama.
+@footer Sources : diaporama de la Class 4 (Drive, UE 6 Anglais) : leçon « The Present Perfect Tense: Presenting Sales and Production Data ». Programme : arrêté du 4 août 2025 (UE 6 Anglais des affaires). Les exercices de choix du temps et la vidéo « Satyam Scandal » du diaporama ne sont pas reproduits ; les exemples marqués « ajouté » sont inventés.
+
+== 1 | t1 | forme | Former le present perfect
+-- box | Pourquoi et comment | Pourquoi et comment emploie-t-on le present perfect ? | *
+txt: On l'emploie pour parler d'une chose **passée mais encore importante maintenant**.
+txt: Forme : **HAVE / HAS + participe passé**.
+txt: **Négation** : **haven't / hasn't** + participe passé.
+txt: **Question** : **have / has** placé **avant le sujet**.
+fil: We have increased our sales. Production has improved. The company has opened a new factory.
+-- table | Les trois formes | Forme | Modèle | Exemple
+| Affirmative | have / has + participe passé | **Production has improved.**
+| Négative | haven't / hasn't + participe passé | **Sales haven't increased** this month. / **Production hasn't reached** its target.
+| Question | Have / Has + sujet + participe passé ? | **Have sales increased ?** / **Has production improved ?**
+trap[Ajouté]: **has** pour he / she / it (production has improved), **have** pour I / you / we / they et les pluriels (sales have increased).
+
+== 2 | t2 | emplois | Les trois emplois en affaires
+-- box | A. Décrire un changement ou une tendance | Comment dire qu'un chiffre a évolué ? | *
+txt: On décrit un changement **sur une période**. Ce qui compte, c'est le **résultat aujourd'hui**, pas le moment précis du changement.
+fil: Sales **have increased** by 15 %. Production **has decreased** by 5 %. The number of orders **has improved**.
+-- box | B. Annoncer une réussite | Comment présenter ce que l'entreprise a atteint ? | *
+txt: Pour expliquer ce que l'entreprise a **réalisé**, avec des résultats positifs.
+fil: We **have reached** our annual sales target. We **have gained** 50 new customers. We **have reduced** delivery times.
+-- box | C. Parler d'une période non terminée | Quel temps quand la période n'est pas finie ? | *
+txt: La période **n'est pas terminée** : les résultats peuvent encore changer.
+fil: We **have sold** 5,000 products **this month**. We **have produced** 20,000 units **this year**. **So far**, we **have received** 150 orders.
+memo[Mémo]: Signaux : **this month, this year, so far, since, for**.
+
+== 3 | t3 | contraste | Present perfect ou past simple ?
+-- table | Le contraste du cours | Temps | Quand | Exemple
+| Present perfect | Résultat ou lien avec le **présent**, pas de moment précis fini | Sales **have increased** this year. We **have produced** 5,000 units this month. We **have reached** our target.
+| Past simple | Action **terminée**, à un moment précis du passé | Sales **increased** last year. We **produced** 5,000 units last month. We **reached** our target in June.
+-- box | La règle à retenir | Present perfect : pas de moment précis fini. Past simple : moment précis fini. | *
+txt: **Present perfect** : pas de moment précis terminé. We have sold 2,000 units **this month**.
+txt: **Past simple** : moment précis terminé. We sold 2,000 units **last month**.
+txt: En principe, on **n'emploie pas** le present perfect avec des expressions de temps **terminé** : **yesterday, last week, in 2024, two days ago**.
+trap: Sales have increased in 2024 est faux ; dis Sales increased in 2024. (exemple ajouté)
+-- tiles
+tile: Les quatre temps de l'exercice
+Present simple : habitude.
+Present continuous : en cours.
+Present perfect simple : lien avec le présent.
+Present perfect continuous : durée jusqu'à maintenant.
+tile: Et le past simple ?
+Il date l'action : -ed pour les verbes réguliers.
+Ex. They **reduced** costs **in June**. (ajouté)
+memo[Remarque]: Le diaporama ne détaille pas ici le present perfect continuous : sa règle est dans des captures d'écran non lues. Complète avec tes notes de cours.
+
+== 4 | t4 | gouvernance | Ouverture : gouvernance et RSE
+-- box | Un thème de la suite | De quoi parle la fin de la Class 4 ? 
+txt: Le thème annoncé : **Governance and CSR**, avec la question **« CSR and Corporate Governance: Two sides of the same coin? »**.
+txt: Un travail à la maison : regarder la vidéo **« Satyam Scandal »**.
+txt: Le contenu est développé en **Class 5**.
+trap[Ajouté]: Ne mélange pas les cartes : le cas Satyam est traité dans la fiche de la Class 5.
+
+== 5 | t0 | reciter | À réciter
+-- table | Present perfect : l'essentiel | Question | Réponse
+| Forme | have / has + participe passé
+| Négation | haven't / hasn't
+| Question | have / has avant le sujet
+| Emploi 1 | Changement ou tendance
+| Emploi 2 | Réussite, résultat
+| Emploi 3 | Période non terminée (this month, this year, so far)
+| Avec past simple | Moment précis fini : past simple
+-- table | Vocabulaire des ventes et de la production | Anglais | Français | Exemple
+| to reach a target | atteindre un objectif | We have reached our annual sales target.
+| to reduce | réduire | We have reduced delivery times.
+| to gain customers | gagner des clients | We have gained 50 new customers.
+| delivery time | délai de livraison | Delivery times have fallen. (ajouté)
+| so far | jusqu'à présent | So far, we have received 150 orders.

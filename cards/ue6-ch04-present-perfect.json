@@ -1,0 +1,443 @@
+{
+ "schema": 1,
+ "deck": {
+  "id": "ue6-ch04",
+  "ue": "UE6",
+  "ueTitre": "Anglais des affaires",
+  "chapitre": 4,
+  "titre": "Le present perfect : présenter ventes et production",
+  "themes": [
+   {
+    "id": "forme",
+    "titre": "Former le present perfect",
+    "couleur": "sarcelle",
+    "ordre": 1
+   },
+   {
+    "id": "emplois",
+    "titre": "Les trois emplois en affaires",
+    "couleur": "bleu",
+    "ordre": 2
+   },
+   {
+    "id": "contraste",
+    "titre": "Present perfect ou past simple ?",
+    "couleur": "violet",
+    "ordre": 3
+   },
+   {
+    "id": "gouvernance",
+    "titre": "Ouverture : gouvernance et RSE",
+    "couleur": "vert",
+    "ordre": 4
+   }
+  ]
+ },
+ "cards": [
+  {
+   "id": "ue6-ch04-001",
+   "theme": "forme",
+   "type": "regle",
+   "question": "Pourquoi emploie-t-on le present perfect ?",
+   "reponse": "Pour parler d'une chose **passée mais encore importante maintenant**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch04-002",
+   "theme": "forme",
+   "type": "regle",
+   "question": "Comment se forme le present perfect ?",
+   "reponse": "**have / has + participe passé** : Production has improved.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch04-003",
+   "theme": "forme",
+   "type": "regle",
+   "question": "Comment se forme la négation du present perfect ?",
+   "reponse": "**haven't / hasn't** + participe passé : Sales haven't increased this month.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch04-004",
+   "theme": "forme",
+   "type": "regle",
+   "question": "Comment forme-t-on une question au present perfect ?",
+   "reponse": "On place **have / has avant le sujet** : Have sales increased ?",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch04-005",
+   "theme": "forme",
+   "type": "regle",
+   "question": "Quand emploie-t-on has plutôt que have ?",
+   "reponse": "**has** avec he / she / it et un sujet singulier (production has improved) ; **have** avec I / you / we / they et les pluriels (sales have increased).",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch04-006",
+   "theme": "forme",
+   "type": "qcm",
+   "question": "« Production ___ improved. »",
+   "reponse": "Sujet singulier : **has** + participe passé : Production has improved.",
+   "source": "",
+   "choix": [
+    "have",
+    "has",
+    "is",
+    "are"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch04-007",
+   "theme": "forme",
+   "type": "qcm",
+   "question": "« Sales ___ increased by 15 %. »",
+   "reponse": "Sales est pluriel : **have** increased.",
+   "source": "",
+   "choix": [
+    "has",
+    "have",
+    "is",
+    "did"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch04-008",
+   "theme": "forme",
+   "type": "qcm",
+   "question": "Quelle phrase est une question correcte ?",
+   "reponse": "On place **have** avant le sujet : Have sales increased ?",
+   "source": "",
+   "choix": [
+    "Sales have increased ?",
+    "Have sales increased ?",
+    "Sales increased have ?",
+    "Do sales have increased ?"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch04-009",
+   "theme": "forme",
+   "type": "qcm",
+   "question": "Quelle forme négative est correcte ?",
+   "reponse": "**hasn't + participe passé** : Production hasn't reached its target.",
+   "source": "",
+   "choix": [
+    "Production hasn't reached its target",
+    "Production don't reached its target",
+    "Production hasn't reach its target",
+    "Production isn't reached its target"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "ue6-ch04-010",
+   "theme": "forme",
+   "type": "cas",
+   "question": "Traduis : « Nous avons réduit nos coûts de production. »",
+   "reponse": "**We have reduced our production costs.**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch04-011",
+   "theme": "forme",
+   "type": "cas",
+   "question": "Traduis : « La production n'a pas atteint son objectif. »",
+   "reponse": "**Production hasn't reached its target.**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch04-012",
+   "theme": "forme",
+   "type": "cas",
+   "question": "Complète : « The company ___ (open) a new factory. » (present perfect)",
+   "reponse": "**has opened** (The company has opened a new factory.)",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch04-013",
+   "theme": "forme",
+   "type": "memo",
+   "question": "Comment retenir la forme du present perfect ?",
+   "reponse": "**HAVE / HAS + participe passé** : une formule, trois formes (affirmative, négative, question).",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch04-014",
+   "theme": "emplois",
+   "type": "regle",
+   "question": "Quel est le premier emploi du present perfect en affaires ?",
+   "reponse": "**Décrire des changements et tendances** sur une période : Sales have increased by 15%.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch04-015",
+   "theme": "emplois",
+   "type": "regle",
+   "question": "Quel est le deuxième emploi du present perfect en affaires ?",
+   "reponse": "**Parler de réussites et de résultats** : We have reached our annual sales target.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch04-016",
+   "theme": "emplois",
+   "type": "regle",
+   "question": "Quel est le troisième emploi du present perfect en affaires ?",
+   "reponse": "Décrire des activités dans une **période non terminée** : We have sold 5,000 products this month.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch04-017",
+   "theme": "emplois",
+   "type": "regle",
+   "question": "Pourquoi emploie-t-on le present perfect pour une période non terminée ?",
+   "reponse": "Parce que la période n'est pas finie : **les résultats peuvent encore changer**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch04-018",
+   "theme": "emplois",
+   "type": "regle",
+   "question": "Quels signaux accompagnent le present perfect dans une période non terminée ?",
+   "reponse": "this month, this year, so far, since, for.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch04-019",
+   "theme": "emplois",
+   "type": "regle",
+   "question": "Que signifie « so far » ?",
+   "reponse": "**Jusqu'à présent** : So far, we have received 150 orders.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch04-020",
+   "theme": "emplois",
+   "type": "regle",
+   "question": "Que signifie « to reach a target » ?",
+   "reponse": "**Atteindre un objectif**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch04-021",
+   "theme": "emplois",
+   "type": "regle",
+   "question": "Comment dit-on « gagner 50 nouveaux clients » ?",
+   "reponse": "**to gain 50 new customers** : We have gained 50 new customers.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch04-022",
+   "theme": "emplois",
+   "type": "qcm",
+   "question": "« So far, we ___ 150 orders. »",
+   "reponse": "Période non terminée : present perfect, **have received**.",
+   "source": "",
+   "choix": [
+    "received",
+    "have received",
+    "are receiving",
+    "has received"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch04-023",
+   "theme": "emplois",
+   "type": "qcm",
+   "question": "« We ___ 20,000 units this year. »",
+   "reponse": "« This year » : période non terminée, **have produced**.",
+   "source": "",
+   "choix": [
+    "have produced",
+    "produced",
+    "produce",
+    "has produced"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "ue6-ch04-024",
+   "theme": "emplois",
+   "type": "qcm",
+   "question": "« Delivery times ___ (diminuer, résultat aujourd'hui). »",
+   "reponse": "Résultat aujourd'hui : present perfect, **have fallen**. (exemple ajouté)",
+   "source": "",
+   "choix": [
+    "have fallen",
+    "fell yesterday",
+    "are falling at",
+    "falls"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "ue6-ch04-025",
+   "theme": "emplois",
+   "type": "cas",
+   "question": "Traduis : « Nous avons vendu 5 000 produits ce mois-ci. »",
+   "reponse": "**We have sold 5,000 products this month.**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch04-026",
+   "theme": "emplois",
+   "type": "cas",
+   "question": "Traduis : « Nous avons réduit les délais de livraison. »",
+   "reponse": "**We have reduced delivery times.**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch04-027",
+   "theme": "emplois",
+   "type": "cas",
+   "question": "Traduis : « Jusqu'à présent, nous avons reçu 150 commandes. »",
+   "reponse": "**So far, we have received 150 orders.**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch04-028",
+   "theme": "emplois",
+   "type": "memo",
+   "question": "Comment mémoriser les trois emplois du present perfect en affaires ?",
+   "reponse": "**Changement**, **réussite**, **période non terminée**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch04-029",
+   "theme": "contraste",
+   "type": "regle",
+   "question": "Present perfect ou past simple : quelle différence selon le cours ?",
+   "reponse": "**Present perfect** : le résultat ou le lien avec le présent. **Past simple** : une action **terminée à un moment précis** du passé.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch04-030",
+   "theme": "contraste",
+   "type": "regle",
+   "question": "Pourquoi dit-on « We produced 5,000 units last month » ?",
+   "reponse": "« Last month » est un **moment terminé** : on emploie le **past simple**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch04-031",
+   "theme": "contraste",
+   "type": "regle",
+   "question": "Avec quelles expressions de temps évite-t-on le present perfect ?",
+   "reponse": "Avec un temps **terminé** : yesterday, last week, in 2024, two days ago.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch04-032",
+   "theme": "contraste",
+   "type": "qcm",
+   "question": "Quelle phrase est correcte pour un objectif atteint en juin ?",
+   "reponse": "« In June » est un moment **précis et terminé** : past simple, **reached**.",
+   "source": "",
+   "choix": [
+    "We have reached our target in June",
+    "We reached our target in June",
+    "We have reach our target in June",
+    "We reaching our target in June"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch04-033",
+   "theme": "contraste",
+   "type": "qcm",
+   "question": "Quelle phrase est correcte pour des ventes en hausse l'an dernier ?",
+   "reponse": "« Last year » est terminé : past simple, **increased**.",
+   "source": "",
+   "choix": [
+    "Sales have increased last year",
+    "Sales increased last year",
+    "Sales have increase last year",
+    "Sales increases last year"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch04-034",
+   "theme": "contraste",
+   "type": "qcm",
+   "question": "« Sales ___ this year. » (période en cours)",
+   "reponse": "« This year » n'est pas fini : present perfect, **have increased**.",
+   "source": "",
+   "choix": [
+    "increased",
+    "have increased",
+    "did increase",
+    "were increasing"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch04-035",
+   "theme": "contraste",
+   "type": "qcm",
+   "question": "Quelle phrase est correcte pour 2 000 unités vendues ce mois-ci ?",
+   "reponse": "Période non terminée : present perfect.",
+   "source": "",
+   "choix": [
+    "We have sold 2,000 units this month",
+    "We sold 2,000 units this month yesterday",
+    "We have sold 2,000 units yesterday",
+    "We sells 2,000 units this month"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "ue6-ch04-036",
+   "theme": "contraste",
+   "type": "cas",
+   "question": "Traduis : « Nous avons produit 5 000 unités le mois dernier. »",
+   "reponse": "**We produced 5,000 units last month.**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch04-037",
+   "theme": "contraste",
+   "type": "cas",
+   "question": "Traduis : « Nous avons atteint notre objectif en juin. »",
+   "reponse": "**We reached our target in June.**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch04-038",
+   "theme": "contraste",
+   "type": "cas",
+   "question": "Corrige : « Sales have increased in 2024. »",
+   "reponse": "**Sales increased in 2024.** (exemple ajouté)",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch04-039",
+   "theme": "contraste",
+   "type": "memo",
+   "question": "Quel critère pour choisir entre present perfect et past simple ?",
+   "reponse": "**Moment précis fini ?** Oui : past simple. Non : present perfect.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch04-040",
+   "theme": "gouvernance",
+   "type": "regle",
+   "question": "Quelle question ouvre le thème gouvernance et RSE en Class 4 ?",
+   "reponse": "« **CSR and Corporate Governance: Two sides of the same coin ?** »",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch04-041",
+   "theme": "gouvernance",
+   "type": "regle",
+   "question": "Quel travail est demandé à la maison en lien avec la gouvernance ?",
+   "reponse": "Regarder la vidéo « **Satyam Scandal** ».",
+   "source": ""
+  }
+ ]
+}
