@@ -659,6 +659,32 @@ label.kv { cursor: pointer; }
 
 .fiche-list { list-style: none; margin: 0; padding: 0; overflow: hidden; }
 .fiche-list li:first-child .row { border-top: 0; }
+.fiche-list li:first-child { border-top: 0; }
+.fiche-list .row-split .done-box { margin-left: 6px; }
+.fiche-list .row-split .row { padding-left: 4px; }
+.fiche-done .row-title { color: var(--muted); }
+.done-box {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.done-box-mark {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border: 2px solid var(--line);
+  border-radius: 7px;
+  font: 700 15px/1 var(--font-mono);
+  color: var(--surface);
+}
+.done-box[aria-checked="true"] .done-box-mark { background: var(--vert); border-color: var(--vert); }
 .fiche-list .row-title { font-weight: 700; }
 
 .reader {

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { UeNode } from '../cards/catalog.ts';
 import type { Deck } from '../cards/types.ts';
-import { ficheSections, ficheShelves } from './library.ts';
+import { ficheSections, ficheShelves, shortDay, toggleFicheDone } from './library.ts';
 
 const deck = (id: string, ue: string, chapitre: number, titre: string) =>
   ({ id, ue, ueTitre: `Titre ${ue}`, chapitre, titre, themes: [] }) as unknown as Deck;
@@ -61,4 +61,22 @@ describe('ficheSections', () => {
   it('returns nothing for a page without sections', () => {
     expect(ficheSections('<p>Rien</p>')).toEqual([]);
   });
+});
+
+describe('toggleFicheDone', () => {
+  it('ticks a fiche with the day, then unticks it', () => {
+    const once = toggleFicheDone({}, 'ue6-ch01', '2026-11-27');
+    expect(once).toEqual({ 'ue6-ch01': '2026-11-27' });
+    expect(toggleFicheDone(once, 'ue6-ch01', '2026-11-28')).toEqual({});
+  });
+
+  it('leaves the input untouched and keeps the other fiches', () => {
+    const done = { 'ue1-ch01': '2026-11-20' };
+    expect(toggleFicheDone(done, 'ue4-ch02', '2026-11-27')).toEqual({ 'ue1-ch01': '2026-11-20', 'ue4-ch02': '2026-11-27' });
+    expect(done).toEqual({ 'ue1-ch01': '2026-11-20' });
+  });
+});
+
+describe('shortDay', () => {
+  it('shows day/month', () => expect(shortDay('2026-11-27')).toBe('27/11'));
 });

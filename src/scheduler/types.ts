@@ -32,6 +32,8 @@ export interface Settings {
   introBufferDays: number;
   /** Weekly goal: study days per week. The rest day is free to choose (decision after milestone 5: 6). */
   daysPerWeek: number;
+  /** Fiches marked as done: deck id -> day it was ticked (YYYY-MM-DD). Synced with the settings. */
+  fichesFaites: Record<string, string>;
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -44,6 +46,7 @@ export const DEFAULT_SETTINGS: Settings = {
   appearance: 'auto',
   introBufferDays: 60,
   daysPerWeek: 6,
+  fichesFaites: {},
 };
 
 /** A card as the planner sees it: its id and where it sits in the catalog. Catalog order = new-card order. */

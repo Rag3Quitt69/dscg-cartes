@@ -1,11 +1,13 @@
 import { chapterLabel } from '../cards/catalog.ts';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
+import { FicheDoneBox } from '../components/FicheDoneBox.tsx';
 import { themeStyle } from '../components/themeStyle.ts';
 import { useAppData } from '../data/AppData.tsx';
 import { ficheUrl } from '../fiches/fiches.ts';
 import { prepareFiche, shareTheme } from '../fiches/frame.ts';
-import { ficheSections } from '../fiches/library.ts';
+import { ficheSections, toggleFicheDone } from '../fiches/library.ts';
+import { studyDayKey } from '../scheduler/day.ts';
 import { NotFound } from './NotFound.tsx';
 
 // The fiche's own sections get a little room under the reader's header when jumped to.
@@ -31,7 +33,7 @@ function saveScroll(deckId: string, y: number): void {
 /** A fiche read for itself, full screen, with its table of contents. */
 export function FicheScreen() {
   const { deckId = '' } = useParams();
-  const { catalog } = useAppData();
+  const { catalog, settings, updateSettings } = useAppData();
   const url = ficheUrl(deckId);
   const deck = useMemo(() => catalog.tree.flatMap((ue) => ue.chapters).find((ch) => ch.deck.id === deckId)?.deck, [catalog, deckId]);
   const frame = useRef<HTMLIFrameElement>(null);
@@ -92,6 +94,13 @@ export function FicheScreen() {
           {deck && <span className="label">{deck.ue} · {chapterLabel(deck.chapitre)}</span>}
           <span className="ellipsis">{title}</span>
         </div>
+        <FicheDoneBox
+          done={deckId in settings.fichesFaites}
+          title={title}
+          onToggle={() =>
+            void updateSettings({ fichesFaites: toggleFicheDone(settings.fichesFaites, deckId, studyDayKey(new Date(), settings.dayStartHour)) })
+          }
+        />
         {sections.length > 0 && (
           <button className="toc-btn" aria-expanded={tocOpen} onClick={() => setTocOpen((o) => !o)}>
             Sommaire

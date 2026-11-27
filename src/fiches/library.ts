@@ -65,3 +65,17 @@ export function ficheSections(html: string): FicheSection[] {
   }
   return sections;
 }
+
+/** Ticks or unticks a fiche. Returns a new map; `day` is the local YYYY-MM-DD of the tick. */
+export function toggleFicheDone(done: Readonly<Record<string, string>>, deckId: string, day: string): Record<string, string> {
+  const next = { ...done };
+  if (deckId in next) delete next[deckId];
+  else next[deckId] = day;
+  return next;
+}
+
+/** "27/11" for "2026-11-27": short, for the fiches list. */
+export function shortDay(day: string): string {
+  const m = /^\d{4}-(\d{2})-(\d{2})$/.exec(day);
+  return m ? `${m[2]}/${m[1]}` : day;
+}
