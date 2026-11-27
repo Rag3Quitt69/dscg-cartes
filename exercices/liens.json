@@ -1,0 +1,181 @@
+{
+ "schema": 1,
+ "exercices": [
+  {
+   "id": "ue1-ch01-ex01",
+   "ue": "UE1",
+   "chapitre": 1,
+   "titre": "Fiche d’exercices",
+   "enonce": {
+    "nom": "Fiche Exercices - Chapitre 1 .pdf",
+    "url": "https://drive.google.com/file/d/1kZjGI30CXGMkNJI22EgzCcUKnTBekraH/view?usp=drivesdk"
+   },
+   "corrige": {
+    "nom": "Correction exercices Chapitre 1",
+    "url": "https://docs.google.com/document/d/1rygRid0A7BDKqSQKmr5qLbtDGZ-TOem3ERtIuK_8qt0/edit?usp=drivesdk"
+   }
+  },
+  {
+   "id": "ue1-ch02-ex01",
+   "ue": "UE1",
+   "chapitre": 2,
+   "titre": "Fiche d’exercices",
+   "enonce": {
+    "nom": "Fiche exercices - Chapitre 2.pdf",
+    "url": "https://drive.google.com/file/d/1IJ2MQx-6nvY8axdoTZmaXw3WO9dLq740/view?usp=drivesdk"
+   },
+   "corrige": {
+    "nom": "Correction exercices - Chapitre 2.pdf",
+    "url": "https://drive.google.com/file/d/1pt-2Cqq1A5Aah3bkVcbXiAhDSGRj_0Do/view?usp=drivesdk"
+   }
+  },
+  {
+   "id": "ue1-ch02-ex02",
+   "ue": "UE1",
+   "chapitre": 2,
+   "titre": "Fiche d’exercices – autre corrigé",
+   "corrige": {
+    "nom": "Corrigé – Fiche d'exercices Chapitre 2 : Les contrats spéciaux",
+    "url": "https://docs.google.com/document/d/1tqfB8sbDVTFUofScWk4rLTRdeGNxPWvyP9xjGP2rRVA/edit?usp=drivesdk"
+   }
+  },
+  {
+   "id": "ue1-ch02-ex03",
+   "ue": "UE1",
+   "chapitre": 2,
+   "titre": "Correction du professeur",
+   "corrige": {
+    "nom": "CORRECTION DU PROFESSEUR",
+    "url": "https://docs.google.com/document/d/15zjGkCrNKLVP-9i_j0Z7gKCg4XSiJklCfY72Peyhf1E/edit?usp=drivesdk"
+   }
+  },
+  {
+   "id": "ue1-ch03-ex01",
+   "ue": "UE1",
+   "chapitre": 3,
+   "titre": "Fiche d’exercices",
+   "enonce": {
+    "nom": "Fiche exercices - Chapitre 3.pdf",
+    "url": "https://drive.google.com/file/d/1CDMWq7kYEUyRUtFd_cA-AtAi_CzzOhQ4/view?usp=drivesdk"
+   },
+   "corrige": {
+    "nom": "Corrigé - Fiche exercices - Chapitre 3",
+    "url": "https://docs.google.com/document/d/1-MEQJ4g3MgfGf0fdRb43hnsZ8GTs20M7slKbg2PeJVM/edit?usp=drivesdk"
+   }
+  },
+  {
+   "id": "ue4-ch01-ex01",
+   "ue": "UE4",
+   "chapitre": 1,
+   "titre": "Exercices IFRS",
+   "enonce": {
+    "nom": "Exercices IFRS  - V2.docx",
+    "url": "https://drive.google.com/file/d/1FMGJRh9USawDNW6V5a3I8teUCIMCwC8m/view?usp=drivesdk"
+   },
+   "corrige": {
+    "nom": "Exercices IFRS  - Correction MAJ201126.doc",
+    "url": "https://drive.google.com/file/d/1mc21RPERpgvLE0EhYZEAv7TNbcXIS3e3/view?usp=drivesdk"
+   }
+  },
+  {
+   "id": "ue4-ch02-ex01",
+   "ue": "UE4",
+   "chapitre": 2,
+   "titre": "Exercices – Introduction à la consolidation",
+   "enonce": {
+    "nom": "Exercices Chapitre 2 introduction à la consolidation MAJ131126.docx",
+    "url": "https://drive.google.com/file/d/1nv4giYzxTeNrVZEkxoLrv8Bon7ureDsx/view?usp=drivesdk"
+   },
+   "corrige": {
+    "nom": "Corrige_Exercices_Ch2_consolidation.pdf",
+    "url": "https://drive.google.com/file/d/1EnDuPXuj3zobGCtcfcuZBgIodHzf2Gvn/view?usp=drivesdk"
+   }
+  },
+  {
+   "id": "ue4-ch03-ex01",
+   "ue": "UE4",
+   "chapitre": 3,
+   "titre": "Exercices – Périmètre de consolidation",
+   "enonce": {
+    "nom": "Exercices chap 3 sur le périmètre de conso MAJ201126.doc",
+    "url": "https://drive.google.com/file/d/1Pkrl95TNxMzfE72wmc001NxBDnF0Qtnk/view?usp=drivesdk"
+   }
+  },
+  {
+   "id": "ue4-ch03-ex02",
+   "ue": "UE4",
+   "chapitre": 3,
+   "titre": "Exercices – Pourcentage de contrôle",
+   "enonce": {
+    "nom": "Exercices CHAP 3 pourcentage contrôle MAJ201126.doc",
+    "url": "https://drive.google.com/file/d/1UghEELtnk_OSlU6d0R3p481n4BWDMCNR/view?usp=drivesdk"
+   }
+  },
+  {
+   "id": "ue4-ch03-ex03",
+   "ue": "UE4",
+   "chapitre": 3,
+   "titre": "Exercices – Pourcentage d’intérêts",
+   "enonce": {
+    "nom": "Exercices chap 3 pourcentage d intérêts MAJ201126.doc",
+    "url": "https://drive.google.com/file/d/1CrAmkGzh3gNK16zh0ZRQO4r8NjovZsJp/view?usp=drivesdk"
+   }
+  },
+  {
+   "id": "ue4-ch13-ex01",
+   "ue": "UE4",
+   "chapitre": 13,
+   "titre": "Cas Coutelliance – Risques",
+   "enonce": {
+    "nom": "K  13   CAC  2027  -  COUTELLIANCE  -  Risques.pdf",
+    "url": "https://drive.google.com/file/d/1FD4aIZH7BzY6gO2sYNjQxxJNWHeWCHv-/view?usp=drivesdk"
+   },
+   "corrige": {
+    "nom": "Corrigé UE4 – Cas Coutelliance, Anna Bella et Poly Krome",
+    "url": "https://docs.google.com/document/d/1Ff1zPIQHcKy8so0nKPuHMoPrI8LpMFx6dpQIGHXNimA/edit?usp=drivesdk"
+   }
+  },
+  {
+   "id": "ue4-ch15-ex01",
+   "ue": "UE4",
+   "chapitre": 15,
+   "titre": "Cas Anna Bella (H 2021)",
+   "enonce": {
+    "nom": "15  H  2021  -  A  -  ANNA  BELLA  -  Enoncé.pdf",
+    "url": "https://drive.google.com/file/d/1Bh0pzHH5HZ9nYdVJ1r9iYVvVghMMn3wB/view?usp=drivesdk"
+   },
+   "corrige": {
+    "nom": "Corrigé UE4 – Cas Coutelliance, Anna Bella et Poly Krome",
+    "url": "https://docs.google.com/document/d/1Ff1zPIQHcKy8so0nKPuHMoPrI8LpMFx6dpQIGHXNimA/edit?usp=drivesdk"
+   }
+  },
+  {
+   "id": "ue4-ch15-ex02",
+   "ue": "UE4",
+   "chapitre": 15,
+   "titre": "Cas Poly Krome (H 2021)",
+   "enonce": {
+    "nom": "15  H  2021  -  B  -  POLY KROME  -  Enoncé.pdf",
+    "url": "https://drive.google.com/file/d/122kq6JfyoTp-N4QhT3hCAtGqs--ozBW4/view?usp=drivesdk"
+   },
+   "corrige": {
+    "nom": "Corrigé UE4 – Cas Coutelliance, Anna Bella et Poly Krome",
+    "url": "https://docs.google.com/document/d/1Ff1zPIQHcKy8so0nKPuHMoPrI8LpMFx6dpQIGHXNimA/edit?usp=drivesdk"
+   }
+  },
+  {
+   "id": "ue6-ch05-ex01",
+   "ue": "UE6",
+   "chapitre": 5,
+   "titre": "Worksheet CSR and Corporate Governance",
+   "enonce": {
+    "nom": "Class 5 Worksheet CSR and Corporate Governance.docx",
+    "url": "https://drive.google.com/file/d/1EE1TPASP3wSNDa-t0FXxgolbNo10zqwi/view?usp=drivesdk"
+   },
+   "corrige": {
+    "nom": "Class_5 corrigé_Worksheet_CSR_and_Corporate_Governance_COMPLETED.docx",
+    "url": "https://drive.google.com/file/d/1C4e31trJyrT9srbosgwwnGPot1w009O3/view?usp=drivesdk"
+   }
+  }
+ ]
+}

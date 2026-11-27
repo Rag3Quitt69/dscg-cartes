@@ -10,7 +10,8 @@
   "deckId": "ue6-ch01",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Format de l'épreuve, jury 2024, news roundup"
+  "note": "Format de l'épreuve, jury 2024, news roundup",
+  "categorie": "cours"
  },
  {
   "driveId": "1mt0k88U7RNGr8BTL2QkCMS3hiJePTsXV",
@@ -23,7 +24,8 @@
   "deckId": "ue6-ch02",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Present simple / continuous"
+  "note": "Present simple / continuous",
+  "categorie": "cours"
  },
  {
   "driveId": "1nHqpNoYx7Qh_mz0CdIff-ZO2gVzoKbYY",
@@ -36,7 +38,8 @@
   "deckId": "ue1-ch01",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)"
+  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)",
+  "categorie": "cours"
  },
  {
   "driveId": "1kZjGI30CXGMkNJI22EgzCcUKnTBekraH",
@@ -49,7 +52,8 @@
   "deckId": "ue1-ch01",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)"
+  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)",
+  "categorie": "enonce"
  },
  {
   "driveId": "1C_-rypi1vKrubI7SrPl3O_6UqCCfFq57",
@@ -62,7 +66,8 @@
   "deckId": "ue1-ch01",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)"
+  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)",
+  "categorie": "autre"
  },
  {
   "driveId": "1Wknm6r96pRBHZ7guXpugMJ-RtfPJ9eyB",
@@ -75,7 +80,8 @@
   "deckId": "ue1-ch01",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)"
+  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)",
+  "categorie": "autre"
  },
  {
   "driveId": "1rygRid0A7BDKqSQKmr5qLbtDGZ-TOem3ERtIuK_8qt0",
@@ -88,7 +94,8 @@
   "deckId": "ue1-ch01",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)"
+  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)",
+  "categorie": "corrige"
  },
  {
   "driveId": "1sY1lUIKtvAuNCWfM4A6-KYmQBOtVenfD",
@@ -101,7 +108,8 @@
   "deckId": "ue1-ch02",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)"
+  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)",
+  "categorie": "cours"
  },
  {
   "driveId": "1IJ2MQx-6nvY8axdoTZmaXw3WO9dLq740",
@@ -114,7 +122,8 @@
   "deckId": "ue1-ch02",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)"
+  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)",
+  "categorie": "enonce"
  },
  {
   "driveId": "1cBpHrD_mZPryhzc-2iQOrSp8XxzcE-D1",
@@ -127,7 +136,8 @@
   "deckId": "ue1-ch02",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)"
+  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)",
+  "categorie": "autre"
  },
  {
   "driveId": "1gJ_u2GqkyurBdTUtYq3hGuFdh1Yy7pEj",
@@ -140,7 +150,8 @@
   "deckId": "ue1-ch02",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)"
+  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)",
+  "categorie": "autre"
  },
  {
   "driveId": "1zw1z2ysDY0XCV960sq2kXzeWPqHFsLTK",
@@ -153,7 +164,8 @@
   "deckId": "ue1-ch02",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)"
+  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)",
+  "categorie": "autre"
  },
  {
   "driveId": "1tqfB8sbDVTFUofScWk4rLTRdeGNxPWvyP9xjGP2rRVA",
@@ -166,7 +178,8 @@
   "deckId": "ue1-ch02",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)"
+  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)",
+  "categorie": "corrige"
  },
  {
   "driveId": "15zjGkCrNKLVP-9i_j0Z7gKCg4XSiJklCfY72Peyhf1E",
@@ -179,7 +192,8 @@
   "deckId": "ue1-ch02",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)"
+  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)",
+  "categorie": "corrige"
  },
  {
   "driveId": "1pt-2Cqq1A5Aah3bkVcbXiAhDSGRj_0Do",
@@ -192,7 +206,8 @@
   "deckId": "ue1-ch02",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)"
+  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)",
+  "categorie": "corrige"
  },
  {
   "driveId": "1IgAQW039FmjI9quXZjRErPMQp9fhTl2a",
@@ -205,7 +220,8 @@
   "deckId": "ue1-ch03",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)"
+  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)",
+  "categorie": "cours"
  },
  {
   "driveId": "1CDMWq7kYEUyRUtFd_cA-AtAi_CzzOhQ4",
@@ -218,7 +234,8 @@
   "deckId": "ue1-ch03",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)"
+  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)",
+  "categorie": "enonce"
  },
  {
   "driveId": "1-MEQJ4g3MgfGf0fdRb43hnsZ8GTs20M7slKbg2PeJVM",
@@ -231,7 +248,8 @@
   "deckId": "ue1-ch03",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)"
+  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)",
+  "categorie": "corrige"
  },
  {
   "driveId": "1oOaUGpTVLxRKWl83Zz3cpt3BIg57U6ZY",
@@ -244,7 +262,8 @@
   "deckId": "ue1-ch03",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)"
+  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)",
+  "categorie": "autre"
  },
  {
   "driveId": "13QPpVIxD8meWjToUu-r6N5t19-UArVl7",
@@ -257,7 +276,8 @@
   "deckId": "ue1-ch03",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)"
+  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)",
+  "categorie": "autre"
  },
  {
   "driveId": "1AZuow8tDQ5E7n2DJy8P6cG5LCfMtrUiu",
@@ -270,7 +290,8 @@
   "deckId": "ue1-ch03",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)"
+  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)",
+  "categorie": "autre"
  },
  {
   "driveId": "1yrfAn5x4prd5io-ujlPqJL5CkI5RJPD7",
@@ -283,7 +304,8 @@
   "deckId": "ue1-ch04",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)"
+  "note": "Source d'un chapitre UE1 déjà publié (sujet identique)",
+  "categorie": "cours"
  },
  {
   "driveId": "1EFWssRAiQH8qYEfVL83H_cd5tHw4O7vP",
@@ -296,7 +318,8 @@
   "deckId": null,
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Fiche PDF produite par le pipeline, pas un cours"
+  "note": "Fiche PDF produite par le pipeline, pas un cours",
+  "categorie": "autre"
  },
  {
   "driveId": "1FBqKKlhe_Vzor7w-CBbdUiJKkfaX45DZ",
@@ -309,7 +332,8 @@
   "deckId": null,
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Fiche PDF produite par le pipeline, pas un cours"
+  "note": "Fiche PDF produite par le pipeline, pas un cours",
+  "categorie": "autre"
  },
  {
   "driveId": "11oeiasSUsIwObY9hQt3n02W33p7JkxkQ",
@@ -322,7 +346,8 @@
   "deckId": null,
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Fiche PDF produite par le pipeline, pas un cours"
+  "note": "Fiche PDF produite par le pipeline, pas un cours",
+  "categorie": "autre"
  },
  {
   "driveId": "1VkiTPKyAlbRbuynWkh_bZQEQx2yLBcsa",
@@ -335,7 +360,8 @@
   "deckId": null,
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Fiche PDF produite par le pipeline, pas un cours"
+  "note": "Fiche PDF produite par le pipeline, pas un cours",
+  "categorie": "autre"
  },
  {
   "driveId": "1plNMZ8b5Rjhm1QoZsU6a6Ml_KhvyCkTA",
@@ -348,7 +374,8 @@
   "deckId": null,
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Image isolée"
+  "note": "Image isolée",
+  "categorie": "autre"
  },
  {
   "driveId": "1TQfjz5jxmaE-ioY1RR496eI-650KoDVK",
@@ -361,7 +388,8 @@
   "deckId": null,
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Document de méthode, pas un cours"
+  "note": "Document de méthode, pas un cours",
+  "categorie": "autre"
  },
  {
   "driveId": "1vVz-uUH2awX73aiHxh1t8Sz47rnq5UVGKOvzWR5EFFo",
@@ -374,7 +402,8 @@
   "deckId": null,
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Prompt de travail, pas un cours"
+  "note": "Prompt de travail, pas un cours",
+  "categorie": "autre"
  },
  {
   "driveId": "1MunzG-RLW93Tq32V3PjWgK1ZvggAkCsw",
@@ -387,7 +416,8 @@
   "deckId": null,
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Fiche de synthèse générée (annales, méthode), pas un cours de prof ; lue en entier. Mentionne la session 2026 et l'ancien programme"
+  "note": "Fiche de synthèse générée (annales, méthode), pas un cours de prof ; lue en entier. Mentionne la session 2026 et l'ancien programme",
+  "categorie": "autre"
  },
  {
   "driveId": "1GAVztzHLdWegz2lKFZHHnFu2GtJYOx0V",
@@ -400,7 +430,8 @@
   "deckId": null,
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Même nature et même date que la fiche UE3 (synthèse générée) ; non lue en détail"
+  "note": "Même nature et même date que la fiche UE3 (synthèse générée) ; non lue en détail",
+  "categorie": "autre"
  },
  {
   "driveId": "18ktwoF34iOR3xwtpVeNOXIS-27GnoklZ",
@@ -413,7 +444,8 @@
   "deckId": "ue4-ch02",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)"
+  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)",
+  "categorie": "cours"
  },
  {
   "driveId": "1nv4giYzxTeNrVZEkxoLrv8Bon7ureDsx",
@@ -426,7 +458,8 @@
   "deckId": "ue4-ch02",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)"
+  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)",
+  "categorie": "enonce"
  },
  {
   "driveId": "1EnDuPXuj3zobGCtcfcuZBgIodHzf2Gvn",
@@ -439,7 +472,8 @@
   "deckId": "ue4-ch02",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)"
+  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)",
+  "categorie": "corrige"
  },
  {
   "driveId": "1GMAXUo0IQc7Bjatrk02CvUOmo8NJ7u1G",
@@ -452,7 +486,8 @@
   "deckId": "ue4-ch01",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)"
+  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)",
+  "categorie": "cours"
  },
  {
   "driveId": "1FMGJRh9USawDNW6V5a3I8teUCIMCwC8m",
@@ -465,7 +500,8 @@
   "deckId": "ue4-ch01",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)"
+  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)",
+  "categorie": "enonce"
  },
  {
   "driveId": "1z5imVLMTbZJP4bPdUitiKfsQpH0hsEHB",
@@ -478,7 +514,8 @@
   "deckId": "ue4-ch01",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)"
+  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)",
+  "categorie": "cours"
  },
  {
   "driveId": "1W5NQnrBGLnwfTDz7ClPtIJsyplhkkHXh",
@@ -491,7 +528,8 @@
   "deckId": "ue4-ch15",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)"
+  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)",
+  "categorie": "cours"
  },
  {
   "driveId": "17PNWjJhPrNXUNkHCrYcRNqnnFnfoV9I1",
@@ -504,7 +542,8 @@
   "deckId": "ue4-ch15",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)"
+  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)",
+  "categorie": "cours"
  },
  {
   "driveId": "1vyXzhMw6L9bVvJYDjjZ8a2nqNoF2qm9L",
@@ -517,7 +556,8 @@
   "deckId": "ue4-ch15",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)"
+  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)",
+  "categorie": "cours"
  },
  {
   "driveId": "1VoBAbyMlqB_i-eVkSf8_C_Lsb8q9m3Gv",
@@ -530,7 +570,8 @@
   "deckId": "ue4-ch15",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)"
+  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)",
+  "categorie": "cours"
  },
  {
   "driveId": "1ywbMUinac51Q41bLIcXsT2b7Nk6mdsA7",
@@ -543,7 +584,8 @@
   "deckId": "ue4-ch15",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)"
+  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)",
+  "categorie": "cours"
  },
  {
   "driveId": "1I9CPTnOnKVFEfK4SdaS7ymlnhsUh09X6",
@@ -556,7 +598,8 @@
   "deckId": "ue4-ch15",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)"
+  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)",
+  "categorie": "cours"
  },
  {
   "driveId": "1NVJw7R5ea0qnBqZZpt_5fQ76A2r2pMIv",
@@ -569,7 +612,8 @@
   "deckId": "ue4-ch15",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)"
+  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)",
+  "categorie": "cours"
  },
  {
   "driveId": "1Bh0pzHH5HZ9nYdVJ1r9iYVvVghMMn3wB",
@@ -582,7 +626,8 @@
   "deckId": "ue4-ch15",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)"
+  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)",
+  "categorie": "enonce"
  },
  {
   "driveId": "122kq6JfyoTp-N4QhT3hCAtGqs--ozBW4",
@@ -595,7 +640,8 @@
   "deckId": "ue4-ch15",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)"
+  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)",
+  "categorie": "enonce"
  },
  {
   "driveId": "1pYdjkQw4VAMO41O9m7C8h3KIDAM4IjcI",
@@ -608,7 +654,8 @@
   "deckId": "ue4-ch13",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)"
+  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)",
+  "categorie": "cours"
  },
  {
   "driveId": "1FD4aIZH7BzY6gO2sYNjQxxJNWHeWCHv-",
@@ -621,7 +668,8 @@
   "deckId": "ue4-ch13",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)"
+  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)",
+  "categorie": "enonce"
  },
  {
   "driveId": "1nVVpDFn6-CSsetmABYFBJEXzelrR0J3_",
@@ -634,7 +682,8 @@
   "deckId": "ue4-ch13",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)"
+  "note": "Source d'un chapitre UE4 déjà publié (rattachement par le titre, sans relecture du contenu)",
+  "categorie": "cours"
  },
  {
   "driveId": "1Ff1zPIQHcKy8so0nKPuHMoPrI8LpMFx6dpQIGHXNimA",
@@ -647,7 +696,8 @@
   "deckId": "ue4-ch15",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Corrigé de cas d'annales (audit et fusion), chapitres déjà publiés"
+  "note": "Corrigé de cas d'annales (audit et fusion), chapitres déjà publiés",
+  "categorie": "corrige"
  },
  {
   "driveId": "10Y1M-P35DOKD0Gp8mTYwq4l_R60JxwdkGdqJD7Hvu5Y",
@@ -660,7 +710,8 @@
   "deckId": null,
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Document de 1 Ko, quasi vide"
+  "note": "Document de 1 Ko, quasi vide",
+  "categorie": "autre"
  },
  {
   "driveId": "1euzyxiNyQwjEM_RWXJiDVmEjjgnENcBlMXMYDO_rWmI",
@@ -673,7 +724,8 @@
   "deckId": null,
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Document de 1 Ko, quasi vide"
+  "note": "Document de 1 Ko, quasi vide",
+  "categorie": "autre"
  },
  {
   "driveId": "1QQTZHd4uYVuXC-EtYLc8-HiTqWHZhopG",
@@ -686,7 +738,8 @@
   "deckId": null,
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Diaporama sans contenu exploitable : consigne de lecture d'un article (image) et rappel du news roundup, déjà couvert par ue6-ch01. Aucun deck créé (pas de doublon)."
+  "note": "Diaporama sans contenu exploitable : consigne de lecture d'un article (image) et rappel du news roundup, déjà couvert par ue6-ch01. Aucun deck créé (pas de doublon).",
+  "categorie": "cours"
  },
  {
   "driveId": "19kyWrBdIMeAPc9K0n-3_FIX1plH117Vi",
@@ -699,7 +752,8 @@
   "deckId": "ue6-ch04",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Captures de grammaire et vidéo Satyam non lues."
+  "note": "Captures de grammaire et vidéo Satyam non lues.",
+  "categorie": "cours"
  },
  {
   "driveId": "1nBu8NpzsLyhW2kUaperemBVAfcl1ZOs4",
@@ -712,7 +766,8 @@
   "deckId": "ue6-ch05",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Complète avec la worksheet et son corrigé (même deck)."
+  "note": "Complète avec la worksheet et son corrigé (même deck).",
+  "categorie": "cours"
  },
  {
   "driveId": "1EE1TPASP3wSNDa-t0FXxgolbNo10zqwi",
@@ -725,7 +780,8 @@
   "deckId": "ue6-ch05",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Article support et exercices."
+  "note": "Article support et exercices.",
+  "categorie": "enonce"
  },
  {
   "driveId": "1C4e31trJyrT9srbosgwwnGPot1w009O3",
@@ -738,7 +794,8 @@
   "deckId": "ue6-ch05",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Corrigé : vocabulaire, traductions, plan de l'oral."
+  "note": "Corrigé : vocabulaire, traductions, plan de l'oral.",
+  "categorie": "corrige"
  },
  {
   "driveId": "109nnR9QkipqSraoflNFl1SWgpn_jSYe3",
@@ -751,7 +808,8 @@
   "deckId": "ue6-ch06",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Symboles et graphiques (images) non lus ; classement des verbes ajouté."
+  "note": "Symboles et graphiques (images) non lus ; classement des verbes ajouté.",
+  "categorie": "cours"
  },
  {
   "driveId": "1wPPM2XC9EPGcc4vBAJpDsM5ajI8rAz0M",
@@ -764,6 +822,63 @@
   "deckId": "ue6-ch07",
   "doublonDe": null,
   "date": "2026-11-27",
-  "note": "Article de classe absent du Drive : seul le résumé du diaporama est utilisé."
+  "note": "Article de classe absent du Drive : seul le résumé du diaporama est utilisé.",
+  "categorie": "cours"
+ },
+ {
+  "driveId": "1mc21RPERpgvLE0EhYZEAv7TNbcXIS3e3",
+  "titre": "Exercices IFRS  - Correction MAJ201126.doc",
+  "ue": "UE4",
+  "md5": null,
+  "taille": 551424,
+  "modifiedTime": "2026-11-27T15:17:36.143Z",
+  "statut": "exercice",
+  "deckId": "ue4-ch01",
+  "doublonDe": null,
+  "date": "2026-11-27",
+  "note": "Corrigé des exercices IFRS (chapitre 1)",
+  "categorie": "corrige"
+ },
+ {
+  "driveId": "1Pkrl95TNxMzfE72wmc001NxBDnF0Qtnk",
+  "titre": "Exercices chap 3 sur le périmètre de conso MAJ201126.doc",
+  "ue": "UE4",
+  "md5": null,
+  "taille": 309248,
+  "modifiedTime": "2026-11-21T11:35:38.937Z",
+  "statut": "exercice",
+  "deckId": null,
+  "doublonDe": null,
+  "date": "2026-11-27",
+  "note": "Exercices chapitre 3 (périmètre de consolidation)",
+  "categorie": "enonce"
+ },
+ {
+  "driveId": "1UghEELtnk_OSlU6d0R3p481n4BWDMCNR",
+  "titre": "Exercices CHAP 3 pourcentage contrôle MAJ201126.doc",
+  "ue": "UE4",
+  "md5": null,
+  "taille": 290816,
+  "modifiedTime": "2026-11-21T11:35:33.260Z",
+  "statut": "exercice",
+  "deckId": null,
+  "doublonDe": null,
+  "date": "2026-11-27",
+  "note": "Exercices chapitre 3 (pourcentage de contrôle)",
+  "categorie": "enonce"
+ },
+ {
+  "driveId": "1CrAmkGzh3gNK16zh0ZRQO4r8NjovZsJp",
+  "titre": "Exercices chap 3 pourcentage d intérêts MAJ201126.doc",
+  "ue": "UE4",
+  "md5": null,
+  "taille": 1701888,
+  "modifiedTime": "2026-11-21T11:35:36.460Z",
+  "statut": "exercice",
+  "deckId": null,
+  "doublonDe": null,
+  "date": "2026-11-27",
+  "note": "Exercices chapitre 3 (pourcentage d'intérêts)",
+  "categorie": "enonce"
  }
 ]
