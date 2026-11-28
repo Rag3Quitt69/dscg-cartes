@@ -1,0 +1,187 @@
+@eyebrow DSCG · UE 4 · IFRS et consolidation · Chapitre 3
+@title Périmètre de consolidation, pourcentages de contrôle et d'intérêts
+@lede Quelles sociétés entrent dans les comptes consolidés, par quelle méthode, et pour quelle part. Trois calculs à ne jamais confondre : le pourcentage de contrôle (en droits de vote) décide du périmètre et de la méthode ; le pourcentage d'intérêt (en capital) partage les capitaux propres. Fil rouge : le groupe ORVANE, fabricant de vélos électriques.
+@footer Fiche bâtie sur le cours de la prof (chapitre 3, version sans participations réciproques, MAJ du 20/11/2026), comparé au programme 2027 (arrêté du 4 août 2025) tel que relevé pour la fiche du chapitre 2. Fil rouge ORVANE et tous ses chiffres inventés et recalculés : les exercices de la prof ne sont pas repris. Les calculs sur participations croisées ou circulaires sont exclus du programme et du cours.
+
+== 1 | t1 | nature | Les trois niveaux de contrôle (normes françaises)
+-- flow | La démarche du chapitre, dans l'ordre de la copie
+step: Étape 1 | Quelle est la nature du contrôle de la mère sur chaque société ? | Pourcentage de **contrôle** (droits de vote) et faits
+out: blue | Résultat | Contrôle exclusif, contrôle conjoint, influence notable, ou hors périmètre.
+next: Puis
+step: Étape 2 | Quelle méthode de consolidation en découle ? | ANC 2020-01 ou IFRS
+out: blue | Résultat | Intégration globale, intégration proportionnelle ou mise en équivalence.
+next: Puis
+step: Étape 3 | Quelle part des capitaux propres revient au groupe ? | Pourcentage d'**intérêt** (capital)
+out: exe | Résultat | Part du groupe et des minoritaires (IG), fraction à intégrer (IP), quote-part (MEE).
+memo[Sur la copie]: Présente un tableau par société : % de contrôle, nature du contrôle, méthode, % d'intérêt. Chaque colonne se justifie par une phrase.
+-- table | Les trois formes de contrôle exclusif (Code de commerce, art. L. 233-16) | Forme | Ce qu'il faut trouver dans l'énoncé | Exemple
+| **De droit** | Majorité des **droits de vote**, détenue directement ou indirectement | La mère a 55 % des voix
+| **De fait** | Désignation, pendant **deux exercices successifs**, de la majorité des membres des organes de direction. **Présumée** si la mère a eu plus de **40 %** des voix et qu'aucun autre associé n'avait plus qu'elle | 42 % des voix, le second actionnaire en a 30 %
+| **Contractuel ou statutaire** | Une **influence dominante** tirée d'un contrat ou des statuts, sans majorité nécessaire | Un contrat de gestion donne à la mère la conduite de l'activité
+-- box | Contrôle exclusif, contrôle conjoint, influence notable | Comment qualifier le lien entre la mère et une société, en normes françaises ? | *
+txt: **Contrôle exclusif** : le pouvoir de **diriger** les politiques financières et opérationnelles d'une entreprise afin de tirer avantage de ses activités.
+txt: **Contrôle conjoint** : le contrôle est **partagé** par un **nombre limité** d'associés, et les décisions résultent de leur **accord**. Trois conditions :
+txt: - un **contrôle** existe ;
+txt: - il est **partagé** par un nombre limité d'associés, aucun ne pouvant imposer seul ses décisions (chacun a, en pratique, un droit de veto) ;
+txt: - les décisions essentielles sont prises **en commun**, selon un **accord contractuel**.
+txt: **Influence notable** : le pouvoir de **participer** aux politiques financières et opérationnelles **sans** les contrôler. **Présumée** à partir de **20 %** des droits de vote (art. L. 233-17-2 C. com.). La présomption tombe si l'entreprise prouve qu'elle n'a pas d'influence réelle.
+fil: ORVANE SA et un équipementier allemand détiennent chacun 50 % de VOLTEO, et un pacte impose leur accord pour le budget et les investissements : contrôle conjoint. ORVANE détient aussi 25 % de SELLIA et a un siège au conseil : influence notable.
+trap: Le contrôle conjoint n'exclut pas des **minoritaires** qui ne participent pas au contrôle. Ce qui compte, c'est le partage entre un petit nombre et l'accord contractuel, pas l'égalité des pourcentages.
+-- table | Le décompte des droits de vote (ANC 2020-01) | Droits de vote de la mère | Présomption | Méthode
+| **Plus de 50 %** | Contrôle exclusif | Intégration globale
+| **Plus de 40 % à 50 %** | Contrôle exclusif, si aucun autre associé ne détient plus | Intégration globale
+| Partage entre quelques associés, avec un contrat (ex. : 2 × 40 %, 3 × 30 %) | Contrôle conjoint | Intégration proportionnelle
+| **À partir de 20 %** | Influence notable (sans contrôle exclusif ni conjoint) | Mise en équivalence
+| **Moins de 20 %** | Pas d'influence notable : hors périmètre | Titres de participation
+trap: Ces seuils sont des **présomptions**. Les faits l'emportent : 25 % sans aucun pouvoir réel, ce n'est pas une influence notable ; 15 % avec deux sièges au conseil peut en être une.
+memo: Le **périmètre** = la mère + les sociétés sous contrôle exclusif + sous contrôle conjoint + sous influence notable, hors cas d'exclusion (section 4).
+
+== 2 | t2 | ifrs | Le contrôle selon les IFRS
+-- box | Le contrôle selon IFRS 10 | Quand un investisseur contrôle-t-il une entité selon IFRS 10 ? | *
+txt: Trois critères, **tous** nécessaires :
+txt: - **le pouvoir** : des droits effectifs qui donnent la capacité **actuelle** de diriger les **activités pertinentes**, celles qui pèsent sur les rendements (achats et ventes, financement, investissements, recherche et développement) ;
+txt: - **l'exposition aux rendements variables** : dividendes, intérêts, commissions, mais aussi économies d'échelle ou réductions de coûts ;
+txt: - **le lien entre les deux** : l'investisseur agit **pour son propre compte**. Celui qui a le pouvoir mais agit pour le compte d'un mandant (un gérant d'actifs, par exemple) ne contrôle pas.
+txt: Le pouvoir peut venir des **droits de vote**, des **droits de vote potentiels** exerçables à tout moment (obligations convertibles, bons de souscription), du droit de **nommer ou révoquer** les dirigeants, ou d'un **contrat de gestion**.
+fil: ORVANE n'a que 45 % des voix de CYCLOP, mais un contrat lui confie la gamme, les achats et la fixation des prix, et elle perçoit les dividendes : pouvoir, rendements, lien. ORVANE contrôle CYCLOP en IFRS.
+trap: En IFRS, on peut avoir le **pouvoir sans la majorité** des voix, et la **majorité sans le pouvoir** (société soumise à un liquidateur ou à une autorité publique, section 4).
+-- compare | Les deux partenariats d'IFRS 11 | Activité conjointe | Coentreprise
+row: Point commun | Un **accord contractuel** donne à deux parties ou plus le contrôle conjoint ;; décisions sur les activités pertinentes à l'**unanimité** | Même définition du contrôle conjoint
+row: Ce que détiennent les partenaires | Des **droits sur les actifs** et des **obligations au titre des passifs** | Des droits sur l'**actif net** (les capitaux propres) seulement
+row: Méthode | Quote-part des actifs, passifs, produits et charges (consolidation **partielle**) | **Mise en équivalence**
+memo[À retenir]: La distinction est fondamentale : la méthode en dépend. Partenaires propriétaires des actifs → activité conjointe. Partenaires actionnaires d'une société → coentreprise.
+fil: ORVANE et l'équipementier allemand se partagent l'atelier de VOLTEO et ses dettes : activité conjointe. S'ils ne détiennent que les actions de VOLTEO : coentreprise.
+-- box | Entreprise associée et influence notable (IAS 28) | À quels indices reconnaît-on une influence notable en IFRS ?
+txt: Une **entreprise associée** est une entité sur laquelle l'investisseur a une **influence notable** : participer aux décisions sans contrôle ni contrôle conjoint.
+txt: **20 %** des droits de vote : présomption, réfutable dans les deux sens. Les **droits de vote potentiels** comptent. Une participation majoritaire d'un tiers n'exclut pas l'influence notable.
+txt: Indices habituels :
+txt: - représentation au **conseil** d'administration ou à l'organe équivalent ;
+txt: - participation à l'élaboration des politiques, notamment des **dividendes** ;
+txt: - **transactions significatives** avec l'entité ;
+txt: - **échange de dirigeants** ;
+txt: - fourniture d'**informations techniques essentielles**.
+-- box | Les entités ad hoc | Une structure créée pour porter des actifs ou des dettes hors du groupe échappe-t-elle à la consolidation ?
+txt: **Définition (ANC 2020-01)** : une structure juridique distincte, créée spécifiquement pour gérer une opération ou un groupe d'opérations similaires **pour le compte d'une autre entité**.
+txt: Elle entre **dans le périmètre** dès qu'une ou plusieurs entreprises du groupe en ont le **contrôle** en vertu de contrats, d'accords ou de clauses statutaires, même sans détenir de titres. En IFRS : si elle répond aux critères du contrôle d'IFRS 10.
+fil: ORVANE loge ses batteries en stock dans une société de portage financée par une banque, sans en détenir une action ; le contrat lui réserve tous les avantages et les risques. La société de portage est consolidée.
+
+== 3 | t3 | controle | Calculer le pourcentage de contrôle
+-- box | La chaîne de contrôle | Comment calcule-t-on le pourcentage de contrôle d'une société détenue indirectement ? | *
+txt: Le pourcentage de contrôle se mesure en **droits de vote**. C'est la **somme** :
+txt: - des droits de vote détenus **directement** par la mère ;
+txt: - des droits de vote détenus par les sociétés qu'elle contrôle **de manière exclusive**.
+txt: On n'additionne **jamais** en multipliant : on reprend le pourcentage détenu par la filiale intermédiaire, tel quel.
+txt: Dès qu'une société de la chaîne n'est plus sous **contrôle exclusif**, la **chaîne est rompue** : ses propres participations ne comptent pas pour la mère.
+-- tiles
+tile: Chaîne continue : ORVANE → ALTIS → BORA
+ORVANE contrôle ALTIS (70 %). Elle détient 15 % de BORA, et ALTIS en détient 40 % : contrôle de BORA = 15 % + 40 % = **55 %**.
+graph: O@0,0 A@1.6,0 B@0.8,1 | O>A 70 % | A>B 40 % | O>B 15 %
+tile: La chaîne continue plus bas
+BORA est sous contrôle exclusif (55 %) : ses 60 % dans CALDA comptent. Contrôle de CALDA = **60 %**.
+graph: B@0,0 C@1.6,0 | B>C 60 %
+tile: Chaîne rompue : ORVANE → SELLIA → DUNE
+SELLIA n'est que sous influence notable (25 %). Ses 60 % dans DUNE ne comptent **pas** : DUNE est **hors périmètre** (si ORVANE n'y a rien en direct).
+graph: O@0,0 S@1,0 D@2,0 | O>S 25 % | S>D 60 %
+trap: La différence entre normes françaises et IFRS ne porte pas sur la chaîne, mais sur les **titres** à compter (ci-dessous) : les IFRS ajoutent les droits de vote potentiels.
+-- table | Quels titres compter dans les droits de vote ? | Titre | % de contrôle | % d'intérêt | Pourquoi
+| Actions ordinaires | **Oui** | **Oui** | 1 action = 1 voix et 1 part du capital
+| Actions à **droit de vote double** | **Oui, pour 2 voix** | Oui, pour 1 action | Nominatives depuis au moins 2 ans (art. L. 225-123 C. com.)
+| **Certificats de droit de vote** | **Oui** | Non | Des voix sans droit financier
+| **Certificats d'investissement** | **Non** | **Oui** | Des droits financiers sans voix
+| Actions à dividende prioritaire **sans droit de vote** | **Non** | Oui | Pas de voix
+| **Actions propres** | **Non** (retirées du total) | — | Leurs droits de vote sont supprimés (art. L. 233-31 C. com.)
+| Actions d'**autocontrôle** | **Non** (retirées du total) | — | Titres de la société détenus par ses filiales : voix supprimées
+| Droits de vote **potentiels** (obligations convertibles, bons) | **IFRS seulement**, s'ils sont exerçables à tout moment | — | Normes françaises : non
+memo: Pour le contrôle, on compte des **voix** ; pour l'intérêt, des **parts de capital**. Les certificats sont le piège classique : celui de droit de vote sert au contrôle, celui d'investissement à l'intérêt.
+trap[Attention]: Le cours limite les ADP sans droit de vote à 25 % du capital en citant l'ancien article L. 228-35-3, abrogé en 2004 ; le régime actuel des actions de préférence (art. L. 228-11) fixe d'autres plafonds. Sans incidence sur le calcul : ces titres sont exclus du contrôle.
+trap[Autocontrôle]: Normes françaises : titres de la société détenus par elle-même ou par une société sous contrôle **exclusif ou conjoint**. IFRS : l'**influence notable** suffit.
+-- table | Fil rouge : les droits de vote de PEDALIS (10 000 actions, dont 2 000 à vote double) | Étape | Calcul | Résultat
+| Voix totales de PEDALIS | 8 000 × 1 + 2 000 × 2 | **12 000 voix**
+| Voix d'ORVANE (3 000 ordinaires + 1 800 à vote double) | 3 000 × 1 + 1 800 × 2 | **6 600 voix**
+| % de contrôle, normes françaises | 6 600 / 12 000 | **55 %** : contrôle exclusif de droit
+| ORVANE a aussi 1 000 obligations convertibles en 1 000 actions à tout moment (IFRS) | (6 600 + 1 000) / (12 000 + 1 000) = 7 600 / 13 000 | **58,46 %**
+| % d'intérêt (part du capital) | 4 800 / 10 000 | **48 %**
+memo[Vérification]: ORVANE contrôle PEDALIS avec moins de la moitié du capital : les 1 800 actions à vote double lui donnent 1 800 voix de plus que leur poids dans le capital.
+memo[Programme 2027]: Les calculs sur **participations croisées ou circulaires** sont exclus du programme : le cours s'arrête aux chaînes directes et indirectes.
+-- table | Fil rouge : actions propres et autocontrôle | Situation | Calcul | % de contrôle
+| RAYON (50 000 actions) détient 2 000 de ses propres actions ; ORVANE en détient 25 000 | 25 000 / (50 000 − 2 000) = 25 000 / 48 000 | **52,08 %** (et non 50 %)
+| TANDEM (3 000 actions) : ORVANE en détient 1 500 ; LUMA, filiale contrôlée exclusivement par TANDEM, en détient 300 | 1 500 / (3 000 − 300) = 1 500 / 2 700 | **55,56 %** (et non 50 %)
+trap: Retirer les voix supprimées du **dénominateur** peut faire basculer la qualification : à 50 % pile, pas de majorité ; après retrait, contrôle exclusif. Si TANDEM ne contrôlait pas LUMA, les 300 titres resteraient dans le calcul en normes françaises.
+
+== 4 | t4 | perimetre | Exclusions, entrée et sortie du périmètre
+-- compare | Les cas d'exclusion du périmètre | Normes françaises (ANC 2020-01) | IFRS
+row: Titres acquis **en vue de leur cession** | **Exclusion obligatoire** dès l'acquisition, si les titres ne sont détenus que pour être revendus | (non traité par le cours)
+row: **Restrictions sévères et durables** | **Exclusion obligatoire** si elles remettent en cause le contrôle ou l'influence, ou les transferts de trésorerie avec le groupe (décision administrative, judiciaire, politique) | La notion n'existe pas : seul compte le **contrôle effectif**. Majorité des voix mais activités soumises à un État, un tribunal, un administrateur judiciaire, un liquidateur, un régulateur → pas de contrôle → sortie
+row: **Intérêt négligeable** ou informations à **coût excessif** ou hors délai | **Exclusion facultative** (art. L. 233-19 C. com.) | **Non retenu**
+memo[Conséquences]: L'entreprise exclue figure en **titres de participation** dans les comptes consolidés. Toute exclusion est **justifiée dans l'annexe**. L'exclusion n'est pas un choix de gestion : elle s'impose quand ses conditions sont réunies (sauf l'exclusion facultative française).
+trap: Ne confonds pas l'**exclusion** d'une filiale (ce chapitre) et l'**exemption** qui dispense tout le groupe de consolider (chapitre 2).
+fil: ORVANE rachète 80 % de GIRO en mars N avec un acheteur déjà trouvé pour juin N+1 : titres détenus en vue de la cession, GIRO est exclue. Sa filiale argentine, dont les transferts de fonds sont bloqués par l'État, est exclue en normes françaises pour restrictions sévères et durables.
+-- table | Les dates d'entrée et de sortie | Événement | Date retenue
+| Acquisition en une fois | Date d'**acquisition** des titres
+| Acquisition en plusieurs fois | Date de **prise de contrôle** ou d'influence notable
+| Contrat qui transfère le contrôle à une autre date que les titres | Date prévue par le **contrat**
+| Sortie | Date de **perte** du contrôle ou de l'influence notable
+
+== 5 | t5 | interet | Méthodes et pourcentage d'intérêt
+-- table | Quelle méthode pour quel contrôle ? | Nature du lien | Normes françaises (ANC 2020-01) | IFRS
+| Contrôle exclusif (IFRS : contrôle) | **Intégration globale** | **Intégration globale** (IFRS 10)
+| Contrôle conjoint | **Intégration proportionnelle** | Activité conjointe : **quote-part** des actifs et passifs. Coentreprise : **mise en équivalence** (IFRS 11)
+| Influence notable | **Mise en équivalence** | **Mise en équivalence** (IAS 28)
+| Moins de 20 %, sans influence | Hors périmètre | Hors périmètre
+-- tiles
+tile: Intégration globale
+- Reprendre **100 %** des postes du bilan et du résultat, après retraitements.
+- **Éliminer** les opérations réciproques (titres contre capital, créances et dettes internes).
+- **Partager** capitaux propres et résultat entre le groupe et les **minoritaires** (IFRS : participations ne donnant pas le contrôle).
+tile: Intégration proportionnelle
+- Reprendre la **fraction** des postes qui correspond au **% d'intérêt**, après retraitements.
+- **Éliminer** les opérations réciproques.
+- **Aucun minoritaire** : on n'a repris que la part du groupe.
+tile: Mise en équivalence
+- **Remplacer** la valeur des titres par la **quote-part des capitaux propres**, résultat compris.
+- **Éliminer** les opérations réciproques.
+- Aucun poste de la société n'est repris ligne à ligne.
+memo: **Consolider**, c'est substituer aux titres de participation la part des capitaux propres de la société détenue qui leur correspond : soit en intégrant ses actifs et passifs (IG, IP), soit en réévaluant les titres (MEE).
+-- box | Le pourcentage d'intérêt | Comment calcule-t-on le pourcentage d'intérêt de la mère dans une sous-filiale ? | *
+txt: Le **% d'intérêt** mesure la part du **capital** (et donc des dividendes) qui revient finalement à la mère. Il sert à partager les capitaux propres entre groupe et minoritaires (IG) et à fixer la fraction intégrée (IP).
+txt: **Lien direct** (actions ordinaires) : % d'intérêt = % de contrôle.
+txt: **Lien indirect** : on **multiplie** les pourcentages le long de chaque chaîne, puis on **additionne** les chaînes.
+fil: Dividende de 100 versé par CALDA : 60 vont à BORA. Si BORA redistribue tout, ORVANE en reçoit sa quote-part. C'est pourquoi on multiplie.
+trap: Le contrôle **s'additionne sans multiplier**, l'intérêt **se multiplie**. Une société peut être contrôlée à 55 % et détenue économiquement à 43 %.
+-- table | Fil rouge : pourcentages d'intérêt du groupe ORVANE | Société | Calcul | % d'intérêt
+| ALTIS | Direct | **70 %**
+| BORA | 15 % + 70 % × 40 % = 15 % + 28 % | **43 %**
+| CALDA | 43 % × 60 % | **25,80 %**
+| PEDALIS | 4 800 / 10 000 actions | **48 %**
+memo[Vérification]: BORA : contrôle 55 % (15 + 40), intérêt 43 %. Les minoritaires de BORA ont 100 % − 43 % = 57 % de ses capitaux propres dans les comptes consolidés.
+-- compare | Quelles chaînes retenir pour l'intérêt indirect ? | Normes françaises | IFRS
+row: Via une société sous **contrôle exclusif** | Retenue | Retenue
+row: Via une société sous **contrôle conjoint** | Retenue | **Non retenue**
+row: Via une société sous **influence notable** | Retenue **sur option** | **Non retenue**
+memo[À retenir]: En IFRS, l'intérêt indirect ne passe que par les chaînes de **contrôle**.
+-- table | Fil rouge : ZÉPHYR, détenue par deux chaînes | Hypothèse | Calcul | % d'intérêt
+| ALTIS (contrôlée à 70 %) détient 30 % de ZÉPHYR ; SELLIA (influence notable, 25 %) en détient 40 % | — | —
+| Normes françaises, option pour retenir les chaînes d'influence notable | 70 % × 30 % + 25 % × 40 % = 21 % + 10 % | **31 %**
+| Normes françaises sans l'option, ou IFRS | 70 % × 30 % | **21 %**
+memo[Et le contrôle ?]: Pour le contrôle de ZÉPHYR, seuls les 30 % d'ALTIS comptent (SELLIA n'est pas sous contrôle exclusif) : 30 %, influence notable, mise en équivalence.
+
+== 6 | t0 | reciter | À réciter
+-- table | | Question | Réponse
+| Périmètre | Mère + contrôle exclusif + contrôle conjoint + influence notable, hors exclusions.
+| Contrôle exclusif : 3 formes | De droit (majorité des voix), de fait (majorité des dirigeants 2 exercices, présumée au-delà de 40 % si personne n'a plus), contractuel ou statutaire.
+| Contrôle conjoint : 3 conditions | Un contrôle, partagé par un nombre limité d'associés, décisions communes selon un contrat.
+| Influence notable | Participer sans contrôler ; présumée à partir de 20 % des voix.
+| IFRS 10 : 3 critères | Pouvoir, exposition aux rendements variables, lien entre les deux.
+| IFRS 11 | Activité conjointe (actifs et passifs, quote-part) ; coentreprise (actif net, MEE).
+| % de contrôle | Voix directes + voix des sociétés sous contrôle exclusif ; chaîne rompue sinon.
+| Titres exclus du contrôle | ADP sans droit de vote, certificats d'investissement, actions propres, autocontrôle.
+| Différence IFRS sur les titres | Droits de vote potentiels exerçables à tout moment.
+| Exclusions françaises | Cession (obligatoire), restrictions sévères et durables (obligatoire), intérêt négligeable ou coût excessif (facultative).
+| Conséquence d'une exclusion | Titres de participation, mention en annexe.
+| Méthodes FR | IG, IP, MEE.
+| Méthodes IFRS | IG ; activité conjointe en quote-part ; coentreprise et entreprise associée en MEE.
+| % d'intérêt | Produit le long de chaque chaîne, somme des chaînes.
+| Chaînes d'intérêt en IFRS | Seulement les chaînes de contrôle.
+-- table | Les questions de cours : le plan | Question | Plan de réponse
+| Contrôle et intérêt : quelle différence ? | 1. Contrôle : voix, chaîne de contrôle exclusif, additionné. 2. Sert au périmètre et à la méthode. 3. Intérêt : capital, multiplié le long des chaînes. 4. Sert au partage groupe / minoritaires. 5. Exemple chiffré où les deux divergent.
+| Normes françaises et IFRS : ce qui change pour le périmètre | 1. Définition du contrôle (IFRS 10 : pouvoir, rendements, lien). 2. Droits de vote potentiels. 3. Contrôle conjoint : IP en France, activité conjointe ou coentreprise en IFRS. 4. Exclusions : pas d'exclusion facultative en IFRS. 5. Chaînes d'intérêt.
