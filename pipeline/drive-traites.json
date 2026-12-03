@@ -1354,5 +1354,20 @@
   "statut": "deja-couvert",
   "deckId": "ue1-ch04",
   "note": "Source d'un chapitre UE1 déjà publié (sujet identique)"
+ },
+ {
+  "driveId": "1lB1eRCVMgf6HvbMHofRzLIFy9LFzF4Ps4dN0mtCS2A4",
+  "titre": "Corrigé – UE1 Ch04 – Commerce électronique",
+  "ue": "UE1",
+  "md5": null,
+  "taille": null,
+  "modifiedTime": "2026-12-03T15:07:03.438Z",
+  "categorie": "corrige",
+  "statut": "exercice",
+  "deckId": null,
+  "exerciceId": "ue1-ch04-ex01",
+  "doublonDe": null,
+  "date": "2026-12-03",
+  "note": "Corrige redige par Claude"
  }
 ]
