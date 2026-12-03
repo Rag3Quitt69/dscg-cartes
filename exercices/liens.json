@@ -142,6 +142,34 @@
    }
   },
   {
+   "id": "ue4-ch13-ex02",
+   "ue": "UE4",
+   "chapitre": 13,
+   "titre": "Cas Cachou – Anomalies significatives",
+   "enonce": {
+    "nom": "K  13  AN  -  2027  -  CACHOU  -  Enoncé.pdf",
+    "url": "https://drive.google.com/file/d/1ySv47yVR4BME8IWg6KVW-8f3Vwx7CoKm/view?usp=drivesdk"
+   },
+   "corrige": {
+    "nom": "Corrigé – UE4 Ch13 – Cas Cachou (anomalies significatives)",
+    "url": "https://docs.google.com/document/d/1hPZpwBJywiK-oURAOy129rUKuQTsFEFMWybGxmMiGXM/edit?usp=drivesdk"
+   }
+  },
+  {
+   "id": "ue4-ch13-ex03",
+   "ue": "UE4",
+   "chapitre": 13,
+   "titre": "Seuil de signification (illustration slide 24)",
+   "enonce": {
+    "nom": "Slide  24  -  Illustration  -  Seu il de signification  -  Enoncé.pdf",
+    "url": "https://drive.google.com/file/d/1cLbAhPdtVN0I0r8vspV736KuGhn8fi57/view?usp=drivesdk"
+   },
+   "corrige": {
+    "nom": "Corrigé – UE4 Ch13 – Seuil de signification (illustration slide 24)",
+    "url": "https://docs.google.com/document/d/1PkCWcOELLpExKvtYmkeRQV4Hsz7VfIb5LfSAkjiIB4U/edit?usp=drivesdk"
+   }
+  },
+  {
    "id": "ue4-ch15-ex01",
    "ue": "UE4",
    "chapitre": 15,
@@ -152,7 +180,7 @@
    },
    "corrige": {
     "nom": "Corrigé – UE4 Ch15 – Cas Anna Bella",
-    "url": "https://docs.google.com/document/d/1c9ZVky1h63A5Zm9jAGzUxD1FCHnMH9TNYd4yD-U67YE/edit?usp=drivesdk"
+    "url": "https://docs.google.com/document/d/141BPiqytc-epeTGqJ452mWlXmGEyeRZKH_p_M4GODx4/edit?usp=drivesdk"
    }
   },
   {

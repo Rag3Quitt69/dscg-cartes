@@ -1,0 +1,142 @@
+@eyebrow DSCG · UE 4 · Audit · Cadre conceptuel de l'audit financier
+@title Audit financier : démarche et outils
+@lede Comment le commissaire aux comptes (CAC) mène sa mission, du premier rendez-vous au rapport : planification, risques, seuil de signification, éléments probants, assertions, techniques de contrôle, puis objectifs de contrôle interne par cycle. Ce paquet complète « Audit : notion, cadre légal et acteurs ». Fil rouge : le CAC de la SAS VERDIER (meubles, résultat net 600 K€).
+@footer Fiche bâtie sur le support du prof « Cadre conceptuel de l'audit financier » (2027), son plan « 13 Plan AUDIT & CAC 2027 » et sa fiche synoptique « Objectifs de contrôle par cycle ». Le fil rouge VERDIER et ses montants sont inventés. Normes citées : NEP 200, 210, 300, 315, 320, 330, 450, 500, 505, 520, 580, 700 (recueil de la CNCC).
+
+== 1 | t2 | demarche | La démarche d'audit
+-- box | Le cadre conceptuel | Quelle démarche suit l'auditeur pour donner son opinion ? | *
+txt: L'audit est un **examen** mené par un professionnel indépendant, pour donner une **opinion** sur la conformité d'un **objet** à un **référentiel**.
+txt: L'examen est un processus **sélectif et progressif** : l'auditeur accumule des **éléments probants suffisants et adéquats**.
+txt: Trois étapes :
+txt: - **1. Orientation et planification** : lettre de mission, prise de connaissance, évaluation des risques, seuil de signification ;
+txt: - **2. Obtention d'éléments probants** : tests de procédures et contrôles de substance ;
+txt: - **3. Opinion** : le rapport du CAC (NEP 700).
+fil: Le CAC de VERDIER signe la lettre de mission en septembre, fait un passage intérim en novembre (contrôle interne), puis un passage final en février (comptes), et rend son rapport en avril.
+-- table | Les mots clés | Mot | Ce qu'il faut savoir
+| Objet examiné | Comptes annuels, semestriels ou intermédiaires, mais aussi une branche d'activité, une fonction, un processus (ensemble d'activités) ou une procédure (règles de fonctionnement).
+| Référentiel | L'ensemble des règles que l'objet doit respecter : lois et règlements, règles comptables (PCG), normes de qualité, procédures internes. Pour des comptes, ses critères s'appellent les **assertions**.
+| Objectif d'audit | Vérifier le respect de **chaque assertion** du référentiel.
+| Assurance | Le niveau de certitude de l'auditeur sur ses conclusions. Jamais absolue.
+| NEP | Normes d'exercice professionnel : les diligences obligatoires du CAC, homologuées par arrêté du garde des Sceaux.
+-- table | Deux niveaux d'assurance | Mission | Assurance | Exemples
+| Audit des comptes annuels | **Raisonnable** : le plus haut niveau possible, avec le plus de moyens. | Certification des comptes.
+| Examen limité | **Modérée** : moins de moyens, opinion formulée de façon négative. | Comptes prévisionnels ou pro forma, documents de prévention des difficultés, rapport semestriel, informations périodiques des OPCVM.
+-- tiles
+tile: La lettre de mission (NEP 210)
+Avant de commencer, l'auditeur et la direction conviennent des termes de la mission par écrit. Contenu :
+- identité des parties, présentation de la mission ;
+- nature et étendue des travaux ;
+- façon de restituer aux dirigeants, calendrier ;
+- informations nécessaires, budget d'honoraires.
+tile: Les trois préoccupations de la planification
+- **Évaluer les risques** ;
+- **Prendre connaissance** de l'entité et de son secteur (NEP 315), plus ou moins à fond selon le risque ;
+- **Fixer le seuil de signification** (NEP 320).
+memo: Planifier, prouver, conclure : lettre de mission et risques, puis éléments probants, puis rapport.
+
+== 2 | t5 | risques | Les risques
+-- box | Le risque d'audit | De quoi se compose le risque d'audit ? | *
+txt: **Risque d'audit** : le risque que l'auditeur exprime une **opinion inappropriée** (par exemple certifier des comptes faux).
+txt: Il se décompose en deux :
+txt: - le **risque d'anomalies significatives**, propre à l'entité, qui existe même sans audit. Il comprend le **risque inhérent** et le **risque lié au contrôle** ;
+txt: - le **risque de non-détection**, propre à l'auditeur.
+txt: Plus le risque d'anomalies est fort, plus l'auditeur doit réduire le risque de non-détection : plus de contrôles, plus d'éléments probants.
+fil: VERDIER vend sur des chantiers avec des acomptes : le risque inhérent sur le chiffre d'affaires est fort. Si en plus personne ne rapproche les bons de livraison des factures, le risque lié au contrôle est fort. Le CAC augmente ses contrôles de substance sur les ventes.
+trap[Attention]: Le support du prof attribue la définition à l'« IASB ». Les normes d'audit internationales viennent de l'**IAASB** (normes ISA). L'IASB fait les normes comptables IFRS.
+-- table | Les trois risques | Risque | Définition | Qui le porte
+| Inhérent | Une anomalie significative peut se produire, **sans tenir compte** du contrôle interne. | L'entité (nature de l'activité, des opérations).
+| Lié au contrôle | Le contrôle interne ne **prévient** ni ne **détecte** l'anomalie à temps. | L'entité (qualité de son contrôle interne).
+| De non-détection | L'auditeur ne détecte pas l'anomalie significative. | L'auditeur (ses travaux).
+-- tiles
+tile: Trois contraintes de l'auditeur
+- un **budget de temps** limité ;
+- des **diligences** imposées (NEP, CNCC) ;
+- sa **responsabilité** civile, pénale et disciplinaire.
+Ex. Il ne peut pas tout vérifier : il concentre ses travaux là où le risque est fort.
+tile: La prise de connaissance (NEP 315)
+Comprendre l'entité, son secteur et les événements qui peuvent influencer les comptes, pour **planifier** la mission. Plus le risque estimé est fort, plus elle est approfondie.
+
+== 3 | t3 | seuil | Le seuil de signification
+-- box | Fixer le seuil de signification | Une anomalie relevée par le CAC est-elle significative ? | *
+txt: **Seuil de signification** (NEP 320) : le montant au-delà duquel les décisions économiques ou le jugement fondés sur les comptes peuvent être **influencés**.
+txt: Repères de la CNCC, repris par le prof : l'anomalie est significative si son incidence dépasse
+txt: - **5 à 10 %** du **résultat net après impôt** ;
+txt: - **5 à 10 %** de l'**actif net** ;
+txt: - **10 %** de la **rubrique** du bilan concernée.
+txt: Une remise en cause de la **continuité d'exploitation** est **toujours** significative.
+memo[Méthode du prof]: 1. Incidence sur le résultat **net d'IS** (anomalie × (1 − taux d'IS)), comparée à 5 % du résultat net. 2. Incidence sur la **rubrique** concernée, comparée à 10 % de la rubrique. 3. Conclure : il suffit d'un critère franchi.
+-- table | Le cas VERDIER (chiffres inventés, en K€) | Étape | Calcul | Résultat
+| Anomalie | Le CAC découvre une provision pour litige omise de 36 K€. | Charge oubliée : 36
+| Effet sur le résultat net | IS à 25 % : 36 × 25 % = 9 d'impôt en moins, donc 36 − 9 = 27 | Résultat net surévalué de 27
+| Seuil sur le résultat | 600 × 5 % = 30 | 27 < 30 : **non significatif**
+| Seuil sur la rubrique | Provisions au bilan : 150. 150 × 10 % = 15 | 36 > 15 : **significatif**
+| Conclusion | Un critère est franchi. | **Anomalie significative**
+fil: Si VERDIER refuse de comptabiliser la provision, le CAC certifie **avec réserve pour désaccord**.
+trap: Le résultat se compare **après impôt** : n'oublie pas l'économie d'IS. Mais la rubrique se compare **brute** : la provision manque de 36, pas de 27.
+-- table | Si l'anomalie n'est pas corrigée : l'opinion (NEP 700) | Situation | Opinion
+| Aucune anomalie significative | Certification **sans réserve**.
+| Désaccord sur une anomalie significative, mais limitée et isolable | Certification **avec réserve pour désaccord**.
+| Travaux impossibles sur un point limité | Certification **avec réserve pour limitation**.
+| Anomalies dont les effets sont **diffus** (toute l'image des comptes est faussée) | **Refus de certifier**.
+| Limitation aux effets diffus, ou incertitudes multiples | **Impossibilité de certifier**.
+
+== 4 | t1 | probants | Les éléments probants
+-- box | Réunir des éléments probants | Comment le CAC obtient-il les preuves qui fondent son opinion ? | *
+txt: **Éléments probants** : les informations (documents justificatifs et comptables) qui fondent l'opinion. Ils doivent être **suffisants** (en quantité) et **adéquats** (fiables et pertinents).
+txt: Le CAC combine deux types de travaux (NEP 330) :
+txt: - les **tests de procédures** : le contrôle interne est-il bien **conçu** et **fonctionne**-t-il dans la durée ? On parle aussi de **tests de permanence** ;
+txt: - les **contrôles de substance** : les comptes contiennent-ils des anomalies significatives ? Deux formes : les **tests de détail** (opérations et soldes) et les **procédures analytiques**.
+txt: Dans certains cas, les contrôles de substance seuls suffisent.
+fil: Chez VERDIER, le CAC vérifie sur 25 factures qu'un responsable a bien signé le bon de livraison (test de procédures), puis demande à 15 clients de confirmer leur solde (contrôle de substance).
+-- table | Les assertions (NEP 500) | Ce qu'on vérifie | Assertions
+| Opérations et événements de l'exercice (flux) | **Réalité** (elles ont eu lieu), **exhaustivité** (toutes sont enregistrées), **mesure** (montants corrects), **séparation des exercices** (bonne période), **classification** (bons comptes).
+| Soldes de fin d'exercice | **Existence** (actifs et passifs existent), **droits et obligations** (l'entité contrôle l'actif, doit le passif), **exhaustivité**, **évaluation et imputation** (bonne valeur, ajustements corrects).
+| Présentation et annexe | **Réalité, droits et obligations**, **exhaustivité**, **présentation et intelligibilité** (classement clair), **mesure et évaluation**.
+memo: Assertion = ce que la direction « affirme » implicitement en présentant ses comptes. Chaque assertion devient un **objectif d'audit**.
+trap: **Existence ≠ propriété.** Voir un camion dans la cour prouve qu'il existe, pas qu'il appartient à l'entité (droits et obligations), ni sa valeur (évaluation).
+
+== 5 | t4 | techniques | Les techniques de contrôle
+-- table | Les techniques (NEP 500) | Technique | Ce que fait l'auditeur | Exemple VERDIER
+| Inspection des enregistrements ou documents | Examiner les pièces, contrats, procès-verbaux. | Lire le contrat de prêt.
+| Procédures analytiques (NEP 520) | Comparer des données entre elles et analyser les variations inattendues. | Marge brute stable à 38 % depuis 3 ans, 45 % cette année : pourquoi ?
+| Réexécution de contrôles | Refaire soi-même un contrôle interne. | Refaire le rapprochement bancaire de décembre.
+| Rapprochements | Comparer deux sources indépendantes. | Balance clients contre grand livre.
+| Confirmation directe des tiers (NEP 505) | Obtenir d'un tiers une réponse adressée directement au CAC (circularisation). | Lettre aux banques et aux principaux clients.
+| Observation physique | Assister à une opération (inventaire). | Assister au comptage du stock de bois.
+| Inspection des actifs physiques | Aller voir l'actif. | Voir la nouvelle machine en atelier.
+| Demande d'information, lettre d'affirmation (NEP 580) | Obtenir de la direction des déclarations écrites. | La direction affirme n'avoir aucun litige en cours.
+| Vérification d'un calcul | Recalculer. | Recalculer les amortissements.
+| Sondages | Tester un échantillon pour conclure sur une population. | 25 factures sur 4 000.
+-- tiles
+tile: Procédures analytiques : 4 catégories (CNCC)
+- revue de vraisemblance ;
+- comparaison de données absolues ;
+- comparaison de données relatives (ratios) ;
+- analyse des tendances.
+tile: Les limites de deux techniques
+**Observation physique** : prouve l'**existence**, jamais la **valeur** ni la **propriété**.
+**Lettre d'affirmation** : récapitule en fin de mission les déclarations importantes de la direction. Elle **ne remplace jamais** l'examen des documents probants.
+memo: La preuve venue d'un **tiers** vaut mieux que celle venue de l'entité. Celle obtenue **directement** par l'auditeur vaut mieux que celle qu'on lui rapporte.
+
+== 6 | t0 | cycles | Objectifs de contrôle par cycle
+-- table | Ce que le CAC s'assure, cycle par cycle (fiche du prof) | Cycle | Objectifs de contrôle interne
+| Tous les cycles | Les **séparations de fonctions** sont suffisantes (celui qui autorise n'est pas celui qui enregistre ni celui qui détient le bien ou l'argent).
+| Immobilisations | Acquisitions et sorties autorisées et bien comptabilisées ; immobilisations existantes, appartenant à l'entité, bien évaluées et classées ; amortissements et dépréciations conformes.
+| Stocks | Saisie exhaustive des mouvements ; protection physique ; coûts précis ; repérage des stocks à déprécier.
+| Achats et fournisseurs | Commandes autorisées et suivies ; réceptions conformes et enregistrées sans délai ; retours suivis jusqu'à l'avoir ; factures contrôlées et approuvées avant enregistrement ; dettes enregistrées même sans facture reçue.
+| Ventes et clients | Tout ce qui est livré est facturé et comptabilisé ; remises et pertes sur créances autorisées ; pas de livraison au-delà de la limite de crédit ; recouvrement rapide ; comptabilité clients fiable.
+| Paie | Les salariés payés ont droit à leur rémunération ; paie exacte, paiement sécurisé, enregistrement fiable, respect du droit.
+| Trésorerie, recettes | Recettes remises en banque vite et en totalité ; encaissement suivi ; tout est comptabilisé.
+| Trésorerie, dépenses | Décaissements justifiés, autorisés et bien enregistrés.
+fil: Chez VERDIER, la même comptable crée les fournisseurs, saisit les factures et lance les virements : séparation des fonctions insuffisante. Le CAC le signale et renforce ses contrôles de substance sur les achats.
+memo: Pour chaque cycle, pense « autoriser, enregistrer, protéger » : qui autorise, est-ce tout enregistré au bon montant, l'actif est-il protégé ?
+
+== 7 | t0 | reciter | À réciter
+-- table | | Question | Réponse
+| Les 3 étapes | Orientation et planification, éléments probants, opinion (rapport).
+| Risque d'audit | Risque d'anomalies significatives (inhérent + lié au contrôle) et risque de non-détection.
+| Seuil de signification | 5 à 10 % du résultat net après IS, 5 à 10 % de l'actif net, 10 % de la rubrique ; continuité d'exploitation toujours significative.
+| Éléments probants | Suffisants et adéquats ; tests de procédures et contrôles de substance.
+| Contrôles de substance | Tests de détail et procédures analytiques.
+| Assertions sur les soldes | Existence, droits et obligations, exhaustivité, évaluation et imputation.
+| Assurance | Raisonnable en audit, modérée en examen limité.
