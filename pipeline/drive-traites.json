@@ -1548,5 +1548,35 @@
     "doublonDe": null,
     "date": "2026-12-04",
     "note": "Schéma CNCC Pack PE 4.0 : NEP classées par phase (acceptation, phase 1 risques/planification, phase 2 réponses/éléments probants, phase 3 synthèse/opinion), normes transverses et situations spécifiques. Version renumérotée proche de CNCC.pdf (1rlZAqGfynRdq3INZW9N18ng6ZsQ0T4Xt). Démarche déjà couverte par ue4-ch13b ; NEP absentes des cartes : 230, 240, 250, 260, 265, 450, 501, 510, 530, 540, 550, 560, 570, 600, 620, 630, 710, 730, 910, 9510, 9605"
+  },
+  {
+    "ue": "UE4",
+    "md5": null,
+    "categorie": "cours",
+    "statut": "deja-couvert",
+    "exerciceId": null,
+    "doublonDe": null,
+    "date": "2026-12-04",
+    "driveId": "1ve0l9RX4-kKbvQMB-9_rOSUFmls30M9_",
+    "titre": "schema_missions_assurance.pdf",
+    "taille": 74937,
+    "modifiedTime": "2026-12-04T14:25:29.929Z",
+    "deckId": "ue4-ch13b",
+    "note": "Schéma examen limité (assurance modérée, conclusion négative) / audit (assurance raisonnable, opinion positive) : déjà couvert (ue4-ch13 assurance raisonnable/limitée, ue4-ch13b examen limité). Notions nouvelles : NEP 2410 (examen limité des comptes intermédiaires), 4 formes de conclusion de l'examen limité (sans réserve, avec réserve, défavorable, impossibilité de conclure)"
+  },
+  {
+    "ue": "UE4",
+    "md5": null,
+    "categorie": "cours",
+    "statut": "deja-couvert",
+    "exerciceId": null,
+    "doublonDe": null,
+    "date": "2026-12-04",
+    "driveId": "1mdqAMILhGlGib805syON3_xan0SIaLei",
+    "titre": "NEP 500.pdf",
+    "taille": 199466,
+    "modifiedTime": "2026-12-04T14:34:51.363Z",
+    "deckId": "ue4-ch13b",
+    "note": "Texte de la NEP 500 (caractère probant) : assertions, techniques et éléments suffisants/appropriés déjà couverts par ue4-ch13b. Notions nouvelles : hiérarchie de fiabilité (§06 : externe > interne, obtenu directement > demande d'information, étayé par documents, originaux > copies), esprit critique et incohérences (§07), sondages (§08), inspection des actifs corporels et vérification d'un calcul (§10)"
   }
 ]
