@@ -1519,5 +1519,19 @@
     "categorie": "cours",
     "statut": "deja-couvert",
     "note": "Renonciation déjà couverte par ue4-ch15. Notions nouvelles : boni = X % de l'apport − valeur comptable des titres ; prime = T % de l'apport − titres créés × nominal"
+  },
+  {
+    "driveId": "1irsfBHcCV5t-7aVrgPxoTNfmM9BISf0QMcog1zqXPUg",
+    "titre": "Save the middle manager - Traduction et vocabulaire",
+    "ue": "UE6",
+    "md5": null,
+    "taille": 18525,
+    "modifiedTime": "2026-12-04T10:55:19.629Z",
+    "statut": "deja-couvert",
+    "deckId": "ue6-ch07",
+    "doublonDe": null,
+    "date": "2026-12-04",
+    "note": "Document de travail de l'utilisateur sur l'article de la Class 7 (traduction, vocabulaire, résumé, oral). Sujet déjà couvert par ue6-ch07 ; notions nouvelles signalées par e-mail.",
+    "categorie": "cours"
   }
 ]
