@@ -74,4 +74,5 @@ Automatique pour l'UE 1 : déposer le PDF du cours dans `Mon Drive > DSCG > UE 1
 - Signaler par « Attention » les points discutables, et indiquer quand un corrigé n'a pas été validé par le prof.
 - Les corrigés restent dans le Drive privé : jamais leur contenu dans ce dépôt public.
 - Presentation obligatoire : suivre docs/MODELE-CORRIGE.md.
-- Schémas bienvenus quand ils aident (organigrammes, chaînes de détention, arbres de décision), y compris ceux du cours dans le corrigé privé ; facultatif. Voir docs/MODELE-CORRIGE.md.
+- **Corrigés aérés** : une idée par paragraphe, données en puces, chaque calcul sur sa ligne avec le résultat en gras, séparation entre les questions. Voir docs/MODELE-CORRIGE.md.
+- **Schéma des relations entre sociétés obligatoire** dès que l'énoncé met en jeu au moins deux sociétés (détentions en %, tiers, sens de l'opération), avant et après l'opération si elle change la structure. Autres schémas bienvenus, y compris ceux du cours dans le corrigé privé. Voir docs/MODELE-CORRIGE.md.
