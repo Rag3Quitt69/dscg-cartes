@@ -1533,5 +1533,20 @@
     "date": "2026-12-04",
     "note": "Document de travail de l'utilisateur sur l'article de la Class 7 (traduction, vocabulaire, résumé, oral). Sujet déjà couvert par ue6-ch07 ; notions nouvelles signalées par e-mail.",
     "categorie": "cours"
+  },
+  {
+    "driveId": "1mwb8m10pkzwk3oiz8ZD2DTUU1JtIXrnY",
+    "titre": "CNCC_NEP (phases renumerotees).pdf",
+    "ue": "UE4",
+    "md5": null,
+    "taille": 1455674,
+    "modifiedTime": "2026-12-04T13:44:14.164Z",
+    "categorie": "cours",
+    "statut": "deja-couvert",
+    "deckId": "ue4-ch13b",
+    "exerciceId": null,
+    "doublonDe": null,
+    "date": "2026-12-04",
+    "note": "Schéma CNCC Pack PE 4.0 : NEP classées par phase (acceptation, phase 1 risques/planification, phase 2 réponses/éléments probants, phase 3 synthèse/opinion), normes transverses et situations spécifiques. Version renumérotée proche de CNCC.pdf (1rlZAqGfynRdq3INZW9N18ng6ZsQ0T4Xt). Démarche déjà couverte par ue4-ch13b ; NEP absentes des cartes : 230, 240, 250, 260, 265, 450, 501, 510, 530, 540, 550, 560, 570, 600, 620, 630, 710, 730, 910, 9510, 9605"
   }
 ]
