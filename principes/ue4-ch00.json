@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "deck": "ue4-ch00",
+  "principes": [
+    {
+      "id": "ue4-ch00-p001",
+      "titre": "Origine de l'impôt différé",
+      "regle": "Le fisc taxe les comptes sociaux : quand la consolidation modifie un résultat ou un actif, l'écart avec la valeur fiscale, multiplié par le taux d'IS, donne un **impôt différé**.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch00-p002",
+      "titre": "Impôt différé passif ou actif",
+      "regle": "Un retraitement qui augmente le résultat ou un actif crée un **impôt différé passif** ; un retraitement qui les diminue crée un **impôt différé actif**.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch00-p003",
+      "titre": "Effet net d'un retraitement",
+      "regle": "Avec un taux d'IS de 25 %, un retraitement n'affecte le résultat et les capitaux propres qu'à hauteur de 75 % de son montant, après impôt différé.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch00-p004",
+      "titre": "Pas d'actualisation des impôts différés",
+      "regle": "Les actifs et passifs d'impôt différé ne sont jamais actualisés, en normes françaises comme en IFRS.",
+      "source": "IAS 12 § 53 ; ANC 2020-01"
+    },
+    {
+      "id": "ue4-ch00-p005",
+      "titre": "Élimination des provisions réglementées",
+      "regle": "Les écritures purement fiscales (amortissements dérogatoires, provision pour hausse des prix) sont éliminées en consolidation : le solde rejoint les réserves, la dotation de l'exercice est annulée, et un impôt différé passif est constaté.",
+      "source": "ANC 2020-01"
+    },
+    {
+      "id": "ue4-ch00-p006",
+      "titre": "Contrats à long terme à l'avancement",
+      "regle": "Le groupe reconnaît la marge des contrats à long terme à l'**avancement** ; si une société a appliqué l'achèvement, la marge déjà acquise est constatée, avec un impôt différé passif.",
+      "source": "IFRS 15 ; cours"
+    },
+    {
+      "id": "ue4-ch00-p007",
+      "titre": "Activation des frais de développement",
+      "regle": "En IFRS, les frais de développement doivent être immobilisés dès que le projet remplit les critères (notamment faisabilité technique et avantages futurs probables) ; passés en charges dans les comptes sociaux, ils sont remis à l'actif.",
+      "source": "IAS 38 § 57"
+    },
+    {
+      "id": "ue4-ch00-p008",
+      "titre": "Frais d'acquisition des titres en IFRS",
+      "regle": "En IFRS, les frais liés à l'acquisition d'une filiale sont toujours des **charges** : ils n'augmentent jamais le goodwill.",
+      "source": "IFRS 3 § 53"
+    },
+    {
+      "id": "ue4-ch00-p009",
+      "titre": "Frais d'acquisition des titres en normes françaises",
+      "regle": "En normes françaises, les frais d'acquisition des titres sont intégrés au coût d'acquisition et donc à l'écart d'acquisition.",
+      "source": "ANC 2020-01"
+    },
+    {
+      "id": "ue4-ch00-p010",
+      "titre": "Retraitement des locations",
+      "regle": "En consolidation, le bien loué est traité comme acheté à crédit : un actif (droit d'utilisation) et une dette, le loyer étant remplacé par amortissement et intérêts. IFRS 16 vise presque toutes les locations, les normes françaises le crédit-bail.",
+      "source": "IFRS 16 ; ANC 2020-01"
+    },
+    {
+      "id": "ue4-ch00-p011",
+      "titre": "Emprunt au coût amorti",
+      "regle": "En IFRS, une dette financière est évaluée au coût amorti, à partir du montant reçu net des frais ; la charge d'intérêts est calculée au **taux d'intérêt effectif**, et primes et frais quittent l'actif.",
+      "source": "IFRS 9"
+    },
+    {
+      "id": "ue4-ch00-p012",
+      "titre": "Subventions d'investissement en IFRS",
+      "regle": "En IFRS, une subvention liée à un actif n'est pas un élément des capitaux propres : elle est présentée en produit différé au passif ou déduite du coût du bien.",
+      "source": "IAS 20 § 24"
+    },
+    {
+      "id": "ue4-ch00-p013",
+      "titre": "Écarts de change latents en IFRS",
+      "regle": "En IFRS, les gains et pertes de change latents sur créances et dettes en devises passent en résultat ; les écarts de conversion actif et passif et la provision pour perte de change des comptes sociaux sont supprimés.",
+      "source": "IAS 21 § 28"
+    },
+    {
+      "id": "ue4-ch00-p014",
+      "titre": "Écarts de conversion en PCG",
+      "regle": "Dans les comptes sociaux, par prudence, une perte de change latente est couverte par une provision, alors qu'un gain latent n'est pas inscrit en résultat.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch00-p015",
+      "titre": "Achats consommés",
+      "regle": "Les achats consommés sont égaux aux achats de l'exercice augmentés du stock initial et diminués du stock final.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch00-p016",
+      "titre": "Élimination des marges internes en stock",
+      "regle": "La marge réalisée sur une vente entre sociétés du groupe, quand le bien est encore en stock, est éliminée : stock et résultat diminuent, avec un impôt différé actif.",
+      "source": "ANC 2020-01 ; IFRS 10"
+    },
+    {
+      "id": "ue4-ch00-p017",
+      "titre": "Participation des salariés en IFRS",
+      "regle": "En IFRS, la participation des salariés est une charge de personnel, reclassée dans le résultat opérationnel, sans effet sur le résultat net.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch00-p018",
+      "titre": "Engagements de retraite en IFRS",
+      "regle": "En IFRS, les indemnités de fin de carrière dues aux salariés doivent être provisionnées au passif, avec un impôt différé.",
+      "source": "IAS 19"
+    },
+    {
+      "id": "ue4-ch00-p019",
+      "titre": "Coûts d'emprunt incorporés",
+      "regle": "En IFRS, les intérêts d'un emprunt qui finance un actif dont la construction prend une longue période sont ajoutés au coût de cet actif.",
+      "source": "IAS 23"
+    },
+    {
+      "id": "ue4-ch00-p020",
+      "titre": "Élimination des opérations internes",
+      "regle": "Les créances et dettes, ventes et achats, et dividendes entre sociétés du groupe sont éliminés en consolidation.",
+      "source": "cours"
+    }
+  ]
+}

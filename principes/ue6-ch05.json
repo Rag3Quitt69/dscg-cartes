@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "deck": "ue6-ch05",
+  "principes": [
+    {
+      "id": "ue6-ch05-p001",
+      "titre": "Gouvernance et RSE : même pièce",
+      "regle": "La RSE est une extension naturelle de la bonne gouvernance, pas une initiative séparée : sans gouvernance interne saine, pas de RSE crédible.",
+      "source": "cours"
+    },
+    {
+      "id": "ue6-ch05-p002",
+      "titre": "Les piliers de la bonne gouvernance",
+      "regle": "Une comptabilité transparente, un vrai contrôle des pratiques et un audit indépendant régulier soutiennent une RSE crédible.",
+      "source": "cours"
+    },
+    {
+      "id": "ue6-ch05-p003",
+      "titre": "Nécessaire mais pas suffisante",
+      "regle": "Une bonne gouvernance ne garantit pas une vraie RSE, mais une gouvernance faible la rend impossible à tenir : « Good governance is necessary for CSR, but it is not sufficient. »",
+      "source": "cours"
+    },
+    {
+      "id": "ue6-ch05-p004",
+      "titre": "Le conseil, arbitre final",
+      "regle": "Le conseil d'administration et la direction répondent de la gestion de l'entreprise et des enjeux sociaux et environnementaux, au-delà du minimum légal.",
+      "source": "cours"
+    },
+    {
+      "id": "ue6-ch05-p005",
+      "titre": "Le cas Satyam",
+      "regle": "Éditeur informatique indien affichant une RSE réelle, Satyam voit éclater une fraude comptable en 2009 et ses programmes caritatifs s'effondrent avec lui.",
+      "source": "cours"
+    },
+    {
+      "id": "ue6-ch05-p006",
+      "titre": "Ne pas inventer de chiffre",
+      "regle": "L'article ne donne aucun montant sur la fraude Satyam : n'en cite pas à l'oral.",
+      "source": "cours"
+    },
+    {
+      "id": "ue6-ch05-p007",
+      "titre": "Le parallèle Enron",
+      "regle": "Comme Satyam, Enron affichait un engagement envers ses parties prenantes alors que ses pratiques comptables internes étaient malhonnêtes.",
+      "source": "cours"
+    },
+    {
+      "id": "ue6-ch05-p008",
+      "titre": "Le rôle des parties prenantes",
+      "regle": "Activisme actionnarial (shareholder activism) et implication des parties prenantes orientent le conseil vers une meilleure gouvernance ; les consommateurs « votent avec leur portefeuille ».",
+      "source": "cours"
+    },
+    {
+      "id": "ue6-ch05-p009",
+      "titre": "Protéger les lanceurs d'alerte",
+      "regle": "Un whistleblower signale une activité illégale ou malhonnête ; des canaux internes sûrs permettent de détecter une fraude avant le scandale.",
+      "source": "cours"
+    },
+    {
+      "id": "ue6-ch05-p010",
+      "titre": "Signaux d'alerte, pas preuves",
+      "regle": "RSE très visible avec un conseil peu indépendant, dépenses invérifiables, comptes retraités ou rémunération court-termiste : ensemble, ces signes appellent la prudence, sans prouver une fraude.",
+      "source": "cours"
+    },
+    {
+      "id": "ue6-ch05-p011",
+      "titre": "Plan de l'oral en cinq étapes",
+      "regle": "Introduction (définitions), good management, Satyam, stakeholders, conclusion : apprends le plan, pas chaque phrase.",
+      "source": "cours"
+    },
+    {
+      "id": "ue6-ch05-p012",
+      "titre": "Shareholders ou stakeholders",
+      "regle": "Shareholders = actionnaires, qui détiennent des parts ; stakeholders = parties prenantes, tous ceux que l'activité de l'entreprise touche.",
+      "source": "cours"
+    },
+    {
+      "id": "ue6-ch05-p013",
+      "titre": "Currently ou regularly : le bon temps",
+      "regle": "Currently appelle le present continuous (« Our company is currently investing… »), regularly le present simple (« Shareholders regularly ask… »).",
+      "source": "cours"
+    }
+  ]
+}

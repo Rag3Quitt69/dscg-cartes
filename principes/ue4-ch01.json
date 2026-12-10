@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "deck": "ue4-ch01",
+  "principes": [
+    {
+      "id": "ue4-ch01-p001",
+      "titre": "De l'IASC à l'IASB",
+      "regle": "L'IASC, créé en 1973, publiait les normes IAS ; l'IASB, organisme privé et indépendant placé sous la Fondation IFRS, l'a remplacé en 2001 et publie les normes IFRS.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch01-p002",
+      "titre": "Rôle de l'IASB",
+      "regle": "L'IASB, composé de 14 membres, élabore et adopte les normes IFRS après consultation publique ; l'ISSB, créé en 2021, élabore les normes de durabilité IFRS S1 et S2.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch01-p003",
+      "titre": "Valeur des interprétations de l'IFRIC",
+      "regle": "Les interprétations de l'IFRIC, approuvées par l'IASB, ont la même valeur que les normes.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch01-p004",
+      "titre": "Adoption des IFRS par l'Union européenne",
+      "regle": "Une norme de l'IASB ne s'applique dans l'UE qu'après son adoption par règlement de la Commission, sur avis technique de l'EFRAG et vote de l'ARC, sous le contrôle du Parlement et du Conseil.",
+      "source": "règl. (CE) n° 1606/2002"
+    },
+    {
+      "id": "ue4-ch01-p005",
+      "titre": "L'UE adopte sans modifier",
+      "regle": "L'UE peut adopter ou rejeter une norme, en tout ou en partie, mais ne peut **jamais la modifier** : on parle de normes IFRS « telles qu'adoptées par l'UE ».",
+      "source": "règl. (CE) n° 1606/2002"
+    },
+    {
+      "id": "ue4-ch01-p006",
+      "titre": "Critères d'adoption d'une norme",
+      "regle": "Pour être adoptée, une norme doit respecter l'image fidèle, servir l'intérêt public européen et être compréhensible, pertinente, fiable et comparable.",
+      "source": "règl. (CE) n° 1606/2002, art. 3"
+    },
+    {
+      "id": "ue4-ch01-p007",
+      "titre": "IFRS obligatoires pour les sociétés cotées",
+      "regle": "Depuis 2005, les sociétés dont les titres sont admis sur un **marché réglementé** de l'UE établissent leurs comptes consolidés en IFRS adoptées par l'UE.",
+      "source": "règl. (CE) n° 1606/2002, art. 4"
+    },
+    {
+      "id": "ue4-ch01-p008",
+      "titre": "Comptes individuels au PCG",
+      "regle": "En France, les comptes individuels restent établis selon le PCG, même pour une société cotée ; les IFRS ne visent que les comptes consolidés.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch01-p009",
+      "titre": "Euronext Growth n'est pas un marché réglementé",
+      "regle": "Une société cotée sur Euronext Growth n'est pas tenue d'appliquer les IFRS : elle suit le régime des sociétés non cotées.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch01-p010",
+      "titre": "Rôle du cadre conceptuel",
+      "regle": "Le cadre conceptuel de l'IASB (2018) fixe les principes communs aux normes : il guide l'IASB, aide les entreprises quand aucune norme ne s'applique et sert à l'interprétation. Il ne prime pas sur une norme.",
+      "source": "Cadre conceptuel IASB 2018"
+    },
+    {
+      "id": "ue4-ch01-p011",
+      "titre": "Objectif de l'information financière",
+      "regle": "L'information financière doit être utile aux investisseurs, prêteurs et autres créanciers pour prendre leurs décisions.",
+      "source": "Cadre conceptuel IASB 2018"
+    },
+    {
+      "id": "ue4-ch01-p012",
+      "titre": "Caractéristiques qualitatives essentielles",
+      "regle": "Les deux caractéristiques essentielles de l'information utile sont la **pertinence** et la **représentation fidèle**.",
+      "source": "Cadre conceptuel IASB 2018"
+    },
+    {
+      "id": "ue4-ch01-p013",
+      "titre": "Caractéristiques qualitatives complémentaires",
+      "regle": "La comparabilité, la vérifiabilité, la rapidité et la compréhensibilité renforcent l'utilité d'une information pertinente et fidèle.",
+      "source": "Cadre conceptuel IASB 2018"
+    },
+    {
+      "id": "ue4-ch01-p014",
+      "titre": "Substance sur la forme",
+      "regle": "La représentation fidèle traduit la réalité économique d'une opération plutôt que sa forme juridique : un crédit-bail est traité comme un achat à crédit.",
+      "source": "Cadre conceptuel IASB 2018"
+    },
+    {
+      "id": "ue4-ch01-p015",
+      "titre": "Définition de l'actif",
+      "regle": "Un actif est une ressource économique actuelle contrôlée par l'entité du fait d'événements passés, c'est-à-dire un droit susceptible de produire des avantages économiques.",
+      "source": "Cadre conceptuel IASB 2018"
+    },
+    {
+      "id": "ue4-ch01-p016",
+      "titre": "Définition du passif",
+      "regle": "Un passif est une obligation actuelle de l'entité de transférer une ressource économique, du fait d'événements passés.",
+      "source": "Cadre conceptuel IASB 2018"
+    },
+    {
+      "id": "ue4-ch01-p017",
+      "titre": "Définition des capitaux propres",
+      "regle": "Les capitaux propres sont l'intérêt résiduel dans les actifs de l'entité après déduction de tous ses passifs.",
+      "source": "Cadre conceptuel IASB 2018"
+    },
+    {
+      "id": "ue4-ch01-p018",
+      "titre": "Définition des produits et des charges",
+      "regle": "Les produits augmentent les capitaux propres par hausse d'actif ou baisse de passif, hors apports des actionnaires ; les charges les diminuent, hors distributions.",
+      "source": "Cadre conceptuel IASB 2018"
+    },
+    {
+      "id": "ue4-ch01-p019",
+      "titre": "Bases d'évaluation",
+      "regle": "Le cadre conceptuel admet deux grandes bases d'évaluation : le **coût historique** et la **valeur actuelle** (juste valeur, valeur d'utilité, valeur d'exécution).",
+      "source": "Cadre conceptuel IASB 2018"
+    },
+    {
+      "id": "ue4-ch01-p020",
+      "titre": "Définition de la juste valeur",
+      "regle": "La juste valeur est le prix qui serait reçu pour vendre un actif ou payé pour transférer un passif lors d'une transaction normale entre participants de marché, à la date d'évaluation.",
+      "source": "IFRS 13 § 9"
+    },
+    {
+      "id": "ue4-ch01-p021",
+      "titre": "Jeu complet d'états financiers",
+      "regle": "Un jeu complet comprend l'état de la situation financière, l'état du résultat net et des autres éléments du résultat global, l'état des variations des capitaux propres, le tableau des flux de trésorerie et les notes annexes.",
+      "source": "IAS 1 § 10"
+    },
+    {
+      "id": "ue4-ch01-p022",
+      "titre": "Courant ou non courant",
+      "regle": "Un actif ou un passif est courant s'il doit être réalisé ou réglé dans les 12 mois ou dans le cycle normal d'exploitation ; sinon il est non courant.",
+      "source": "IAS 1 § 66 et 69"
+    },
+    {
+      "id": "ue4-ch01-p023",
+      "titre": "Résultat global",
+      "regle": "Le résultat global est égal au résultat net augmenté des **autres éléments du résultat global** (OCI), comptabilisés directement en capitaux propres ; certains seront recyclés en résultat, d'autres jamais.",
+      "source": "IAS 1 § 7"
+    },
+    {
+      "id": "ue4-ch01-p024",
+      "titre": "Tableau des flux de trésorerie",
+      "regle": "Les flux de trésorerie sont classés en activités opérationnelles, d'investissement et de financement ; les flux opérationnels se présentent selon la méthode directe ou indirecte.",
+      "source": "IAS 7 § 10 et 18"
+    },
+    {
+      "id": "ue4-ch01-p025",
+      "titre": "Information permanente des sociétés cotées",
+      "regle": "Une société cotée doit publier sans délai toute information privilégiée susceptible d'influencer le cours, par exemple un avertissement sur résultats.",
+      "source": "règl. (UE) n° 596/2014 (MAR), art. 17"
+    }
+  ]
+}

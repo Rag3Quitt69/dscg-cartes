@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "deck": "ue4-ch13",
+  "principes": [
+    {
+      "id": "ue4-ch13-p001",
+      "titre": "Définition de l’audit",
+      "regle": "L’audit est un **examen** critique, sélectif et progressif, mené par un professionnel indépendant, pour donner une opinion sur la conformité de l’objet examiné à un **référentiel**.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch13-p002",
+      "titre": "Objectif de l’audit des comptes",
+      "regle": "L’auditeur cherche à obtenir l’**assurance raisonnable** que les comptes, pris dans leur ensemble, ne comportent pas d’anomalies significatives.",
+      "source": "NEP 200"
+    },
+    {
+      "id": "ue4-ch13-p003",
+      "titre": "Objet de la certification",
+      "regle": "Le commissaire aux comptes certifie que les comptes sont **réguliers et sincères** et donnent une **image fidèle** du résultat, de la situation financière et du patrimoine.",
+      "source": "NEP 700"
+    },
+    {
+      "id": "ue4-ch13-p004",
+      "titre": "Quatre opinions possibles",
+      "regle": "Le commissaire aux comptes certifie sans réserve, certifie avec réserves, refuse de certifier ou se déclare dans l’impossibilité de certifier.",
+      "source": "NEP 700"
+    },
+    {
+      "id": "ue4-ch13-p005",
+      "titre": "Anomalie significative",
+      "regle": "Une anomalie est significative quand l’erreur ou l’omission est assez importante pour influencer la décision d’un utilisateur des comptes.",
+      "source": "NEP 320"
+    },
+    {
+      "id": "ue4-ch13-p006",
+      "titre": "Trois temps de la mission",
+      "regle": "La mission suit trois étapes : **orientation et planification**, collecte d’**éléments probants**, puis **opinion et rapport**.",
+      "source": "NEP 300, 500, 700"
+    },
+    {
+      "id": "ue4-ch13-p007",
+      "titre": "Ordonnance du 19 septembre 1945",
+      "regle": "Elle a créé l’Ordre des experts-comptables et reste le texte de base de la profession.",
+      "source": "ord. n° 45-2138 du 19 sept. 1945"
+    },
+    {
+      "id": "ue4-ch13-p008",
+      "titre": "Loi de sécurité financière de 2003",
+      "regle": "Elle a créé le **H3C**, autorité publique de contrôle des commissaires aux comptes, et imposé au président des SA un rapport sur le contrôle interne.",
+      "source": "loi n° 2003-706 du 1er août 2003"
+    },
+    {
+      "id": "ue4-ch13-p009",
+      "titre": "Réforme européenne de l’audit",
+      "regle": "Appliquée depuis 2016, elle renforce l’indépendance des commissaires aux comptes, surtout dans les entités d’intérêt public : durée des mandats, services interdits, comité d’audit.",
+      "source": "dir. 2014/56/UE et règl. (UE) n° 537/2014"
+    },
+    {
+      "id": "ue4-ch13-p010",
+      "titre": "H2A, successeur du H3C",
+      "regle": "Depuis le **1er janvier 2024**, la Haute autorité de l’audit (H2A) remplace le H3C. C’est une autorité publique indépendante qui supervise les commissaires aux comptes et les auditeurs de durabilité.",
+      "source": "ord. n° 2023-1142 du 6 déc. 2023"
+    },
+    {
+      "id": "ue4-ch13-p011",
+      "titre": "Normes d’exercice professionnel",
+      "regle": "Les NEP fixent les diligences obligatoires du commissaire aux comptes. Elles sont adoptées par la H2A puis homologuées par arrêté du garde des Sceaux.",
+      "source": "C. com. ; cours"
+    },
+    {
+      "id": "ue4-ch13-p012",
+      "titre": "Séparation des poursuites et du jugement",
+      "regle": "À la H2A, le collège engage les poursuites et une **commission des sanctions** distincte juge : celui qui poursuit n’est pas celui qui juge.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch13-p013",
+      "titre": "Comité d’audit obligatoire dans les EIP",
+      "regle": "Les entités d’intérêt public (sociétés cotées, banques, assurances) doivent avoir un comité d’audit, composé de membres du conseil sans fonctions de direction, dont au moins un indépendant compétent en finance, comptabilité ou audit.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch13-p014",
+      "titre": "Rôle du comité d’audit",
+      "regle": "Il suit l’élaboration de l’information financière et l’efficacité du contrôle interne, recommande le choix du commissaire aux comptes et approuve ses services autres que la certification. Il prépare les décisions du conseil sans s’y substituer.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch13-p015",
+      "titre": "Mandat du commissaire aux comptes",
+      "regle": "Le commissaire aux comptes est nommé par l’assemblée des associés pour **six exercices**.",
+      "source": "C. com. ; cours"
+    },
+    {
+      "id": "ue4-ch13-p016",
+      "titre": "Indépendance du commissaire aux comptes",
+      "regle": "Il ne peut ni tenir les comptes ni conseiller l’entité dont il certifie les comptes : il certifierait son propre travail.",
+      "source": "code de déontologie des CAC"
+    },
+    {
+      "id": "ue4-ch13-p017",
+      "titre": "Seuils de nomination d’un CAC",
+      "regle": "Une société commerciale doit nommer un commissaire aux comptes si elle dépasse deux des trois seuils : **5 M€** de total de bilan, **10 M€** de chiffre d’affaires hors taxes, **50 salariés**.",
+      "source": "art. D. 221-5 C. com. (décret n° 2024-152 du 28 févr. 2024)"
+    },
+    {
+      "id": "ue4-ch13-p018",
+      "titre": "Seuils pour une société de groupe",
+      "regle": "Pour une société contrôlée ou qui contrôle d’autres sociétés, les seuils sont divisés par deux : 2,5 M€ de bilan, 5 M€ de chiffre d’affaires, 25 salariés.",
+      "source": "C. com. ; cours"
+    },
+    {
+      "id": "ue4-ch13-p019",
+      "titre": "Deux CAC pour les comptes consolidés",
+      "regle": "Une entité qui établit des comptes consolidés doit désigner au moins **deux** commissaires aux comptes.",
+      "source": "C. com. ; cours"
+    },
+    {
+      "id": "ue4-ch13-p020",
+      "titre": "Désignation en justice d’un CAC",
+      "regle": "Même sous les seuils, des associés représentant au moins **10 % du capital** peuvent demander au juge la désignation d’un commissaire aux comptes.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch13-p021",
+      "titre": "Audit légal et audit contractuel",
+      "regle": "L’audit légal est imposé par la loi et confié au commissaire aux comptes ; l’audit contractuel est demandé librement, par exemple avant un rachat.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch13-p022",
+      "titre": "Assurance raisonnable et assurance limitée",
+      "regle": "L’assurance raisonnable d’un audit s’exprime de façon **positive** ; l’assurance limitée d’un examen limité ou de la durabilité s’exprime de façon **négative** (« nous n’avons pas relevé d’anomalies »).",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch13-p023",
+      "titre": "Moyens d’action du CAC",
+      "regle": "Le commissaire aux comptes peut faire toutes vérifications à tout moment, se faire remettre toute pièce utile et interroger directement les tiers. Ses honoraires ne dépendent pas du résultat de sa mission.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch13-p024",
+      "titre": "Rapport de durabilité (CSRD)",
+      "regle": "Les grandes entreprises publient des informations environnementales, sociales et de gouvernance selon les normes **ESRS**, certifiées par un CAC ou un OTI avec une **assurance limitée**.",
+      "source": "art. L. 232-6-3 C. com. ; ord. n° 2023-1142 du 6 déc. 2023"
+    },
+    {
+      "id": "ue4-ch13-p025",
+      "titre": "Grande entreprise au sens de la CSRD",
+      "regle": "Elle dépasse deux des trois seuils : **250 salariés**, 50 M€ de chiffre d’affaires, 25 M€ de total de bilan. Les grandes entreprises autres que les EIP de plus de 500 salariés sont reportées aux exercices ouverts en 2027.",
+      "source": "art. D. 230-1 C. com. ; loi n° 2025-391 du 30 avr. 2025"
+    }
+  ]
+}

@@ -63,7 +63,18 @@ Organisation : `src/cards/` (types, validation, catalogue), `src/scheduler/` (FS
 
 ## Ajouter un chapitre
 
-Automatique pour l'UE 1 : déposer le PDF du cours dans `Mon Drive > DSCG > UE 1 - droit` (dans `Chap N - …` ou à la racine). Le pipeline du Mac (`pipeline/README.md`) range la fiche PDF à côté du cours et publie les cartes, ainsi que la fiche HTML dans `fiches/<deckId>.html`. Sinon, à la main : déposer le fichier JSON dans `cards/` (et la fiche HTML dans `fiches/`, nommée d'après l'`id` du paquet), lancer la validation, puis pousser sur `main`. Aucun changement de code ne doit être nécessaire.
+Automatique pour l'UE 1 : déposer le PDF du cours dans `Mon Drive > DSCG > UE 1 - droit` (dans `Chap N - …` ou à la racine). Le pipeline du Mac (`pipeline/README.md`) range la fiche PDF à côté du cours et publie les cartes, ainsi que la fiche HTML dans `fiches/<deckId>.html`. Sinon, à la main : déposer le fichier JSON dans `cards/` (et la fiche HTML dans `fiches/`, nommée d'après l'`id` du paquet, avec ses principes dans `principes/`), lancer la validation, puis pousser sur `main`. Aucun changement de code ne doit être nécessaire.
+
+## Principes (onglet des fiches)
+
+Chaque fiche a un onglet « Principes » : des flashcards recto (titre) / verso (règle et source), sans répétition espacée ni enregistrement. Code : `src/principes/` (validation et mélange purs et testés), `src/components/PrincipeCards.tsx`, validation `npm run validate:principes` (lancée par le build).
+
+- **Chaque nouvelle fiche publiée s'accompagne d'un fichier `principes/<deckId>.json`** : `{ "schema": 1, "deck": "<deckId>", "principes": [ { "id": "<deckId>-p001", "titre": "…", "regle": "…", "source": "…" } ] }`.
+- `titre` : nom du principe, 2 à 8 mots. `regle` : 1 ou 2 phrases simples et exactes, seul **gras** autorisé. `source` : article, texte ou jurisprudence avec date exacte, sinon `cours`.
+- Contenu par UE : UE 1, tous les principes juridiques du chapitre (définitions, conditions, sanctions, délais, avec article ou arrêt), 15 à 35 ; UE 4, règles et principes clés (critères, seuils, méthodes, définitions normatives) avec la norme ou l'article, 10 à 25 ; UE 6, règles de grammaire et d'usage (explication et exemple), 8 à 15.
+- Ne rien inventer : chaque principe figure dans la fiche, le cours ou un texte officiel vérifiable ; reformuler, ne jamais recopier un document du prof. Pas de doublon dans un fichier.
+- **Ids définitifs** : jamais renumérotés ni réutilisés.
+- Ne jamais modifier les principes d'une fiche existante, sauf erreur signalée.
 
 ## Corrigés d'exercices (règle de l'utilisateur)
 

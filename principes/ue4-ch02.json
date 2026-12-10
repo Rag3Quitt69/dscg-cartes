@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "deck": "ue4-ch02",
+  "principes": [
+    {
+      "id": "ue4-ch02-p001",
+      "titre": "Définition du groupe",
+      "regle": "Un groupe est formé d'une entreprise et de l'ensemble des entreprises qu'elle **contrôle**, directement ou indirectement, de manière exclusive ou conjointe.",
+      "source": "art. L. 233-16 C. com."
+    },
+    {
+      "id": "ue4-ch02-p002",
+      "titre": "Le groupe sans personnalité juridique",
+      "regle": "Le groupe est une réalité économique sans personnalité juridique : chaque société garde la sienne, mais perd une partie de son autonomie.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch02-p003",
+      "titre": "Définition de la filiale",
+      "regle": "Une société est filiale d'une autre lorsque celle-ci possède **plus de la moitié de son capital**.",
+      "source": "art. L. 233-1 C. com."
+    },
+    {
+      "id": "ue4-ch02-p004",
+      "titre": "Définition de la participation",
+      "regle": "Une société détient une participation dans une autre lorsqu'elle possède une fraction de son capital comprise entre **10 et 50 %**.",
+      "source": "art. L. 233-2 C. com."
+    },
+    {
+      "id": "ue4-ch02-p005",
+      "titre": "Capital et contrôle sont distincts",
+      "regle": "Les seuils de filiale et de participation portent sur le capital ; le contrôle, qui commande la consolidation, s'apprécie notamment avec les droits de vote.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch02-p006",
+      "titre": "Les quatre liens de participation",
+      "regle": "Une participation peut être directe, indirecte (à travers une autre société), réciproque (deux sociétés se détiennent) ou circulaire (la boucle passe par une société de plus).",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch02-p007",
+      "titre": "Objectif de la consolidation",
+      "regle": "La consolidation présente la mère et ses filiales comme une **seule entité économique** ; elle ne se limite pas à additionner les comptes, car il faut harmoniser les méthodes et éliminer les opérations internes.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch02-p008",
+      "titre": "Étape 1 : le contrôle",
+      "regle": "Une société n'a à établir des comptes consolidés que si elle contrôle, de manière exclusive ou conjointe, une ou plusieurs entreprises.",
+      "source": "art. L. 233-16 C. com."
+    },
+    {
+      "id": "ue4-ch02-p009",
+      "titre": "Étape 2 : la cotation sur marché réglementé",
+      "regle": "Une société dont les titres sont admis sur un marché réglementé doit consolider, sans condition de seuil, en normes IFRS adoptées par l'UE.",
+      "source": "règl. (CE) n° 1606/2002, art. 4"
+    },
+    {
+      "id": "ue4-ch02-p010",
+      "titre": "Étape 3 : les seuils de taille",
+      "regle": "Une mère non cotée doit consolider si l'ensemble dépasse 2 des 3 seuils (30 M€ de total de bilan, 60 M€ de chiffre d'affaires net, 250 salariés) pendant **deux exercices successifs**.",
+      "source": "art. L. 233-17 et D. 230-2 C. com."
+    },
+    {
+      "id": "ue4-ch02-p011",
+      "titre": "Périmètre du test des seuils",
+      "regle": "Les seuils se calculent en cumulant la mère et les entreprises qu'elle contrôle de manière exclusive ou conjointe ; les sociétés sous influence notable en sont exclues, mais entrent dans le périmètre si la consolidation est obligatoire.",
+      "source": "art. L. 233-17 C. com."
+    },
+    {
+      "id": "ue4-ch02-p012",
+      "titre": "Référentiel d'un groupe non coté",
+      "regle": "Une mère non cotée sur un marché réglementé établit ses comptes consolidés selon le règlement ANC 2020-01, ou sur option selon les IFRS adoptées par l'UE.",
+      "source": "art. L. 233-24 C. com."
+    },
+    {
+      "id": "ue4-ch02-p013",
+      "titre": "Règlement ANC 2020-01",
+      "regle": "Le règlement ANC 2020-01 est le référentiel français des comptes consolidés, applicable depuis le 1er janvier 2021 ; il a remplacé le règlement CRC 99-02.",
+      "source": "règl. ANC 2020-01"
+    },
+    {
+      "id": "ue4-ch02-p014",
+      "titre": "Exemption de sous-consolidation",
+      "regle": "En normes françaises, une mère elle-même incluse dans les comptes consolidés publiés d'une entreprise est dispensée de consolider, sauf opposition d'associés détenant au moins **10 %** du capital.",
+      "source": "art. L. 233-17 C. com."
+    },
+    {
+      "id": "ue4-ch02-p015",
+      "titre": "Exemption pour intérêt négligeable",
+      "regle": "En normes françaises, une mère est dispensée de consolider si toutes ses filiales ne présentent, seules et ensemble, qu'un intérêt négligeable ; elle doit le justifier dans l'annexe.",
+      "source": "art. L. 233-17-1 C. com."
+    },
+    {
+      "id": "ue4-ch02-p016",
+      "titre": "Exemption de la mère intermédiaire en IFRS",
+      "regle": "En IFRS, une mère intermédiaire est dispensée si elle est détenue par une mère publiant des comptes consolidés IFRS, si ses autres propriétaires sont informés et ne s'y opposent pas, et si ses titres ne sont ni cotés ni en voie d'émission sur un marché.",
+      "source": "IFRS 10 § 4"
+    },
+    {
+      "id": "ue4-ch02-p017",
+      "titre": "Exemption de l'entité d'investissement",
+      "regle": "En IFRS, une entité d'investissement ne consolide pas ses filiales : elle les évalue à la **juste valeur** par le résultat.",
+      "source": "IFRS 10 § 31"
+    },
+    {
+      "id": "ue4-ch02-p018",
+      "titre": "Définition de l'entité d'investissement",
+      "regle": "Une entité d'investissement obtient des fonds d'investisseurs pour leur fournir des services de gestion, investit pour obtenir des plus-values ou des revenus, et évalue ses placements à la juste valeur.",
+      "source": "IFRS 10 § 27"
+    },
+    {
+      "id": "ue4-ch02-p019",
+      "titre": "Date de clôture en IFRS",
+      "regle": "En IFRS, la mère et les filiales consolidées utilisent la même date de clôture ; à défaut, l'écart n'excède jamais **3 mois** et reste constant d'une période à l'autre.",
+      "source": "IFRS 10 § B92 et B93"
+    },
+    {
+      "id": "ue4-ch02-p020",
+      "titre": "Date de clôture en normes françaises",
+      "regle": "En normes françaises, une filiale dont la clôture précède de plus de 3 mois celle des comptes consolidés établit des comptes intermédiaires ; à 3 mois au plus, ses comptes annuels sont retenus, ajustés des opérations significatives.",
+      "source": "ANC 2020-01"
+    },
+    {
+      "id": "ue4-ch02-p021",
+      "titre": "Deux commissaires aux comptes",
+      "regle": "Toute entité qui publie des comptes consolidés désigne au moins deux commissaires aux comptes.",
+      "source": "C. com. ; cours"
+    },
+    {
+      "id": "ue4-ch02-p022",
+      "titre": "Objet de la certification",
+      "regle": "Les commissaires aux comptes certifient que les comptes consolidés sont réguliers et sincères et donnent une image fidèle du patrimoine, de la situation financière et du résultat de l'ensemble consolidé.",
+      "source": "C. com. ; cours"
+    },
+    {
+      "id": "ue4-ch02-p023",
+      "titre": "Goodwill selon le référentiel",
+      "regle": "En IFRS, le goodwill n'est jamais amorti mais soumis à un test de dépréciation annuel ; en normes françaises, il est amorti s'il a une durée d'utilisation limitée.",
+      "source": "IAS 36 ; ANC 2020-01"
+    }
+  ]
+}

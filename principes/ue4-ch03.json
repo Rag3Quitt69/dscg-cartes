@@ -1,0 +1,216 @@
+{
+  "schema": 1,
+  "deck": "ue4-ch03",
+  "principes": [
+    {
+      "id": "ue4-ch03-p001",
+      "titre": "Contrôle d’abord, intérêt ensuite",
+      "regle": "Le **pourcentage de contrôle**, en droits de vote, décide du périmètre et de la méthode. Le **pourcentage d’intérêt**, en capital, sert à partager les capitaux propres et le résultat.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch03-p002",
+      "titre": "Contrôle exclusif de droit",
+      "regle": "Il y a contrôle exclusif de droit quand la mère détient, directement ou indirectement, la **majorité des droits de vote** de la société.",
+      "source": "art. L. 233-16 II C. com."
+    },
+    {
+      "id": "ue4-ch03-p003",
+      "titre": "Contrôle exclusif de fait",
+      "regle": "Il résulte de la désignation, pendant **deux exercices successifs**, de la majorité des membres des organes de direction. Il est présumé si la mère a disposé de plus de **40 %** des droits de vote et qu’aucun autre associé n’en détenait plus qu’elle.",
+      "source": "art. L. 233-16 II C. com."
+    },
+    {
+      "id": "ue4-ch03-p004",
+      "titre": "Contrôle exclusif contractuel ou statutaire",
+      "regle": "Il naît d’une **influence dominante** tirée d’un contrat ou de clauses statutaires, sans qu’il soit nécessaire de détenir la majorité des voix.",
+      "source": "art. L. 233-16 II C. com."
+    },
+    {
+      "id": "ue4-ch03-p005",
+      "titre": "Définition du contrôle exclusif",
+      "regle": "Le contrôle exclusif est le pouvoir de diriger les politiques financières et opérationnelles d’une entreprise afin de tirer avantage de ses activités.",
+      "source": "règl. ANC 2020-01"
+    },
+    {
+      "id": "ue4-ch03-p006",
+      "titre": "Contrôle conjoint : trois conditions",
+      "regle": "Un contrôle existe, il est **partagé** entre un nombre limité d’associés dont aucun ne peut décider seul, et les décisions essentielles sont prises d’un commun accord selon un **accord contractuel**.",
+      "source": "art. L. 233-16 III C. com. ; règl. ANC 2020-01"
+    },
+    {
+      "id": "ue4-ch03-p007",
+      "titre": "Influence notable présumée à 20 %",
+      "regle": "L’influence notable est le pouvoir de participer aux politiques financières et opérationnelles sans les contrôler. Elle est présumée dès **20 %** des droits de vote, sauf preuve contraire.",
+      "source": "art. L. 233-17-2 C. com."
+    },
+    {
+      "id": "ue4-ch03-p008",
+      "titre": "Seuils de vote : de simples présomptions",
+      "regle": "Les seuils de 50 %, 40 % et 20 % ne sont que des **présomptions** : les faits l’emportent, par exemple 25 % sans pouvoir réel n’est pas une influence notable.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch03-p009",
+      "titre": "Composition du périmètre",
+      "regle": "Le périmètre comprend la mère et les sociétés sous **contrôle exclusif**, sous **contrôle conjoint** ou sous **influence notable**, hors cas d’exclusion.",
+      "source": "art. L. 233-16 C. com. ; règl. ANC 2020-01"
+    },
+    {
+      "id": "ue4-ch03-p010",
+      "titre": "IFRS 10 : trois critères du contrôle",
+      "regle": "Un investisseur contrôle une entité s’il réunit le **pouvoir** sur les activités pertinentes, l’**exposition à des rendements variables** et la **capacité d’utiliser son pouvoir** pour influer sur ces rendements.",
+      "source": "IFRS 10 § 7"
+    },
+    {
+      "id": "ue4-ch03-p011",
+      "titre": "Mandataire sans contrôle en IFRS",
+      "regle": "Celui qui exerce le pouvoir pour le compte d’un tiers, comme un gérant d’actifs, agit en **mandataire** et ne contrôle pas l’entité.",
+      "source": "IFRS 10 § 18"
+    },
+    {
+      "id": "ue4-ch03-p012",
+      "titre": "Activité conjointe en IFRS 11",
+      "regle": "Les partenaires ont des **droits sur les actifs** et des obligations au titre des passifs. Chacun comptabilise sa quote-part des actifs, passifs, produits et charges.",
+      "source": "IFRS 11 § 15 et § 20"
+    },
+    {
+      "id": "ue4-ch03-p013",
+      "titre": "Coentreprise en IFRS 11",
+      "regle": "Les partenaires n’ont des droits que sur l’**actif net** de l’entité. Leur participation est comptabilisée par **mise en équivalence**.",
+      "source": "IFRS 11 § 16 et § 24"
+    },
+    {
+      "id": "ue4-ch03-p014",
+      "titre": "Influence notable selon IAS 28",
+      "regle": "Elle est présumée à partir de 20 % des droits de vote, présomption réfutable dans les deux sens. Une participation majoritaire d’un tiers ne l’exclut pas nécessairement.",
+      "source": "IAS 28 § 5"
+    },
+    {
+      "id": "ue4-ch03-p015",
+      "titre": "Indices d’influence notable",
+      "regle": "Représentation au conseil, participation aux politiques (dont les dividendes), transactions significatives, échange de dirigeants ou fourniture d’informations techniques essentielles révèlent une influence notable.",
+      "source": "IAS 28 § 6"
+    },
+    {
+      "id": "ue4-ch03-p016",
+      "titre": "Consolidation des entités ad hoc",
+      "regle": "Une structure créée pour gérer une opération pour le compte d’une autre entité entre dans le périmètre dès que le groupe la contrôle par contrats ou statuts, **même sans détenir de titres**.",
+      "source": "règl. ANC 2020-01 ; IFRS 10"
+    },
+    {
+      "id": "ue4-ch03-p017",
+      "titre": "Calcul du pourcentage de contrôle",
+      "regle": "Il additionne les droits de vote détenus directement par la mère et ceux détenus par les sociétés qu’elle contrôle **exclusivement**, repris tels quels, sans multiplication.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch03-p018",
+      "titre": "Rupture de la chaîne de contrôle",
+      "regle": "Dès qu’une société intermédiaire n’est plus sous contrôle exclusif, ses propres participations ne comptent plus dans le pourcentage de contrôle de la mère.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch03-p019",
+      "titre": "Actions à droit de vote double",
+      "regle": "Elles comptent pour **deux voix** dans le contrôle mais pour une seule action dans l’intérêt. Le droit de vote double suppose une inscription nominative depuis au moins deux ans.",
+      "source": "art. L. 225-123 C. com."
+    },
+    {
+      "id": "ue4-ch03-p020",
+      "titre": "Certificats de droit de vote et d’investissement",
+      "regle": "Le certificat de droit de vote compte pour le **contrôle** seulement ; le certificat d’investissement compte pour l’**intérêt** seulement.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch03-p021",
+      "titre": "Actions propres hors du dénominateur",
+      "regle": "Les actions détenues par la société elle-même sont privées de droit de vote : on les retire du total des voix pour calculer le contrôle.",
+      "source": "art. L. 225-210 C. com."
+    },
+    {
+      "id": "ue4-ch03-p022",
+      "titre": "Actions d’autocontrôle sans droit de vote",
+      "regle": "Les actions d’une société détenues par des sociétés qu’elle contrôle ne peuvent pas voter : on les retire aussi du total des voix.",
+      "source": "art. L. 233-31 C. com."
+    },
+    {
+      "id": "ue4-ch03-p023",
+      "titre": "Droits de vote potentiels en IFRS",
+      "regle": "En IFRS, les droits de vote potentiels exerçables à tout moment (obligations convertibles, bons de souscription) entrent dans le calcul du contrôle. En normes françaises, ils ne comptent pas.",
+      "source": "IFRS 10 § B47 ; IAS 28 § 7"
+    },
+    {
+      "id": "ue4-ch03-p024",
+      "titre": "Exclusion des titres destinés à la cession",
+      "regle": "En normes françaises, une société dont les titres sont acquis uniquement en vue de leur cession est **obligatoirement exclue** du périmètre dès l’acquisition.",
+      "source": "règl. ANC 2020-01"
+    },
+    {
+      "id": "ue4-ch03-p025",
+      "titre": "Exclusion pour restrictions sévères et durables",
+      "regle": "En normes françaises, l’exclusion est obligatoire quand des restrictions sévères et durables remettent en cause le contrôle, l’influence ou les transferts de trésorerie. En IFRS, seul compte le contrôle effectif.",
+      "source": "règl. ANC 2020-01 ; IFRS 10"
+    },
+    {
+      "id": "ue4-ch03-p026",
+      "titre": "Exclusion facultative en normes françaises",
+      "regle": "Une société peut être laissée hors du périmètre si elle présente un **intérêt négligeable** ou si ses informations ne peuvent être obtenues sans frais excessifs ou dans les délais. Cette option n’existe pas en IFRS.",
+      "source": "art. L. 233-19 C. com."
+    },
+    {
+      "id": "ue4-ch03-p027",
+      "titre": "Conséquences d’une exclusion",
+      "regle": "La société exclue figure en **titres de participation** dans les comptes consolidés, et l’exclusion est justifiée dans l’annexe.",
+      "source": "règl. ANC 2020-01"
+    },
+    {
+      "id": "ue4-ch03-p028",
+      "titre": "Date d’entrée et de sortie du périmètre",
+      "regle": "L’entrée se fait à la date de prise de contrôle ou d’influence notable (ou à la date prévue par le contrat qui transfère le contrôle). La sortie se fait à la date de leur perte.",
+      "source": "règl. ANC 2020-01"
+    },
+    {
+      "id": "ue4-ch03-p029",
+      "titre": "Méthodes en normes françaises",
+      "regle": "Contrôle exclusif : **intégration globale** ; contrôle conjoint : **intégration proportionnelle** ; influence notable : **mise en équivalence**.",
+      "source": "règl. ANC 2020-01"
+    },
+    {
+      "id": "ue4-ch03-p030",
+      "titre": "Méthodes en IFRS",
+      "regle": "Contrôle : intégration globale ; activité conjointe : quote-part des actifs et passifs ; coentreprise et entreprise associée : mise en équivalence.",
+      "source": "IFRS 10 ; IFRS 11 ; IAS 28"
+    },
+    {
+      "id": "ue4-ch03-p031",
+      "titre": "Intégration globale",
+      "regle": "On reprend **100 %** des postes après retraitements, on élimine les opérations réciproques et on partage capitaux propres et résultat entre le groupe et les minoritaires.",
+      "source": "règl. ANC 2020-01"
+    },
+    {
+      "id": "ue4-ch03-p032",
+      "titre": "Intégration proportionnelle",
+      "regle": "On reprend la fraction des postes égale au pourcentage d’intérêt et on élimine les opérations réciproques. Il n’y a pas de minoritaires.",
+      "source": "règl. ANC 2020-01"
+    },
+    {
+      "id": "ue4-ch03-p033",
+      "titre": "Mise en équivalence",
+      "regle": "On remplace la valeur des titres par la **quote-part des capitaux propres**, résultat compris, sans reprendre les postes de la société ligne à ligne.",
+      "source": "règl. ANC 2020-01 ; IAS 28"
+    },
+    {
+      "id": "ue4-ch03-p034",
+      "titre": "Calcul du pourcentage d’intérêt",
+      "regle": "En lien direct, intérêt et contrôle se confondent pour des actions ordinaires. En lien indirect, on **multiplie** les pourcentages le long de chaque chaîne puis on additionne les chaînes.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch03-p035",
+      "titre": "Chaînes d’intérêt retenues en IFRS",
+      "regle": "En IFRS, l’intérêt indirect ne passe que par des sociétés **contrôlées**. En normes françaises, les chaînes via un contrôle conjoint sont retenues, et celles via une influence notable sur option.",
+      "source": "cours"
+    }
+  ]
+}

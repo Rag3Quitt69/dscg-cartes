@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "deck": "ue4-ch13b",
+  "principes": [
+    {
+      "id": "ue4-ch13b-p001",
+      "titre": "Éléments probants suffisants et adéquats",
+      "regle": "L’auditeur fonde son opinion sur des éléments probants **suffisants** (en quantité) et **adéquats** (fiables et pertinents), réunis par un examen sélectif et progressif.",
+      "source": "NEP 500"
+    },
+    {
+      "id": "ue4-ch13b-p002",
+      "titre": "Assurance jamais absolue",
+      "regle": "L’assurance est le niveau de certitude de l’auditeur sur ses conclusions : elle n’est jamais absolue, car il ne vérifie pas tout.",
+      "source": "NEP 200"
+    },
+    {
+      "id": "ue4-ch13b-p003",
+      "titre": "Assurance raisonnable et assurance modérée",
+      "regle": "L’audit des comptes donne une **assurance raisonnable**, le plus haut niveau possible. L’examen limité donne une **assurance modérée**, exprimée de façon négative.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch13b-p004",
+      "titre": "Lettre de mission",
+      "regle": "Avant de commencer, l’auditeur et la direction conviennent par écrit des termes de la mission : nature et étendue des travaux, calendrier, restitution, honoraires.",
+      "source": "NEP 210"
+    },
+    {
+      "id": "ue4-ch13b-p005",
+      "titre": "Prise de connaissance de l’entité",
+      "regle": "L’auditeur doit comprendre l’entité, son secteur et les événements qui peuvent influencer les comptes ; plus le risque estimé est fort, plus cette prise de connaissance est approfondie.",
+      "source": "NEP 315"
+    },
+    {
+      "id": "ue4-ch13b-p006",
+      "titre": "Risque d’audit",
+      "regle": "C’est le risque que l’auditeur exprime une **opinion inappropriée**. Il combine le risque d’anomalies significatives, propre à l’entité, et le risque de non-détection, propre à l’auditeur.",
+      "source": "NEP 200"
+    },
+    {
+      "id": "ue4-ch13b-p007",
+      "titre": "Risque inhérent",
+      "regle": "Possibilité qu’une anomalie significative se produise en raison de la nature de l’activité ou des opérations, sans tenir compte du contrôle interne.",
+      "source": "NEP 200"
+    },
+    {
+      "id": "ue4-ch13b-p008",
+      "titre": "Risque lié au contrôle",
+      "regle": "Risque que le contrôle interne de l’entité ne prévienne pas ou ne détecte pas et ne corrige pas à temps une anomalie significative.",
+      "source": "NEP 200"
+    },
+    {
+      "id": "ue4-ch13b-p009",
+      "titre": "Risque de non-détection",
+      "regle": "Risque que les travaux de l’auditeur ne détectent pas une anomalie significative. Plus le risque d’anomalies est fort, plus l’auditeur doit le réduire par davantage de contrôles.",
+      "source": "NEP 200"
+    },
+    {
+      "id": "ue4-ch13b-p010",
+      "titre": "Seuil de signification",
+      "regle": "Montant au-delà duquel une anomalie peut influencer les décisions économiques ou le jugement fondés sur les comptes.",
+      "source": "NEP 320"
+    },
+    {
+      "id": "ue4-ch13b-p011",
+      "titre": "Repères chiffrés du seuil",
+      "regle": "Repères usuels : **5 à 10 %** du résultat net après impôt, 5 à 10 % de l’actif net, **10 %** de la rubrique concernée. Il suffit qu’un critère soit franchi.",
+      "source": "CNCC ; cours"
+    },
+    {
+      "id": "ue4-ch13b-p012",
+      "titre": "Résultat après impôt, rubrique en brut",
+      "regle": "L’incidence sur le résultat se mesure **après impôt** (anomalie × (1 − taux d’IS)) ; l’incidence sur la rubrique se mesure sur le montant **brut** de l’anomalie.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch13b-p013",
+      "titre": "Continuité d’exploitation toujours significative",
+      "regle": "Une anomalie qui remet en cause la continuité d’exploitation est toujours significative, quel que soit son montant.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch13b-p014",
+      "titre": "Réserve pour désaccord ou limitation",
+      "regle": "Une anomalie significative non corrigée mais **limitée et isolable** entraîne une réserve pour désaccord ; une impossibilité de travailler sur un point limité entraîne une réserve pour limitation.",
+      "source": "NEP 700"
+    },
+    {
+      "id": "ue4-ch13b-p015",
+      "titre": "Refus et impossibilité de certifier",
+      "regle": "Des anomalies aux effets **diffus** conduisent au refus de certifier ; une limitation aux effets diffus ou des incertitudes multiples conduisent à l’impossibilité de certifier.",
+      "source": "NEP 700"
+    },
+    {
+      "id": "ue4-ch13b-p016",
+      "titre": "Tests de procédures",
+      "regle": "Ils vérifient que le contrôle interne est bien conçu et **fonctionne dans la durée** (tests de permanence).",
+      "source": "NEP 330"
+    },
+    {
+      "id": "ue4-ch13b-p017",
+      "titre": "Contrôles de substance",
+      "regle": "Ils recherchent les anomalies significatives dans les comptes, par des **tests de détail** sur les opérations et les soldes et par des **procédures analytiques**. Ils suffisent parfois seuls.",
+      "source": "NEP 330"
+    },
+    {
+      "id": "ue4-ch13b-p018",
+      "titre": "Assertions sur les flux",
+      "regle": "Pour les opérations de l’exercice : réalité, exhaustivité, mesure, séparation des exercices et classification.",
+      "source": "NEP 500"
+    },
+    {
+      "id": "ue4-ch13b-p019",
+      "titre": "Assertions sur les soldes",
+      "regle": "Pour les soldes de clôture : existence, droits et obligations, exhaustivité, évaluation et imputation.",
+      "source": "NEP 500"
+    },
+    {
+      "id": "ue4-ch13b-p020",
+      "titre": "Assertions sur la présentation",
+      "regle": "Pour la présentation et l’annexe : réalité, droits et obligations, exhaustivité, présentation et intelligibilité, mesure et évaluation.",
+      "source": "NEP 500"
+    },
+    {
+      "id": "ue4-ch13b-p021",
+      "titre": "Existence n’est pas propriété",
+      "regle": "Constater qu’un bien existe ne prouve ni qu’il appartient à l’entité (droits et obligations) ni sa valeur (évaluation) : l’observation physique ne prouve que l’**existence**.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch13b-p022",
+      "titre": "Procédures analytiques",
+      "regle": "Elles comparent des données entre elles et analysent les variations inattendues : revue de vraisemblance, données absolues, ratios, tendances.",
+      "source": "NEP 520"
+    },
+    {
+      "id": "ue4-ch13b-p023",
+      "titre": "Confirmation directe des tiers",
+      "regle": "L’auditeur obtient d’un tiers (banque, client, fournisseur) une réponse adressée **directement** à lui : c’est la circularisation.",
+      "source": "NEP 505"
+    },
+    {
+      "id": "ue4-ch13b-p024",
+      "titre": "Limite de la lettre d’affirmation",
+      "regle": "Elle récapitule en fin de mission les déclarations écrites de la direction, mais **ne remplace jamais** les éléments probants qui doivent les étayer.",
+      "source": "NEP 580"
+    },
+    {
+      "id": "ue4-ch13b-p025",
+      "titre": "Hiérarchie de la force probante",
+      "regle": "Une preuve venant d’un tiers vaut mieux qu’une preuve venant de l’entité, et une preuve obtenue directement par l’auditeur vaut mieux qu’une preuve rapportée.",
+      "source": "NEP 500"
+    },
+    {
+      "id": "ue4-ch13b-p026",
+      "titre": "Séparation des fonctions",
+      "regle": "Dans tous les cycles, celui qui **autorise** une opération ne doit être ni celui qui l’**enregistre** ni celui qui **détient** le bien ou l’argent.",
+      "source": "cours"
+    }
+  ]
+}
