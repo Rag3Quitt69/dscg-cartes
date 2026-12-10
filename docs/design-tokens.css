@@ -6,7 +6,7 @@
   --bg: #f4f6fa; --surface: #ffffff; --ink: #172033; --muted: #566178; --line: #dce1ea; --wash: #eef1f6;
 
   --ardoise: #44506a;  --ardoise-soft: #e9ecf2;
-  --sarcelle: #0b7a75; --sarcelle-soft: #dff3f1;
+  --sarcelle: #0b7a75; --sarcelle-soft: #e3f5f3;
   --bleu: #2a5bd7;     --bleu-soft: #e3ebfd;
   --violet: #7440c4;   --violet-soft: #efe6fb;
   --vert: #33793a;     --vert-soft: #e3f2e4;
@@ -17,12 +17,31 @@
   --exe: #1f6f43; --exe-soft: #def3e6;
   --cl: #5b3fb5;  --cl-soft: #ebe6fb;
 
-  --font-display: "Bricolage Grotesque", "Trebuchet MS", system-ui, sans-serif;
-  --font-body: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  /* System faces: San Francisco on iPhone and Mac, nothing to download. */
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", system-ui, sans-serif;
+  --font-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 
-  --radius-card: 12px;
+  /* Main accent (links, active tab, primary buttons). Themes keep their own color. */
+  --accent-main: var(--bleu);
+  --accent-main-soft: var(--bleu-soft);
+
+  /* Spacing scale */
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px; --space-6: 32px;
+
+  /* Radii: small controls, cards, hero blocks and sheets */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-card: var(--radius-md);
   --radius-pill: 999px;
+
+  /* Very light shadows, tinted with the ink so they follow the theme */
+  --shadow-1: 0 1px 2px color-mix(in srgb, var(--ink) 6%, transparent);
+  --shadow-2: 0 2px 6px color-mix(in srgb, var(--ink) 7%, transparent), 0 8px 24px color-mix(in srgb, var(--ink) 6%, transparent);
+
+  /* Translucent bars (tab bar, reader header), with a solid fallback in app.css */
+  --bar-bg: color-mix(in srgb, var(--surface) 82%, transparent);
 }
 
 /* Sombre : selon le système, sauf choix explicite de l'utilisateur. */
@@ -58,7 +77,9 @@
 }
 
 /* Repères typographiques
-   Titre d'écran : var(--font-display) 800, 28 à 34 px
-   Question de carte : var(--font-body) 700, 20 à 22 px
-   Texte : var(--font-body) 400, 16 à 17 px, interligne 1.5
-   Étiquettes : var(--font-mono) 500, 12 px, capitales, espacement .08em */
+   Titre d'écran : var(--font-display) 700, 28 px
+   Sous-titre : var(--font-body) 600, 17 px
+   Question de carte : var(--font-body) 600, 21 px
+   Texte : var(--font-body) 400, 16 px, interligne 1.5
+   Texte secondaire : 13 à 14 px, var(--muted)
+   Étiquettes : var(--font-body) 600, 12 px, capitales, espacement .06em */
