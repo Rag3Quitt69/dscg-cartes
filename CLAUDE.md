@@ -67,7 +67,7 @@ Automatique pour l'UE 1 : déposer le PDF du cours dans `Mon Drive > DSCG > UE 1
 
 ## Principes (onglet des fiches)
 
-Chaque fiche a un onglet « Principes » : des flashcards recto (titre) / verso (règle et source), sans répétition espacée ni enregistrement. Code : `src/principes/` (validation et mélange purs et testés), `src/components/PrincipeCards.tsx`, validation `npm run validate:principes` (lancée par le build).
+Chaque fiche a un onglet « Principes » : la liste des principes, tout visible d'un coup (titre, règle, source), sans répétition espacée ni enregistrement. Code : `src/principes/` (validation pure et testée), `src/components/PrincipesList.tsx`, validation `npm run validate:principes` (lancée par le build).
 
 - **Chaque nouvelle fiche publiée s'accompagne d'un fichier `principes/<deckId>.json`** : `{ "schema": 1, "deck": "<deckId>", "principes": [ { "id": "<deckId>-p001", "titre": "…", "regle": "…", "source": "…" } ] }`.
 - `titre` : nom du principe, 2 à 8 mots. `regle` : 1 ou 2 phrases simples et exactes, seul **gras** autorisé. `source` : article, texte ou jurisprudence avec date exacte, sinon `cours`.

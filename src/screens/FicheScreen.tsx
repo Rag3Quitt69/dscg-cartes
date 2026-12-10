@@ -2,7 +2,7 @@ import { chapterLabel } from '../cards/catalog.ts';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { FicheDoneBox } from '../components/FicheDoneBox.tsx';
-import { PrincipeCards } from '../components/PrincipeCards.tsx';
+import { PrincipesList } from '../components/PrincipesList.tsx';
 import { themeStyle } from '../components/themeStyle.ts';
 import { useAppData } from '../data/AppData.tsx';
 import { ficheUrl } from '../fiches/fiches.ts';
@@ -141,7 +141,7 @@ export function FicheScreen() {
             html && <iframe ref={frame} className={`reader-frame${ready ? ' ready' : ''}`} srcDoc={html} title={`Fiche : ${title}`} onLoad={onLoad} />
           )}
         </div>
-        {tab === 'principes' && <PrincipeCards principes={principes} />}
+        {tab === 'principes' && <PrincipesList principes={principes} />}
         {tocOpen && (
           <>
             <button className="toc-backdrop" aria-label="Fermer le sommaire" onClick={() => setTocOpen(false)} />

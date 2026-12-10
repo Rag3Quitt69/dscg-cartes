@@ -1,4 +1,4 @@
-// The "Principes" tab of a fiche: simple two-sided flashcards of the chapter's key rules.
+// The "Principes" tab of a fiche: a plain list of the chapter's key rules.
 // One file per fiche, principes/<deckId>.json. Nothing is scheduled or recorded.
 // Pure: no DOM, no storage, no clock, so it is covered by tests.
 
@@ -72,33 +72,4 @@ export function buildPrincipes(files: readonly { path: string; data: unknown }[]
 /** The principles of a fiche, in file order; empty when it has none. */
 export function principesFor(index: ReadonlyMap<string, readonly Principe[]>, deckId: string): readonly Principe[] {
   return index.get(deckId) ?? [];
-}
-
-/** A small seeded generator (mulberry32), so a shuffle is reproducible in tests. */
-function random(seed: number): () => number {
-  let a = seed >>> 0;
-  return () => {
-    a = (a + 0x6d2b79f5) >>> 0;
-    let t = a;
-    t = Math.imul(t ^ (t >>> 15), t | 1);
-    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-  };
-}
-
-/** A new array in a random order fixed by `seed` (Fisher-Yates). The input is left untouched. */
-export function shuffle<T>(items: readonly T[], seed: number): T[] {
-  const out = [...items];
-  const next = random(seed);
-  for (let i = out.length - 1; i > 0; i--) {
-    const j = Math.floor(next() * (i + 1));
-    [out[i], out[j]] = [out[j] as T, out[i] as T];
-  }
-  return out;
-}
-
-/** Index after moving by `step` (+1 / -1), wrapping around. */
-export function stepIndex(index: number, step: number, length: number): number {
-  if (length <= 0) return 0;
-  return (((index + step) % length) + length) % length;
 }

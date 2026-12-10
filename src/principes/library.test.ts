@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buildPrincipes, deckIdFromPath, principesFor, shuffle, stepIndex, validatePrincipes } from './library.ts';
+import { buildPrincipes, deckIdFromPath, principesFor, validatePrincipes } from './library.ts';
 
 const p = (id: string, extra: Record<string, unknown> = {}) => ({ id, titre: `Titre ${id}`, regle: `Règle ${id}`, source: 'cours', ...extra });
 const file = (deck: string, principes: unknown[]) => ({ schema: 1, deck, principes });
@@ -63,35 +63,5 @@ describe('buildPrincipes and principesFor', () => {
 
   it('accepts no file at all', () => {
     expect(buildPrincipes([]).size).toBe(0);
-  });
-});
-
-describe('shuffle', () => {
-  const items = Array.from({ length: 20 }, (_, i) => i);
-
-  it('is a permutation and leaves the input untouched', () => {
-    const out = shuffle(items, 42);
-    expect([...out].sort((a, b) => a - b)).toEqual(items);
-    expect(items).toEqual(Array.from({ length: 20 }, (_, i) => i));
-  });
-
-  it('is reproducible for a seed and varies across seeds', () => {
-    expect(shuffle(items, 7)).toEqual(shuffle(items, 7));
-    expect(shuffle(items, 7)).not.toEqual(shuffle(items, 8));
-    expect(shuffle(items, 7)).not.toEqual(items);
-  });
-
-  it('handles empty and single lists', () => {
-    expect(shuffle([], 1)).toEqual([]);
-    expect(shuffle(['a'], 1)).toEqual(['a']);
-  });
-});
-
-describe('stepIndex', () => {
-  it('wraps around both ends', () => {
-    expect(stepIndex(0, 1, 3)).toBe(1);
-    expect(stepIndex(2, 1, 3)).toBe(0);
-    expect(stepIndex(0, -1, 3)).toBe(2);
-    expect(stepIndex(0, 1, 0)).toBe(0);
   });
 });

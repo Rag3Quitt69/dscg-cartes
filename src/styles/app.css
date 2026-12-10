@@ -876,48 +876,15 @@ label.kv { cursor: pointer; }
 .principes {
   flex: 1;
   overflow: auto;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 16px;
-  padding: 16px 16px calc(16px + env(safe-area-inset-bottom));
+  -webkit-overflow-scrolling: touch;
+  padding: 8px 16px calc(24px + env(safe-area-inset-bottom));
+  background: var(--bg);
 }
-.principe-card {
-  width: 100%;
-  max-width: 520px;
-  min-height: 260px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 24px 20px;
-  border: 1px solid var(--line);
-  border-top: 5px solid var(--accent);
-  border-radius: var(--radius-card);
-  background: var(--surface);
-  box-shadow: 0 2px 8px rgb(0 0 0 / .06);
-  text-align: center;
-  cursor: pointer;
-}
-.principe-card.flipped { background: var(--accent-soft); }
-.principe-front, .principe-back { display: flex; flex-direction: column; align-items: center; gap: 14px; }
-.principe-titre { font: 800 24px/1.25 var(--font-display); }
-.principe-hint, .principe-mini {
-  font: 500 12px var(--font-mono);
-  text-transform: uppercase;
-  letter-spacing: .08em;
-  color: var(--muted);
-}
-.principe-regle { font-size: 18px; line-height: 1.5; text-align: left; }
-.principe-source { font-size: 14px; color: var(--muted); font-style: italic; }
-.principe-nav { display: flex; align-items: center; gap: 16px; }
-.principe-arrow {
-  width: 48px; height: 48px;
-  border: 1px solid var(--line); border-radius: 50%;
-  background: var(--surface);
-  font-size: 26px; line-height: 1;
-  cursor: pointer;
-}
-.principe-count { min-width: 72px; text-align: center; font: 500 16px var(--font-mono); }
-.principe-order { display: flex; gap: 10px; }
-.principe-order .toc-btn:disabled { opacity: .45; cursor: default; }
+.principes-list { max-width: 720px; margin: 0 auto; padding: 0; list-style: none; }
+.principe { display: flex; gap: 10px; padding: 16px 0; border-top: 1px solid var(--line); }
+.principe:first-child { border-top: 0; }
+.principe-n { flex: none; min-width: 1.6em; padding-top: 1px; font: 500 14px/1.5 var(--font-mono); color: var(--muted); }
+.principe-body { min-width: 0; }
+.principe-titre { margin: 0 0 4px; font: 700 17px/1.35 var(--font-body); color: var(--ink); }
+.principe-regle { margin: 0; font-size: 16px; line-height: 1.5; color: var(--ink); }
+.principe-source { margin: 6px 0 0; font-size: 13.5px; line-height: 1.4; color: var(--muted); }
