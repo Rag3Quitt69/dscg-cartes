@@ -58,6 +58,20 @@
    }
   },
   {
+   "id": "ue1-ch05-ex01",
+   "ue": "UE1",
+   "chapitre": 5,
+   "titre": "Fiche d’exercices",
+   "enonce": {
+    "nom": "Fiche exercices - Chapitre 5.pdf",
+    "url": "https://drive.google.com/file/d/1bXIXm2-3wUM4BT82LrfQYBYY6iqnHZxY/view?usp=drivesdk"
+   },
+   "corrige": {
+    "nom": "Corrigé – UE1 Ch05 – Fiche d'exercices acteurs de l'éthique et de la durabilité",
+    "url": "https://docs.google.com/document/d/1Q7MvsK93vfErOyXTGt2U33YQhnbZTrU9-fRmX4RMI-I/edit?usp=drivesdk"
+   }
+  },
+  {
    "id": "ue4-ch01-ex01",
    "ue": "UE4",
    "chapitre": 1,

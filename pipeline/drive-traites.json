@@ -1593,5 +1593,35 @@
     "doublonDe": "1jR7YglnuCRNi-gusT6GlM4u7edu3Onjr",
     "date": "2026-12-05",
     "note": "Conversion Google Docs du PDF \"Schéma - FUSION RENONCIATION.pdf\" deja traite (deja couvert par ue4-ch15)."
+  },
+  {
+    "driveId": "1bXIXm2-3wUM4BT82LrfQYBYY6iqnHZxY",
+    "titre": "Fiche exercices - Chapitre 5.pdf",
+    "ue": "UE1",
+    "md5": null,
+    "taille": 1125460,
+    "modifiedTime": "2026-12-10T14:18:56.354Z",
+    "categorie": "enonce",
+    "statut": "exercice",
+    "deckId": "ue1-ch05",
+    "exerciceId": "ue1-ch05-ex01",
+    "doublonDe": null,
+    "date": "2026-12-10",
+    "note": "Enonce ajoute a l onglet Exercices (2 exercices : 15 situations, cas lanceur d alerte) ; corrige redige par Claude. Paquet ue1-ch05 laisse au pipeline du Mac (UE1)."
+  },
+  {
+    "driveId": "1Q7MvsK93vfErOyXTGt2U33YQhnbZTrU9-fRmX4RMI-I",
+    "titre": "Corrigé – UE1 Ch05 – Fiche d'exercices acteurs de l'éthique et de la durabilité",
+    "ue": "UE1",
+    "md5": null,
+    "taille": null,
+    "modifiedTime": "2026-12-10T15:09:10.012Z",
+    "categorie": "corrige",
+    "statut": "exercice",
+    "deckId": null,
+    "exerciceId": "ue1-ch05-ex01",
+    "doublonDe": null,
+    "date": "2026-12-10",
+    "note": "Corrige redige par Claude"
   }
 ]
