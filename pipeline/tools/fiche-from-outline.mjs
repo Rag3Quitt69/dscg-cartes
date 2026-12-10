@@ -1,9 +1,10 @@
 // Builds a fiche in the kit's HTML template from a short outline (pipeline/outlines/*.txt), for fiches made
 // outside the pipeline (UE 4, rebuilt from their PDF). Usage: node tools/fiche-from-outline.mjs outline.txt ../fiches/ue1-ch01.html out.html
 import fs from 'node:fs';
+import { REFRESH_CSS, withoutRefresh } from './fiche-style.mjs';
 const [, , outlineFile, templateFile, outFile] = process.argv;
 const tpl = fs.readFileSync(templateFile, 'utf8');
-const head = tpl.slice(0, tpl.indexOf('<div class="wrap">'));
+const head = withoutRefresh(tpl.slice(0, tpl.indexOf('<div class="wrap">')));
 const tail = tpl.slice(tpl.indexOf('<button id="toggle"'));
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const il = (s) => esc(s.trim()).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
@@ -295,7 +296,7 @@ for (const raw of fs.readFileSync(outlineFile, 'utf8').split('\n')) {
   throw new Error('ligne non comprise : ' + line);
 }
 close();
-const html = `${head.replace(/<title>[^<]*<\/title>/, `<title>${esc(meta.title)}</title>`)}${usesGraph ? GRAPH_CSS : ''}${usesFlow ? FLOW_CSS : ''}${BOX_CSS}${usesCompare ? COMPARE_CSS : ''}${usesJournal ? JOURNAL_CSS : ''}<div class="wrap">
+const html = `${head.replace(/<title>[^<]*<\/title>/, `<title>${esc(meta.title)}</title>`)}${usesGraph ? GRAPH_CSS : ''}${usesFlow ? FLOW_CSS : ''}${BOX_CSS}${usesCompare ? COMPARE_CSS : ''}${usesJournal ? JOURNAL_CSS : ''}${REFRESH_CSS}<div class="wrap">
 
 <header class="top">
   <p class="eyebrow">${esc(meta.eyebrow)}</p>

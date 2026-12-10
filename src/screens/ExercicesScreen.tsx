@@ -3,10 +3,10 @@ import { useAppData } from '../data/AppData.tsx';
 import { exerciseShelves, type DriveDoc } from '../exercices/library.ts';
 import { exercices } from '../exercices/load.ts';
 
-function DocLink({ doc, label }: { doc: DriveDoc | undefined; label: string }) {
+function DocLink({ doc, label, kind }: { doc: DriveDoc | undefined; label: string; kind: 'enonce' | 'corrige' }) {
   if (!doc) return null;
   return (
-    <a className="doc-link" href={doc.url} target="_blank" rel="noopener noreferrer" title={doc.nom}>
+    <a className={`doc-link ${kind}`} href={doc.url} target="_blank" rel="noopener noreferrer" title={doc.nom}>
       {label}
     </a>
   );
@@ -38,8 +38,8 @@ export function ExercicesScreen() {
                   <li key={ex.id} className="exo-row">
                     <span className="exo-title">{ex.titre}</span>
                     <span className="exo-links">
-                      <DocLink doc={ex.enonce} label="Énoncé" />
-                      <DocLink doc={ex.corrige} label="Corrigé" />
+                      <DocLink doc={ex.enonce} label="Énoncé" kind="enonce" />
+                      <DocLink doc={ex.corrige} label="Corrigé" kind="corrige" />
                     </span>
                   </li>
                 ))}

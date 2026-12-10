@@ -155,7 +155,8 @@ publish_cards() {
   local cardfile="$1" message="$2" fiche="${3:-}" deck="${4:-}"
   local files=("$cardfile")
   if [ -n "$fiche" ]; then
-    mkdir -p "$REPO/fiches" && cp "$fiche" "$REPO/fiches/$deck.html.tmp" && mv "$REPO/fiches/$deck.html.tmp" "$REPO/fiches/$deck.html"
+    mkdir -p "$REPO/fiches" && cp "$fiche" "$REPO/fiches/$deck.html.tmp" \
+      && node "$PIPE/tools/restyle-fiche.mjs" "$REPO/fiches/$deck.html.tmp" && mv "$REPO/fiches/$deck.html.tmp" "$REPO/fiches/$deck.html"
     files+=("fiches/$deck.html")
   fi
   (cd "$REPO" && npm run -s validate:cards && git add "${files[@]}" && git commit -q -m "$message" -- "${files[@]}" \

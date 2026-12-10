@@ -26,6 +26,16 @@ export function FichesScreen() {
                 {shelf.ue} · {doneCount}/{shelf.fiches.length} faite{doneCount > 1 ? 's' : ''}
               </div>
               <h2>{shelf.ueTitre}</h2>
+              <div
+                className="progress"
+                role="progressbar"
+                aria-label={`Fiches faites en ${shelf.ue}`}
+                aria-valuemin={0}
+                aria-valuemax={shelf.fiches.length}
+                aria-valuenow={doneCount}
+              >
+                <span style={{ width: `${shelf.fiches.length ? (100 * doneCount) / shelf.fiches.length : 0}%` }} />
+              </div>
             </div>
             <ul className="panel rows fiche-list">
               {shelf.fiches.map((f) => {
@@ -37,7 +47,7 @@ export function FichesScreen() {
                       <span className="row-main">
                         <span className="label">
                           {chapterLabel(f.chapitre)}
-                          {day && ` · faite le ${shortDay(day)}`}
+                          {day && <span className="fiche-day"> · faite le {shortDay(day)}</span>}
                         </span>
                         <span className="row-title">{f.titre}</span>
                       </span>
