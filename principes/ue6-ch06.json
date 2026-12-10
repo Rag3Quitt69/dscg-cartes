@@ -4,86 +4,32 @@
   "principes": [
     {
       "id": "ue6-ch06-p001",
-      "titre": "Verbes de hausse et de baisse",
-      "regle": "Hausse : increase, rise, gain, jump, improve ; baisse : decline, drop, fall, decrease : « Sales fell by 10 % in 2025. »",
+      "titre": "Verbes de tendance",
+      "regle": "Pour décrire une évolution :\n- hausse : increase, rise, gain, jump, improve ; forte : rocket\n- baisse : decline, drop, fall, decrease ; forte : plummet\n- multiples : double, triple, halve\n- level off (se stabiliser), recover (se redresser), peak (atteindre un sommet), fluctuate",
       "source": "cours"
     },
     {
       "id": "ue6-ch06-p002",
-      "titre": "Variations fortes : rocket, plummet",
-      "regle": "Rocket = monter en flèche, plummet = chuter ; double, triple et halve indiquent ×2, ×3 et ÷2 : « Orders tripled from 100 to 300. »",
+      "titre": "Rise ou raise, increase",
+      "regle": "Deux pièges :\n- rise (rose, risen) sans complément : « Sales rose. » ; raise (régulier) avec complément : « We raised our prices by 5 %. »\n- accent : le nom ÍNcrease, le verbe inCRÉASE",
       "source": "cours"
     },
     {
       "id": "ue6-ch06-p003",
-      "titre": "Stabilité, rebond, sommet, variations",
-      "regle": "Level off = se stabiliser, recover = se redresser, peak = atteindre un sommet, fluctuate = fluctuer : « Sales peaked at €1 million. »",
+      "titre": "Prépositions des chiffres",
+      "regle": "Chaque préposition a son rôle :\n- by = l'écart : « increased by 10 % » (jamais « in 5,000 units »)\n- from… to = départ et arrivée : « from €800,000 to €1 million »\n- at = un niveau : « stands at 6 % » ; between… and = entre deux points\n- nom + in = le domaine, nom + of = l'ampleur : « an increase in sales », « an increase of 10 % »",
       "source": "cours"
     },
     {
       "id": "ue6-ch06-p004",
-      "titre": "Rise ou raise",
-      "regle": "Rise (rose, risen) n'a pas de complément : « Sales rose. » ; raise (régulier) en a un : « We raised our prices by 5 %. »",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch06-p005",
-      "titre": "Increase : accent du nom et du verbe",
-      "regle": "Le nom se dit ÍNcrease, le verbe inCRÉASE.",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch06-p006",
-      "titre": "By : de combien",
-      "regle": "By donne l'écart : « Sales increased by 10 %. » ; jamais « increased in 5,000 units ».",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch06-p007",
-      "titre": "To et from : arrivée et départ",
-      "regle": "From donne le chiffre de départ, to le chiffre atteint : « Sales increased from €800,000 to €1 million. »",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch06-p008",
-      "titre": "At : un niveau précis",
-      "regle": "At indique un niveau ou un taux : « The unemployment rate stands at 6 %. »",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch06-p009",
-      "titre": "Between : entre deux points",
-      "regle": "Between… and situe entre deux chiffres ou deux périodes : « Production remained stable between 4,000 and 4,500 units. »",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch06-p010",
-      "titre": "Nom + in ou nom + of",
-      "regle": "In donne le domaine qui change, of l'ampleur : « an increase in sales », « an increase of 10 %. »",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch06-p011",
       "titre": "Prépositions de temps",
       "regle": "In + mois ou année, during + période, since + point de départ (avec present perfect), over + période : « Costs have fallen over the last six months. »",
       "source": "cours"
     },
     {
-      "id": "ue6-ch06-p012",
-      "titre": "Virgule des milliers, point décimal",
-      "regle": "En anglais, la virgule sépare les milliers et le point marque les décimales, lues chiffre par chiffre : 2.25 = « two point two five ».",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch06-p013",
-      "titre": "Fourteen ou forty",
-      "regle": "Dans fourteen, seventeen, l'accent tombe sur -TEEN, ce qui les distingue de forty, seventy.",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch06-p014",
-      "titre": "And dans les nombres britanniques",
-      "regle": "En anglais britannique, on dit and entre les centaines et les dizaines : 2,560 = « two thousand five hundred and sixty ».",
+      "id": "ue6-ch06-p005",
+      "titre": "Écrire et dire les nombres",
+      "regle": "Usages anglais :\n- virgule des milliers, point décimal lu chiffre par chiffre : 2.25 = « two point two five »\n- accent sur -TEEN (fourteen) pour distinguer de forty\n- britannique : and entre centaines et dizaines, 2,560 = « two thousand five hundred and sixty »",
       "source": "cours"
     }
   ]

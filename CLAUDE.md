@@ -70,10 +70,11 @@ Automatique pour l'UE 1 : déposer le PDF du cours dans `Mon Drive > DSCG > UE 1
 Chaque fiche a un onglet « Principes » : la liste des principes, tout visible d'un coup (titre, règle, source), sans répétition espacée ni enregistrement. Code : `src/principes/` (validation pure et testée), `src/components/PrincipesList.tsx`, validation `npm run validate:principes` (lancée par le build).
 
 - **Chaque nouvelle fiche publiée s'accompagne d'un fichier `principes/<deckId>.json`** : `{ "schema": 1, "deck": "<deckId>", "principes": [ { "id": "<deckId>-p001", "titre": "…", "regle": "…", "source": "…" } ] }`.
-- `titre` : nom du principe, 2 à 8 mots. `regle` : 1 ou 2 phrases simples et exactes, seul **gras** autorisé. `source` : article, texte ou jurisprudence avec date exacte, sinon `cours`.
-- Contenu par UE : UE 1, tous les principes juridiques du chapitre (définitions, conditions, sanctions, délais, avec article ou arrêt), 15 à 35 ; UE 4, règles et principes clés (critères, seuils, méthodes, définitions normatives) avec la norme ou l'article, 10 à 25 ; UE 6, règles de grammaire et d'usage (explication et exemple), 8 à 15.
+- **L'essentiel seulement, regrouper ce qui va ensemble** (conditions, vices, sanctions, seuils d'un même régime, critères d'un même contrôle) : un principe par notion, pas par détail.
+- `titre` : nom du principe, 2 à 8 mots. `regle` : 1 phrase simple et exacte, ou une phrase d'intro suivie de 2 à 6 puces courtes (une par ligne, commençant par `- `, séparées par `\n`) ; seul **gras** autorisé en plus des puces. `source` : articles, textes ou jurisprudence regroupés (ex. « art. 1128 à 1171 C. civ. »), avec date exacte pour un arrêt, sinon `cours`.
+- Contenu par UE : UE 1, principes juridiques essentiels du chapitre (définitions, conditions, sanctions, délais, avec articles ou arrêts), environ 8 à 15 ; UE 4, règles clés (critères, seuils, méthodes, définitions normatives) avec la norme ou l'article, environ 6 à 12 ; UE 6, règles de grammaire et d'usage (explication et exemple court), environ 4 à 8. Moins si le chapitre est petit.
 - Ne rien inventer : chaque principe figure dans la fiche, le cours ou un texte officiel vérifiable ; reformuler, ne jamais recopier un document du prof. Pas de doublon dans un fichier.
-- **Ids définitifs** : jamais renumérotés ni réutilisés.
+- **Ids stables une fois publiés.**
 - Ne jamais modifier les principes d'une fiche existante, sauf erreur signalée.
 
 ## Corrigés d'exercices (règle de l'utilisateur)

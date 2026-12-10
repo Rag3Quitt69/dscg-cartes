@@ -4,123 +4,39 @@
   "principes": [
     {
       "id": "ue4-ch15-p001",
-      "titre": "Définition de la fusion",
-      "regle": "Une société transmet tout son patrimoine à une société existante ou nouvelle ; elle est dissoute sans liquidation et ses associés reçoivent des titres de la société bénéficiaire.",
-      "source": "art. L. 236-1 C. com."
+      "titre": "Fusion, scission et apports partiels",
+      "regle": "La fusion entraîne une **transmission universelle** du patrimoine : actif et passif passent en bloc, la société transmettante est dissoute sans liquidation.\n- **fusion-absorption** : patrimoine transmis à une société existante, dont les associés de l'absorbée reçoivent des titres\n- **fusion-création** : les deux sociétés disparaissent au profit d'une société nouvelle\n- **scission** : patrimoine transmis à **plusieurs** sociétés, la société disparaît\n- **apport partiel d'actif** : une branche apportée, l'apporteuse reçoit **elle-même** les titres et subsiste\n- **scission partielle** (2023) : une branche apportée, titres attribués **directement aux associés** de l'apporteuse, qui subsiste",
+      "source": "art. L. 236-1 et L. 236-3 C. com. ; ord. n° 2023-393 du 24 mai 2023"
     },
     {
       "id": "ue4-ch15-p002",
-      "titre": "Transmission universelle du patrimoine",
-      "regle": "L’actif et le passif de la société absorbée passent **en bloc** à la société bénéficiaire, sans cession bien par bien.",
-      "source": "art. L. 236-3 C. com."
+      "titre": "Régime fiscal de faveur",
+      "regle": "Il reporte l'imposition des plus-values latentes de la société absorbée, en contrepartie d'engagements pris par l'absorbante.",
+      "source": "art. 210 A CGI"
     },
     {
       "id": "ue4-ch15-p003",
-      "titre": "Scission",
-      "regle": "Une société transmet son patrimoine à **plusieurs** sociétés et disparaît ; ses associés reçoivent des titres de chacune d’elles.",
-      "source": "art. L. 236-1 C. com."
+      "titre": "Valeur d'apport",
+      "regle": "Elle dépend du contrôle et du sens de l'opération :\n- sociétés sous **contrôle commun** : **valeur comptable**\n- contrôle distinct, fusion **à l'endroit** : **valeur réelle**\n- contrôle distinct, fusion **à l'envers** (les associés de l'absorbée prennent le contrôle de l'absorbante) : valeur comptable",
+      "source": "PCG, art. 743-1 et s. (règl. ANC 2014-03)"
     },
     {
       "id": "ue4-ch15-p004",
-      "titre": "Apport partiel d’actif",
-      "regle": "Une société apporte une branche d’activité à une autre et reçoit **elle-même** les titres en échange ; elle continue d’exister.",
+      "titre": "Évaluation et parité d'échange",
+      "regle": "On évalue **les deux sociétés**, l'absorbante comprise :\n- **ANC** = capitaux propres + plus-values − moins-values − actifs fictifs (et impôts différés passifs si l'énoncé les donne)\n- **VMI** d'une action = ANC ÷ nombre d'actions\n- participations croisées : deux équations où la valeur de chacune inclut sa part de l'autre, résolues ensemble\n- **parité** = valeur d'un titre de l'absorbée ÷ valeur d'un titre de l'absorbante, toujours en **valeurs réelles**",
       "source": "cours"
     },
     {
       "id": "ue4-ch15-p005",
-      "titre": "Scission partielle",
-      "regle": "Créée en 2023, elle permet d’apporter une branche d’activité en attribuant les titres reçus **directement aux associés** de la société apporteuse, qui continue d’exister.",
-      "source": "ord. n° 2023-393 du 24 mai 2023"
+      "titre": "Rémunération des apports",
+      "regle": "Étapes du calcul :\n- titres à créer = titres de l'absorbée échangés × parité, hors titres déjà détenus par l'absorbante\n- augmentation de capital = titres créés × **valeur nominale de l'absorbante**\n- prime de fusion = apports rémunérés − augmentation de capital − soulte éventuelle\n- **soulte** en argent plafonnée à **10 % de la valeur nominale** des titres attribués\n- contrôle : titres créés × VMI de l'absorbante = valeur réelle des apports rémunérés",
+      "source": "art. L. 236-1 C. com. ; cours"
     },
     {
       "id": "ue4-ch15-p006",
-      "titre": "Régime fiscal de faveur des fusions",
-      "regle": "Il reporte l’imposition des plus-values latentes de la société absorbée, en contrepartie d’engagements pris par la société absorbante.",
-      "source": "art. 210 A CGI"
-    },
-    {
-      "id": "ue4-ch15-p007",
-      "titre": "Fusion-création",
-      "regle": "Les deux sociétés disparaissent et une société nouvelle reçoit leurs patrimoines en remettant ses titres à tous leurs associés.",
-      "source": "art. L. 236-1 C. com."
-    },
-    {
-      "id": "ue4-ch15-p008",
-      "titre": "Fusion-renonciation",
-      "regle": "Quand l’absorbante détient déjà des titres de l’absorbée, elle ne peut pas recevoir ses propres titres en échange : elle n’en crée que pour les **autres associés**.",
-      "source": "art. L. 236-3 II C. com."
-    },
-    {
-      "id": "ue4-ch15-p009",
-      "titre": "Absorbée détenant l’absorbante",
-      "regle": "Si l’absorbée détient des titres de l’absorbante, celle-ci les reçoit dans les apports et les **annule** : son capital est réduit.",
-      "source": "cours"
-    },
-    {
-      "id": "ue4-ch15-p010",
-      "titre": "Valeur d’apport sous contrôle commun",
-      "regle": "Quand les sociétés sont sous le contrôle d’un même actionnaire, les apports sont évalués à la **valeur comptable**.",
-      "source": "PCG, art. 743-1 et s. (règl. ANC 2014-03)"
-    },
-    {
-      "id": "ue4-ch15-p011",
-      "titre": "Valeur d’apport sous contrôle distinct",
-      "regle": "Sous contrôle distinct, une fusion **à l’endroit** se fait à la valeur réelle ; une fusion **à l’envers**, où les associés de l’absorbée prennent le contrôle de l’absorbante, se fait à la valeur comptable.",
-      "source": "PCG, art. 743-1 et s. (règl. ANC 2014-03)"
-    },
-    {
-      "id": "ue4-ch15-p012",
-      "titre": "Actif net corrigé",
-      "regle": "ANC = capitaux propres + plus-values − moins-values − actifs fictifs (et impôts différés passifs si l’énoncé les donne).",
-      "source": "cours"
-    },
-    {
-      "id": "ue4-ch15-p013",
-      "titre": "Valeur mathématique intrinsèque",
-      "regle": "La VMI d’une action est l’actif net corrigé divisé par le nombre d’actions. On évalue **les deux sociétés**, l’absorbante comprise.",
-      "source": "cours"
-    },
-    {
-      "id": "ue4-ch15-p014",
-      "titre": "Parité d’échange",
-      "regle": "Parité = valeur d’un titre de l’absorbée ÷ valeur d’un titre de l’absorbante, toujours calculée en **valeurs réelles**, quelle que soit la valeur d’apport.",
-      "source": "cours"
-    },
-    {
-      "id": "ue4-ch15-p015",
-      "titre": "Plafond de la soulte",
-      "regle": "La soulte est un complément en argent versé aux associés de l’absorbée ; elle ne peut pas dépasser **10 % de la valeur nominale** des titres attribués.",
-      "source": "art. L. 236-1 C. com."
-    },
-    {
-      "id": "ue4-ch15-p016",
-      "titre": "Nombre de titres à créer",
-      "regle": "Titres à créer = titres de l’absorbée échangés × parité, en excluant les titres que l’absorbante détient déjà.",
-      "source": "cours"
-    },
-    {
-      "id": "ue4-ch15-p017",
-      "titre": "Augmentation de capital",
-      "regle": "Elle est égale au nombre de titres créés multiplié par la **valeur nominale de l’absorbante**.",
-      "source": "cours"
-    },
-    {
-      "id": "ue4-ch15-p018",
-      "titre": "Prime de fusion",
-      "regle": "Prime de fusion = valeur des apports rémunérés − augmentation de capital − soulte éventuelle.",
-      "source": "cours"
-    },
-    {
-      "id": "ue4-ch15-p019",
-      "titre": "Contrôle par la VMI de l’absorbante",
-      "regle": "Titres créés × VMI de l’absorbante doit redonner la valeur réelle des apports rémunérés ; sinon, une étape du calcul est fausse.",
-      "source": "cours"
-    },
-    {
-      "id": "ue4-ch15-p020",
-      "titre": "Participations croisées : système d’équations",
-      "regle": "Quand chaque société détient des titres de l’autre, on pose deux équations où la valeur de chacune inclut sa part de l’autre, puis on les résout ensemble.",
-      "source": "cours"
+      "titre": "Participations préexistantes",
+      "regle": "Deux cas :\n- **absorbante détenant l'absorbée** (fusion-renonciation) : elle ne peut recevoir ses propres titres, elle n'en crée que pour les **autres associés**\n- **absorbée détenant l'absorbante** : l'absorbante reçoit ses propres titres dans les apports et les **annule**, ce qui réduit son capital",
+      "source": "art. L. 236-3 II C. com. ; cours"
     }
   ]
 }

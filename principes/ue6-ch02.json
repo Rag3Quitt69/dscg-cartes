@@ -4,92 +4,38 @@
   "principes": [
     {
       "id": "ue6-ch02-p001",
-      "titre": "Present simple : -s à la 3e personne",
-      "regle": "Au present simple, le verbe prend un **-s** avec he, she, it : « Our CFO works from Lyon. »",
+      "titre": "Present simple",
+      "regle": "Pour l'habituel, le permanent, le général et les horaires fixés (« The train leaves at 8:15. ») :\n- **-s** à la 3e personne : « Our CFO works from Lyon. »\n- négation et question avec do / does + verbe sans -s : « Does the firm export to Asia? », « he doesn't work »\n- adverbe de fréquence avant le verbe, après be : « She often calls », « She is often late. »",
       "source": "cours"
     },
     {
       "id": "ue6-ch02-p002",
-      "titre": "Since + point de départ, for + durée",
-      "regle": "Since introduit un point de départ, for une durée ; avec un lien au présent, ils appellent le present perfect : « We have used this software since 2022. »",
+      "titre": "Present continuous",
+      "regle": "Am / is / are + verbe en -ing :\n- action en cours, situation temporaire ou tendance : « Prices are rising. »\n- futur proche déjà organisé : « We are meeting the auditors on Friday. »",
       "source": "cours"
     },
     {
       "id": "ue6-ch02-p003",
-      "titre": "Date terminée : prétérit",
-      "regle": "Avec un moment passé terminé (yesterday, last year, in 2019), on emploie le prétérit : « Last year we launched a new range. »",
+      "titre": "Verbes d'état",
+      "regle": "Les verbes d'état (know, need, want, like, own, cost, seem…) restent au simple : « We need more capital. »\n- have (posséder) et think (opinion) restent simples\n- mais continus pour une action : « we are having a meeting », « we are thinking about it »",
       "source": "cours"
     },
     {
       "id": "ue6-ch02-p004",
-      "titre": "Prétérit régulier en -ed",
-      "regle": "Les verbes réguliers prennent -ed au prétérit (worked, closed, stopped, studied) ; les irréguliers ont leur propre forme (go → went).",
+      "titre": "Prétérit ou present perfect",
+      "regle": "Le temps dépend du lien avec le présent :\n- moment passé terminé (yesterday, last year, in 2019) : prétérit, « Last year we launched a new range. »\n- since + point de départ, for + durée, avec lien au présent : present perfect, « We have used this software since 2022. »",
       "source": "cours"
     },
     {
       "id": "ue6-ch02-p005",
-      "titre": "Prononciation de -ed",
-      "regle": "-ed se dit /t/ après un son sourd (worked), /d/ après un son voisé (planned) et /ɪd/ après t ou d (invested).",
+      "titre": "Prétérit en -ed",
+      "regle": "Les réguliers prennent -ed (worked, stopped, studied), les irréguliers ont leur forme (go → went) ; -ed se dit :\n- /t/ après un son sourd (worked)\n- /d/ après un son voisé (planned)\n- /ɪd/ après t ou d (invested)",
       "source": "cours"
     },
     {
       "id": "ue6-ch02-p006",
-      "titre": "Present simple : habituel, permanent, général",
-      "regle": "Le present simple décrit l'activité normale, les routines, les faits permanents et les horaires fixés : « The train leaves at 8:15. »",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch02-p007",
-      "titre": "Négation et question au present simple",
-      "regle": "On utilise do / does + verbe sans -s : « The firm doesn't export to Asia. » ; « Does the firm export to Asia? »",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch02-p008",
-      "titre": "Après does, le verbe perd son -s",
-      "regle": "Le -s passe sur does : « he doesn't work », jamais « he doesn't works ».",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch02-p009",
-      "titre": "Place de l'adverbe de fréquence",
-      "regle": "L'adverbe de fréquence se place avant le verbe mais après be : « She often calls », « She is often late. »",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch02-p010",
-      "titre": "Present continuous : en cours ou temporaire",
-      "regle": "Am / is / are + verbe en -ing décrit ce qui se passe maintenant, une situation temporaire ou une tendance : « Prices are rising. »",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch02-p011",
-      "titre": "Present continuous pour un projet arrangé",
-      "regle": "Le present continuous exprime aussi un futur proche déjà organisé : « We are meeting the auditors on Friday. »",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch02-p012",
-      "titre": "Verbes d'état au present simple",
-      "regle": "Les verbes d'état (know, need, want, like, own, cost, seem…) restent au simple même pour « en ce moment » : « We need more capital. »",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch02-p013",
-      "titre": "Have et think : sens d'état ou d'action",
-      "regle": "Have (posséder) et think (opinion) restent simples, mais deviennent continus pour une action : « we are having a meeting », « we are thinking about it. »",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch02-p014",
-      "titre": "Actually ne veut pas dire actuellement",
-      "regle": "Actually signifie « en fait » ; pour « actuellement », dis **currently** ou at the moment.",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch02-p015",
-      "titre": "Attend et participate in",
-      "regle": "To attend signifie assister à (attendre = to wait for) ; participate se construit avec in, comme take part in.",
+      "titre": "Faux amis courants",
+      "regle": "Pièges de vocabulaire :\n- actually = en fait ; actuellement = **currently** ou at the moment\n- to attend = assister à (attendre = to wait for)\n- participate in, take part in",
       "source": "cours"
     }
   ]

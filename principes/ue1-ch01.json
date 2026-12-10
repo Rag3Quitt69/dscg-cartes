@@ -4,387 +4,93 @@
   "principes": [
     {
       "id": "ue1-ch01-p001",
-      "titre": "Liberté contractuelle",
-      "regle": "Chacun est libre de contracter ou non, de choisir son cocontractant et de fixer le contenu du contrat. Cette liberté a pour limite l’**ordre public**.",
-      "source": "art. 1102 C. civ."
+      "titre": "Principes directeurs du contrat",
+      "regle": "Trois principes encadrent tout contrat :\n- **liberté contractuelle** : contracter ou non, choisir son cocontractant et le contenu, dans la limite de l’ordre public\n- **force obligatoire** : le contrat tient lieu de loi aux parties et ne se modifie ou ne se révoque que d’un commun accord ou pour une cause légale\n- **bonne foi** (d’ordre public) de la négociation à l’exécution ; elle sanctionne l’usage déloyal d’une prérogative mais ne permet pas au juge de toucher à la substance des droits convenus",
+      "source": "art. 1102 à 1104 et 1193 C. civ. ; Com., 10 juill. 2007 (Les Maréchaux)"
     },
     {
       "id": "ue1-ch01-p002",
-      "titre": "Force obligatoire du contrat",
-      "regle": "Les contrats légalement formés tiennent lieu de loi à ceux qui les ont faits. Ils ne se modifient ou ne se révoquent que d’un commun accord ou pour une cause prévue par la loi.",
-      "source": "art. 1103 et 1193 C. civ."
+      "titre": "Phase précontractuelle",
+      "regle": "Les négociations sont libres mais doivent respecter la bonne foi :\n- la rupture brutale et sans motif de pourparlers avancés est fautive et engage la responsabilité **extracontractuelle** de son auteur\n- la réparation couvre les frais engagés, jamais les gains attendus du contrat ni la perte de chance de les obtenir\n- **devoir d’information** (d’ordre public) : révéler l’information déterminante que l’autre ignore légitimement, sous peine de dommages-intérêts\n- ce devoir ne porte pas sur l’estimation de la valeur de la prestation",
+      "source": "art. 1112 et 1112-1 C. civ. ; Com., 26 nov. 2003 (Manoukian) ; Civ. 1re, 3 mai 2000 (Baldus)"
     },
     {
       "id": "ue1-ch01-p003",
-      "titre": "Bonne foi contractuelle",
-      "regle": "Les contrats doivent être négociés, formés et exécutés de bonne foi. Cette exigence est **d’ordre public**.",
-      "source": "art. 1104 C. civ."
+      "titre": "Pacte de préférence et promesse unilatérale",
+      "regle": "Deux avant-contrats à distinguer :\n- **pacte de préférence** : obligation de proposer en priorité au bénéficiaire ; s’il est violé, nullité ou substitution si le tiers connaissait le pacte et l’intention du bénéficiaire de s’en prévaloir, sinon seulement dommages-intérêts contre le promettant\n- **promesse unilatérale** : le promettant a déjà consenti, le bénéficiaire n’a qu’à lever l’option ; une révocation pendant le délai d’option n’empêche pas la formation du contrat",
+      "source": "art. 1123 et 1124 C. civ. ; Ch. mixte, 26 mai 2006 ; Civ. 3e, 23 juin 2021"
     },
     {
       "id": "ue1-ch01-p004",
-      "titre": "Limite de la bonne foi",
-      "regle": "La bonne foi sanctionne l’usage déloyal d’une prérogative contractuelle, mais ne permet pas au juge de porter atteinte à la substance des droits et obligations convenus, par exemple en baissant un prix.",
-      "source": "Com., 10 juill. 2007 (Les Maréchaux)"
+      "titre": "Offre et acceptation",
+      "regle": "Le contrat se forme par la rencontre d’une offre et d’une acceptation ; il est conclu dès que l’acceptation **parvient à l’offrant**, au lieu où elle parvient.\n- offre : éléments essentiels et volonté d’être lié, sinon simple invitation à négocier\n- rétractation libre tant que l’offre n’est pas parvenue, interdite ensuite avant le délai fixé ou raisonnable ; si elle a lieu, pas de contrat mais dommages-intérêts extracontractuels, sans les gains attendus\n- caducité de l’offre : fin du délai, incapacité ou décès de l’offrant, décès du destinataire\n- une acceptation qui modifie l’offre vaut **nouvelle offre** ; le silence ne vaut pas acceptation, sauf loi, usages, relations d’affaires ou circonstances particulières\n- conditions générales opposables seulement si elles ont été portées à la connaissance de l’autre et acceptées",
+      "source": "art. 1113 à 1121 C. civ."
     },
     {
       "id": "ue1-ch01-p005",
-      "titre": "Contrat d’adhésion",
-      "regle": "Le contrat d’adhésion comporte un ensemble de clauses non négociables, déterminées à l’avance par l’une des parties. En cas de doute, il s’interprète **contre celui qui l’a proposé**.",
-      "source": "art. 1110 et 1190 C. civ."
+      "titre": "Conditions de validité du contrat",
+      "regle": "Le contrat n’est valable qu’à trois conditions, sous peine de nullité :\n- consentement des parties, exempt de vice\n- **capacité** : mineurs non émancipés et majeurs protégés sont incapables dans la mesure fixée par la loi ; l’acte fait seul encourt la nullité relative\n- contenu licite et certain\n- l’acte d’un représentant sans pouvoir ou au-delà de ses pouvoirs est inopposable au représenté, sauf croyance légitime du tiers",
+      "source": "art. 1128, 1146, 1147 et 1156 C. civ."
     },
     {
       "id": "ue1-ch01-p006",
-      "titre": "Liberté de rompre les pourparlers",
-      "regle": "L’initiative, le déroulement et la rupture des négociations sont libres, mais doivent respecter la bonne foi. Une rupture brutale, sans motif, après des négociations avancées peut être fautive.",
-      "source": "art. 1112 C. civ."
+      "titre": "Vices du consentement",
+      "regle": "Erreur, dol et violence entraînent la **nullité relative** s’ils ont été déterminants (sans eux, pas de contrat ou conditions substantiellement différentes) :\n- **erreur** : sur les qualités essentielles de la prestation ou du cocontractant, et excusable ; jamais sur la valeur, ni sur un simple motif sauf s’il a été expressément rendu déterminant\n- **dol** : manœuvres, mensonges ou dissimulation intentionnelle d’une information déterminante ; l’intention de tromper doit être prouvée et l’erreur provoquée est toujours excusable, même sur la valeur ou un motif\n- **violence** : contrainte faisant craindre un mal considérable pour la personne, la fortune ou les proches, même si elle émane d’un tiers\n- **abus de dépendance** : obtenir un engagement procurant un avantage manifestement excessif ; aucune menace n’est exigée, une vulnérabilité connue suffit\n- prescription : 5 ans à compter de la découverte (erreur, dol) ou de la cessation (violence)",
+      "source": "art. 1130 à 1144 et 2224 C. civ. ; Civ. 3e, 4 juin 2026, n° 24-15.070"
     },
     {
       "id": "ue1-ch01-p007",
-      "titre": "Réparation de la rupture fautive",
-      "regle": "La rupture fautive des pourparlers engage la responsabilité extracontractuelle de son auteur. La réparation couvre les frais engagés, jamais les gains attendus du contrat ni la perte de chance de les obtenir.",
-      "source": "art. 1112 al. 2 C. civ. ; Com., 26 nov. 2003 (Manoukian)"
+      "titre": "Contenu licite et certain",
+      "regle": "Le contenu du contrat doit respecter quatre exigences :\n- ne pas déroger à l’ordre public, ni par ses stipulations ni par son but, même inconnu d’une partie\n- prestation présente ou future, possible, déterminée ou déterminable sans nouvel accord\n- à titre onéreux, contrepartie non **illusoire ou dérisoire** lors de la formation, sinon nullité\n- la **lésion** n’est pas une cause de nullité, sauf texte contraire",
+      "source": "art. 1162, 1163, 1168 et 1169 C. civ."
     },
     {
       "id": "ue1-ch01-p008",
-      "titre": "Devoir précontractuel d’information",
-      "regle": "La partie qui connaît une information déterminante pour le consentement de l’autre doit la lui révéler, si celle-ci l’ignore légitimement ou fait confiance à son cocontractant. Ce devoir est **d’ordre public** et son manquement ouvre droit à des dommages-intérêts.",
-      "source": "art. 1112-1 C. civ."
+      "titre": "Nullité et caducité",
+      "regle": "Le contrat annulé est censé n’avoir jamais existé : les prestations sont **restituées** et la victime peut obtenir réparation.\n- **nullité absolue** (intérêt général) : toute personne intéressée et le ministère public, pas de confirmation possible\n- **nullité relative** (intérêt privé) : seule la partie protégée agit et peut confirmer le contrat\n- confirmation : renonciation à agir, par un acte mentionnant le vice ou par une exécution volontaire en connaissance de cause\n- **caducité** : le contrat valable prend fin si l’un de ses éléments essentiels disparaît",
+      "source": "art. 1178 à 1182, 1186 et 1187 C. civ."
     },
     {
       "id": "ue1-ch01-p009",
-      "titre": "Pas d’information sur la valeur",
-      "regle": "Le devoir d’information ne porte pas sur l’estimation de la valeur de la prestation. L’acheteur n’a pas à informer le vendeur de la valeur réelle du bien.",
-      "source": "art. 1112-1 al. 2 C. civ. ; Civ. 1re, 3 mai 2000 (Baldus)"
+      "titre": "Effet relatif et tiers",
+      "regle": "Le contrat ne crée d’obligations qu’entre les parties ; les tiers ne peuvent ni en exiger ni en subir l’exécution.\n- **porte-fort** : promesse du fait d’un tiers ; si le tiers n’agit pas, le porte-fort doit des dommages-intérêts, le tiers n’est pas engagé\n- **stipulation pour autrui** : le tiers bénéficiaire a un droit direct contre le promettant\n- le tiers victime d’un manquement contractuel agit en responsabilité **extracontractuelle**\n- dans une chaîne de ventes, le sous-acquéreur a une action **contractuelle** directe contre le fabricant ou un vendeur intermédiaire\n- le maître de l’ouvrage agit contre le sous-traitant en responsabilité extracontractuelle",
+      "source": "art. 1199, 1204 et 1205 C. civ. ; Ass. plén., 7 févr. 1986 ; Ass. plén., 12 juill. 1991 (Besse) ; Ass. plén., 6 oct. 2006 (Boot shop) ; Ass. plén., 13 janv. 2020 (Bois rouge)"
     },
     {
       "id": "ue1-ch01-p010",
-      "titre": "Pacte de préférence",
-      "regle": "Le pacte de préférence oblige une partie à proposer en priorité au bénéficiaire de traiter avec lui, si elle décide de contracter. Si le tiers acquéreur connaissait le pacte et l’intention du bénéficiaire de s’en prévaloir, celui-ci peut agir en **nullité ou en substitution** ; sinon, seulement en dommages-intérêts contre le promettant.",
-      "source": "art. 1123 C. civ. ; Ch. mixte, 26 mai 2006"
-    },
-    {
-      "id": "ue1-ch01-p011",
-      "titre": "Promesse unilatérale de contrat",
-      "regle": "Dans la promesse unilatérale, le promettant a déjà consenti au contrat : le bénéficiaire n’a plus qu’à lever l’option. La révocation du promettant pendant le délai d’option n’empêche pas la formation du contrat.",
-      "source": "art. 1124 C. civ. ; Civ. 3e, 23 juin 2021"
-    },
-    {
-      "id": "ue1-ch01-p012",
-      "titre": "Formation par offre et acceptation",
-      "regle": "Le contrat se forme par la rencontre d’une offre et d’une acceptation. Il est conclu dès que l’acceptation **parvient à l’offrant**, et au lieu où elle est parvenue.",
-      "source": "art. 1113 et 1121 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p013",
-      "titre": "Définition de l’offre",
-      "regle": "L’offre contient les éléments essentiels du contrat envisagé et exprime la volonté d’être lié en cas d’acceptation. À défaut, il n’y a qu’une invitation à entrer en négociation.",
-      "source": "art. 1114 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p014",
-      "titre": "Rétractation de l’offre",
-      "regle": "L’offre peut être librement rétractée tant qu’elle n’est pas parvenue à son destinataire. Elle ne peut plus l’être avant l’expiration du délai fixé ou, à défaut, d’un délai raisonnable.",
-      "source": "art. 1115 et 1116 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p015",
-      "titre": "Rétractation irrégulière de l’offre",
-      "regle": "La rétractation de l’offre pendant le délai empêche la conclusion du contrat. Son auteur doit des dommages-intérêts extracontractuels, sans compensation de la perte des avantages attendus du contrat.",
-      "source": "art. 1116 al. 2 et 3 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p016",
-      "titre": "Caducité de l’offre",
-      "regle": "L’offre devient caduque à l’expiration du délai fixé ou d’un délai raisonnable, en cas d’incapacité ou de décès de son auteur, ou en cas de décès de son destinataire.",
-      "source": "art. 1117 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p017",
-      "titre": "Acceptation conforme à l’offre",
-      "regle": "L’acceptation exprime l’accord sur les termes de l’offre. Une acceptation qui modifie l’offre ne vaut que comme **nouvelle offre**.",
-      "source": "art. 1118 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p018",
-      "titre": "Conditions générales",
-      "regle": "Les conditions générales invoquées par une partie n’ont d’effet à l’égard de l’autre que si elles ont été portées à sa connaissance et acceptées.",
-      "source": "art. 1119 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p019",
-      "titre": "Silence et acceptation",
-      "regle": "Le silence ne vaut pas acceptation, sauf si la loi, les usages, les relations d’affaires ou des circonstances particulières en disposent autrement.",
-      "source": "art. 1120 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p020",
-      "titre": "Conditions de validité du contrat",
-      "regle": "Le contrat n’est valable qu’avec le consentement des parties, leur capacité de contracter et un contenu licite et certain. L’absence de l’une de ces conditions entraîne la nullité.",
-      "source": "art. 1128 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p021",
-      "titre": "Caractère déterminant des vices",
-      "regle": "L’erreur, le dol et la violence vicient le consentement lorsque, sans eux, la victime n’aurait pas contracté ou aurait contracté à des conditions substantiellement différentes. Ils sont sanctionnés par la **nullité relative**.",
-      "source": "art. 1130 et 1131 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p022",
-      "titre": "Erreur sur les qualités essentielles",
-      "regle": "L’erreur n’est une cause de nullité que si elle porte sur les qualités essentielles de la prestation ou du cocontractant, et si elle est **excusable**.",
-      "source": "art. 1132 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p023",
-      "titre": "Erreur sur la valeur",
-      "regle": "L’erreur sur la valeur, qui résulte d’une appréciation économique inexacte sans erreur sur les qualités essentielles, n’est pas une cause de nullité.",
-      "source": "art. 1136 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p024",
-      "titre": "Erreur sur un simple motif",
-      "regle": "L’erreur sur un simple motif, étranger aux qualités essentielles, n’est pas une cause de nullité, sauf si les parties en ont fait expressément un élément déterminant de leur consentement.",
-      "source": "art. 1135 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p025",
-      "titre": "Définition du dol",
-      "regle": "Le dol consiste à obtenir le consentement de l’autre par des manœuvres, des mensonges ou la dissimulation intentionnelle d’une information déterminante. L’**intention de tromper** doit être prouvée.",
-      "source": "art. 1137 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p026",
-      "titre": "Erreur provoquée par le dol",
-      "regle": "L’erreur provoquée par un dol est toujours excusable. Elle entraîne la nullité même si elle porte sur la valeur ou sur un simple motif.",
-      "source": "art. 1139 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p027",
-      "titre": "Violence",
-      "regle": "Il y a violence lorsqu’une partie s’engage sous la pression d’une contrainte qui lui inspire la crainte d’exposer sa personne, sa fortune ou celles de ses proches à un mal considérable. Elle est une cause de nullité même si elle émane d’un tiers.",
-      "source": "art. 1140 et 1142 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p028",
-      "titre": "Abus de l’état de dépendance",
-      "regle": "Il y a aussi violence lorsqu’une partie abuse de l’état de dépendance de l’autre pour obtenir un engagement qu’elle n’aurait pas pris autrement et en tirer un **avantage manifestement excessif**.",
-      "source": "art. 1143 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p029",
-      "titre": "Abus de dépendance sans menace",
-      "regle": "L’abus de dépendance n’exige pas d’actes positifs de menace ou de pression. L’état de dépendance peut résulter d’une vulnérabilité connue du cocontractant.",
-      "source": "Civ. 3e, 4 juin 2026, n° 24-15.070"
-    },
-    {
-      "id": "ue1-ch01-p030",
-      "titre": "Délai de l’action pour vice",
-      "regle": "L’action en nullité pour erreur ou dol se prescrit par cinq ans à compter de leur découverte ; pour violence, à compter du jour où elle a cessé.",
-      "source": "art. 1144 et 2224 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p031",
-      "titre": "Incapacité de contracter",
-      "regle": "Sont incapables de contracter, dans la mesure définie par la loi, les mineurs non émancipés et les majeurs protégés. L’acte accompli seul par un incapable encourt la **nullité relative**.",
-      "source": "art. 1146 et 1147 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p032",
-      "titre": "Acte accompli sans pouvoir",
-      "regle": "L’acte accompli par un représentant sans pouvoir ou au-delà de ses pouvoirs est inopposable au représenté, sauf si le tiers a légitimement cru en la réalité des pouvoirs du représentant.",
-      "source": "art. 1156 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p033",
-      "titre": "Contenu licite",
-      "regle": "Le contrat ne peut déroger à l’ordre public ni par ses stipulations, ni par son but, que ce dernier ait été connu ou non de toutes les parties.",
-      "source": "art. 1162 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p034",
-      "titre": "Prestation possible et déterminable",
-      "regle": "L’obligation a pour objet une prestation présente ou future, possible, et déterminée ou déterminable sans nouvel accord des parties.",
-      "source": "art. 1163 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p035",
-      "titre": "Contrepartie non illusoire ou dérisoire",
-      "regle": "Un contrat à titre onéreux est nul lorsque, au moment de sa formation, la contrepartie convenue au profit de celui qui s’engage est illusoire ou dérisoire.",
-      "source": "art. 1169 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p036",
-      "titre": "Lésion sans effet",
-      "regle": "Le défaut d’équivalence des prestations, ou lésion, n’est pas une cause de nullité du contrat, sauf si la loi en dispose autrement.",
-      "source": "art. 1168 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p037",
-      "titre": "Effets de la nullité",
-      "regle": "Le contrat annulé est censé n’avoir jamais existé : les prestations exécutées donnent lieu à **restitution**. La partie lésée peut en outre demander réparation de son dommage.",
-      "source": "art. 1178 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p038",
-      "titre": "Nullité absolue",
-      "regle": "La nullité est absolue lorsque la règle violée protège l’intérêt général. Elle peut être demandée par toute personne justifiant d’un intérêt et par le ministère public, et ne peut être couverte par la confirmation.",
-      "source": "art. 1179 et 1180 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p039",
-      "titre": "Nullité relative",
-      "regle": "La nullité est relative lorsque la règle violée protège un intérêt privé. Seule la partie protégée peut la demander, et elle peut confirmer le contrat.",
-      "source": "art. 1179 et 1181 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p040",
-      "titre": "Confirmation du contrat nul",
-      "regle": "La confirmation emporte renonciation à agir en nullité. Elle résulte d’un acte qui mentionne le vice, ou de l’exécution volontaire du contrat en connaissance de la cause de nullité.",
-      "source": "art. 1182 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p041",
-      "titre": "Caducité du contrat",
-      "regle": "Un contrat valablement formé devient caduc si l’un de ses éléments essentiels disparaît. La caducité met fin au contrat.",
-      "source": "art. 1186 et 1187 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p042",
-      "titre": "Effet relatif du contrat",
-      "regle": "Le contrat ne crée d’obligations qu’entre les parties. Les tiers ne peuvent ni en demander l’exécution ni être contraints de l’exécuter.",
-      "source": "art. 1199 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p043",
-      "titre": "Promesse de porte-fort",
-      "regle": "Celui qui se porte fort promet le fait d’un tiers. Si le tiers n’accomplit pas le fait promis, le porte-fort doit des dommages-intérêts ; le tiers, lui, n’est pas engagé.",
-      "source": "art. 1204 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p044",
-      "titre": "Stipulation pour autrui",
-      "regle": "Une partie peut faire promettre à l’autre d’accomplir une prestation au profit d’un tiers bénéficiaire. Celui-ci dispose d’un **droit direct** contre le promettant.",
-      "source": "art. 1205 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p045",
-      "titre": "Tiers victime d’un manquement contractuel",
-      "regle": "Le tiers à un contrat peut invoquer, sur le fondement de la responsabilité extracontractuelle, un manquement contractuel dès lors qu’il lui a causé un dommage.",
-      "source": "Ass. plén., 6 oct. 2006 (Boot shop) ; Ass. plén., 13 janv. 2020 (Bois rouge)"
-    },
-    {
-      "id": "ue1-ch01-p046",
-      "titre": "Chaîne de contrats translatifs",
-      "regle": "Dans une chaîne de ventes, le sous-acquéreur dispose d’une action **contractuelle** directe contre le fabricant ou un vendeur intermédiaire.",
-      "source": "Ass. plén., 7 févr. 1986"
-    },
-    {
-      "id": "ue1-ch01-p047",
-      "titre": "Action contre le sous-traitant",
-      "regle": "Le maître de l’ouvrage n’est pas lié contractuellement au sous-traitant : il agit contre lui en responsabilité extracontractuelle.",
-      "source": "Ass. plén., 12 juill. 1991 (Besse)"
-    },
-    {
-      "id": "ue1-ch01-p048",
       "titre": "Imprévision",
-      "regle": "Si un changement de circonstances imprévisible lors de la conclusion rend l’exécution excessivement onéreuse pour une partie qui n’avait pas accepté d’en assumer le risque, celle-ci peut demander une renégociation, en continuant d’exécuter ses obligations.",
+      "regle": "Si un changement de circonstances imprévisible à la conclusion rend l’exécution excessivement onéreuse pour une partie qui n’en avait pas accepté le risque, celle-ci peut demander une **renégociation**, en continuant d’exécuter ses obligations.",
       "source": "art. 1195 al. 1 C. civ."
     },
     {
-      "id": "ue1-ch01-p049",
+      "id": "ue1-ch01-p011",
       "titre": "Sanctions de l’inexécution",
-      "regle": "Le créancier d’une obligation inexécutée peut suspendre sa propre exécution, poursuivre l’exécution forcée, obtenir une réduction du prix, provoquer la résolution ou demander réparation. Les sanctions compatibles se cumulent et des dommages-intérêts peuvent toujours s’y ajouter.",
-      "source": "art. 1217 C. civ."
+      "regle": "Le créancier choisit et cumule les sanctions compatibles, les dommages-intérêts pouvant toujours s’y ajouter :\n- **exception d’inexécution** : suspendre sa prestation si l’inexécution de l’autre est suffisamment grave, ou par anticipation si elle est manifeste, en le notifiant au plus tôt\n- **exécution forcée en nature** après mise en demeure, sauf impossibilité ou disproportion manifeste entre son coût pour le débiteur de bonne foi et son intérêt pour le créancier\n- **réduction du prix** en cas d’exécution imparfaite, après mise en demeure ; si le prix est déjà payé, accord du débiteur ou juge\n- résolution et réparation",
+      "source": "art. 1217 à 1223 C. civ."
     },
     {
-      "id": "ue1-ch01-p050",
-      "titre": "Exception d’inexécution",
-      "regle": "Une partie peut refuser d’exécuter son obligation si l’autre n’exécute pas la sienne et si cette inexécution est **suffisamment grave**. Elle peut aussi suspendre son exécution dès qu’il est manifeste que l’autre n’exécutera pas, en le notifiant au plus tôt.",
-      "source": "art. 1219 et 1220 C. civ."
+      "id": "ue1-ch01-p012",
+      "titre": "Résolution du contrat",
+      "regle": "La résolution résulte de l’une de trois voies :\n- **clause résolutoire** : vise les engagements concernés, suppose sauf stipulation contraire une mise en demeure infructueuse la mentionnant, et s’exerce de bonne foi\n- **notification** motivée du créancier, à ses risques et périls, après mise en demeure restée vaine (sauf urgence) et pour inexécution suffisamment grave ; le juge peut être saisi et le créancier prouve la gravité\n- **décision de justice**\n- effets : restitution intégrale si les prestations n’avaient d’utilité qu’avec l’exécution complète, sinon pas de restitution pour le passé (**résiliation**)",
+      "source": "art. 1224 à 1229 C. civ."
     },
     {
-      "id": "ue1-ch01-p051",
-      "titre": "Exécution forcée en nature",
-      "regle": "Après mise en demeure, le créancier peut poursuivre l’exécution en nature, sauf si elle est impossible ou s’il existe une disproportion manifeste entre son coût pour le débiteur de bonne foi et son intérêt pour le créancier.",
-      "source": "art. 1221 C. civ."
+      "id": "ue1-ch01-p013",
+      "titre": "Responsabilité contractuelle",
+      "regle": "Le débiteur répare le dommage causé par l’inexécution, sauf force majeure :\n- conditions : inexécution, préjudice, lien de causalité\n- mise en demeure préalable dans un délai raisonnable, sauf inexécution définitive\n- seul le dommage **prévu ou prévisible** à la conclusion est réparé, sauf faute lourde ou dolosive",
+      "source": "art. 1231 à 1231-3 C. civ."
     },
     {
-      "id": "ue1-ch01-p052",
-      "titre": "Réduction du prix",
-      "regle": "En cas d’exécution imparfaite, le créancier peut, après mise en demeure, accepter la prestation et réduire le prix. S’il n’a pas encore payé, il notifie sa décision ; s’il a payé, il faut l’accord du débiteur ou le juge.",
-      "source": "art. 1223 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p053",
-      "titre": "Trois voies de résolution",
-      "regle": "La résolution résulte soit d’une clause résolutoire, soit, en cas d’inexécution suffisamment grave, d’une notification du créancier au débiteur, soit d’une décision de justice.",
-      "source": "art. 1224 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p054",
-      "titre": "Clause résolutoire",
-      "regle": "La clause résolutoire précise les engagements dont l’inexécution entraîne la résolution. Sauf stipulation contraire, elle suppose une mise en demeure infructueuse qui la mentionne expressément ; elle doit être mise en œuvre de bonne foi.",
-      "source": "art. 1225 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p055",
-      "titre": "Résolution par notification",
-      "regle": "Le créancier peut, à ses risques et périls, résoudre le contrat par notification motivée, après une mise en demeure restée sans effet, sauf urgence. Le débiteur peut saisir le juge, et le créancier doit alors prouver la gravité de l’inexécution.",
-      "source": "art. 1226 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p056",
-      "titre": "Effets de la résolution",
-      "regle": "Si les prestations n’avaient d’utilité que par l’exécution complète du contrat, les parties restituent l’intégralité de ce qu’elles ont reçu. Sinon, il n’y a pas de restitution pour la période antérieure : on parle de **résiliation**.",
-      "source": "art. 1229 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p057",
-      "titre": "Mise en demeure préalable",
-      "regle": "Les dommages-intérêts ne sont dus que si le débiteur a été préalablement mis en demeure de s’exécuter dans un délai raisonnable, sauf si l’inexécution est définitive.",
-      "source": "art. 1231 et 1231-1 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p058",
-      "titre": "Conditions de la responsabilité contractuelle",
-      "regle": "La responsabilité contractuelle suppose une inexécution, un préjudice et un lien de causalité entre les deux. Le débiteur est condamné à réparer, sauf force majeure.",
-      "source": "art. 1231-1 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p059",
-      "titre": "Dommage prévisible",
-      "regle": "Le débiteur n’est tenu que des dommages prévus ou prévisibles lors de la conclusion du contrat, sauf faute lourde ou dolosive.",
-      "source": "art. 1231-3 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p060",
+      "id": "ue1-ch01-p014",
       "titre": "Force majeure",
-      "regle": "Il y a force majeure lorsqu’un événement échappant au contrôle du débiteur, raisonnablement imprévisible lors de la conclusion et aux effets inévitables, empêche l’exécution. Une exécution seulement plus coûteuse n’est pas un empêchement.",
-      "source": "art. 1218 al. 1 C. civ."
+      "regle": "Événement échappant au contrôle du débiteur, raisonnablement **imprévisible** à la conclusion et aux effets **inévitables**, qui empêche l’exécution (une exécution seulement plus coûteuse ne suffit pas).\n- exonère le débiteur de tous dommages-intérêts\n- empêchement temporaire : exécution suspendue\n- empêchement définitif : contrat **résolu de plein droit**",
+      "source": "art. 1218 et 1351 C. civ."
     },
     {
-      "id": "ue1-ch01-p061",
-      "titre": "Effets de la force majeure",
-      "regle": "La force majeure exonère le débiteur de tous dommages-intérêts. Si l’empêchement est temporaire, l’exécution est suspendue ; s’il est définitif, le contrat est **résolu de plein droit**.",
-      "source": "art. 1218 al. 2 et 1351 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p062",
-      "titre": "Clause limitative de responsabilité",
-      "regle": "Une clause qui prive de sa substance l’obligation essentielle du débiteur est réputée non écrite. La clause limitative est aussi écartée en cas de faute lourde ou dolosive.",
-      "source": "art. 1170 et 1231-3 C. civ. ; Com., 22 oct. 1996 (Chronopost) ; Com., 29 juin 2010 (Faurecia II)"
-    },
-    {
-      "id": "ue1-ch01-p063",
-      "titre": "Clause pénale",
-      "regle": "La clause pénale fixe à l’avance la somme due en cas d’inexécution. Le juge peut, même d’office, la modérer ou l’augmenter si elle est **manifestement excessive ou dérisoire**.",
-      "source": "art. 1231-5 C. civ."
-    },
-    {
-      "id": "ue1-ch01-p064",
-      "titre": "Clause abusive dans le contrat d’adhésion",
-      "regle": "Dans un contrat d’adhésion, toute clause non négociable qui crée un déséquilibre significatif entre les droits et obligations des parties est réputée non écrite. L’appréciation ne porte ni sur l’objet principal ni sur l’adéquation du prix.",
-      "source": "art. 1171 C. civ."
+      "id": "ue1-ch01-p015",
+      "titre": "Clauses encadrées par la loi",
+      "regle": "Plusieurs clauses sont contrôlées par le juge :\n- **contrat d’adhésion** (clauses non négociables fixées à l’avance) : interprété en cas de doute contre celui qui l’a proposé ; une clause non négociable créant un **déséquilibre significatif** est réputée non écrite, sauf sur l’objet principal ou le prix\n- **clause limitative** : réputée non écrite si elle prive de sa substance l’obligation essentielle, écartée en cas de faute lourde ou dolosive\n- **clause pénale** : le juge peut, même d’office, la modérer ou l’augmenter si elle est manifestement excessive ou dérisoire",
+      "source": "art. 1110, 1170, 1171, 1190, 1231-3 et 1231-5 C. civ. ; Com., 22 oct. 1996 (Chronopost) ; Com., 29 juin 2010 (Faurecia II)"
     }
   ]
 }

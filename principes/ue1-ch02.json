@@ -4,213 +4,69 @@
   "principes": [
     {
       "id": "ue1-ch02-p001",
-      "titre": "Vente ou contrat d'entreprise",
-      "regle": "Une chose standard, fabriquée d'avance, fait l'objet d'une **vente**. Un travail spécifique, réalisé pour les besoins particuliers du client, relève du **contrat d'entreprise**.",
-      "source": "cours"
+      "titre": "Qualification et preuve",
+      "regle": "Deux points de départ pour un contrat d’affaires :\n- chose standard fabriquée d’avance : **vente** ; travail spécifique pour les besoins du client : **contrat d’entreprise**\n- acte mixte : preuve libre contre le commerçant, écrite contre le particulier au-delà de 1 500 € ; le particulier demandeur choisit entre tribunal judiciaire et tribunal de commerce",
+      "source": "art. L. 110-3 C. com. ; art. 1359 C. civ. ; cours"
     },
     {
       "id": "ue1-ch02-p002",
-      "titre": "Preuve dans la vente mixte",
-      "regle": "Dans un acte mixte, on prouve librement contre le commerçant, mais par écrit contre le particulier au-delà de 1 500 €. Le particulier demandeur choisit entre tribunal judiciaire et tribunal de commerce.",
-      "source": "art. L. 110-3 C. com. ; art. 1359 C. civ."
+      "titre": "Prix et durée",
+      "regle": "Deux règles de droit commun utiles en affaires :\n- dans un **contrat-cadre**, le prix peut être fixé par une partie, qui le motive en cas de contestation ; l’abus est sanctionné par des dommages-intérêts, voire la résolution, jamais la nullité\n- un **contrat à durée indéterminée** se résilie à tout moment avec le préavis prévu ou raisonnable ; les engagements perpétuels sont prohibés",
+      "source": "art. 1164, 1210 et 1211 C. civ. ; Ass. plén., 1er déc. 1995"
     },
     {
       "id": "ue1-ch02-p003",
-      "titre": "Prix fixé unilatéralement dans un contrat-cadre",
-      "regle": "Un contrat-cadre peut prévoir que le prix sera fixé par l'une des parties, qui doit le motiver en cas de contestation. L'abus est sanctionné par des dommages-intérêts, voire la résolution, jamais par la nullité.",
-      "source": "art. 1164 C. civ. ; Ass. plén., 1er déc. 1995"
-    },
-    {
-      "id": "ue1-ch02-p004",
-      "titre": "Contrat à durée indéterminée",
-      "regle": "Chaque partie peut mettre fin à un contrat à durée indéterminée à tout moment, en respectant le préavis prévu ou, à défaut, un délai raisonnable. Les engagements perpétuels sont prohibés.",
-      "source": "art. 1210 et 1211 C. civ."
-    },
-    {
-      "id": "ue1-ch02-p005",
       "titre": "Pacte de préférence",
-      "regle": "Le pacte de préférence est le contrat par lequel une partie s'engage à proposer en priorité au bénéficiaire de traiter avec lui, si elle décide de contracter.",
-      "source": "art. 1123 C. civ."
-    },
-    {
-      "id": "ue1-ch02-p006",
-      "titre": "Sanction du pacte de préférence violé",
-      "regle": "Le promettant doit toujours des dommages-intérêts. Le bénéficiaire obtient en plus la **nullité** ou sa **substitution** si le tiers connaissait le pacte et son intention de s'en prévaloir.",
+      "regle": "Une partie s’engage à proposer en priorité au bénéficiaire de traiter avec lui si elle décide de contracter.\n- violation : dommages-intérêts contre le promettant dans tous les cas\n- **nullité** ou **substitution** en plus si le tiers connaissait le pacte et l’intention du bénéficiaire de s’en prévaloir\n- **action interrogatoire** : le tiers demande par écrit au bénéficiaire de confirmer le pacte et son intention dans un délai raisonnable ; sans réponse, nullité et substitution sont perdues",
       "source": "art. 1123 C. civ. ; Ch. mixte, 26 mai 2006"
     },
     {
+      "id": "ue1-ch02-p004",
+      "titre": "Formation de la vente et éviction",
+      "regle": "La vente est **consensuelle** : elle est parfaite et la propriété transférée dès l’accord sur la chose et un prix déterminé ou déterminable, même sans livraison ni paiement.\n- garantie d’éviction : le vendeur garantit toujours son fait personnel, aucune clause ne peut l’en dispenser\n- il garantit aussi les droits antérieurs à la vente qu’un tiers fait valoir sur la chose",
+      "source": "art. 1583, 1591, 1626 et 1628 C. civ."
+    },
+    {
+      "id": "ue1-ch02-p005",
+      "titre": "Garantie des vices cachés",
+      "regle": "Le vendeur garantit les défauts qui rendent la chose impropre à son usage ou le diminuent fortement :\n- vice **grave**, **caché** et **antérieur** à la vente, sans condition de mauvaise foi du vendeur\n- action dans les **2 ans** de la découverte (prescription), dans la limite de 20 ans après la vente\n- choix entre action **rédhibitoire** (rendre la chose, récupérer le prix) et **estimatoire** (garder la chose, réduction du prix)\n- vendeur de mauvaise foi : tous dommages-intérêts en plus ; le vendeur professionnel habituel est présumé irréfragablement connaître le vice\n- clause de non-garantie valable seulement pour le vendeur de bonne foi ou entre professionnels de même spécialité\n- chaîne de ventes : action directe du sous-acquéreur contre le vendeur originaire ; connaissance du vice appréciée chez le premier acquéreur à la première vente",
+      "source": "art. 1641 à 1648 C. civ. ; Ch. mixte, 21 juill. 2023 ; Com., 17 janv. 2024 ; 3e civ., 5 juin 2025 ; 1re civ., 3 sept. 2025"
+    },
+    {
+      "id": "ue1-ch02-p006",
+      "titre": "Contrat d’entreprise",
+      "regle": "L’entrepreneur s’engage selon la nature de son obligation, puis l’ouvrage est réceptionné :\n- obligation **de moyens** : le client prouve un manque de diligence ; **de résultat** : l’absence de résultat suffit, seule la force majeure exonère\n- **réception** (avec ou sans réserves) : prix exigible, transfert des risques, défauts apparents non réservés couverts\n- garanties après réception : parfait achèvement 1 an, bon fonctionnement des équipements dissociables 2 ans, **décennale** pour les dommages compromettant la solidité ou rendant l’ouvrage impropre à sa destination",
+      "source": "art. 1792, 1792-3 et 1792-6 C. civ. ; cours"
+    },
+    {
       "id": "ue1-ch02-p007",
-      "titre": "Action interrogatoire du tiers",
-      "regle": "Le tiers peut demander par écrit au bénéficiaire de confirmer, dans un délai raisonnable, l'existence du pacte et s'il entend s'en prévaloir. Faute de réponse, le bénéficiaire ne peut plus demander la nullité ni la substitution.",
-      "source": "art. 1123 C. civ."
+      "titre": "Sous-traitance",
+      "regle": "L’entrepreneur confie à un autre, sous sa responsabilité, tout ou partie du contrat conclu avec le maître de l’ouvrage.\n- **action directe** du sous-traitant accepté et dont les conditions de paiement sont agréées, si l’entrepreneur ne paie pas un mois après mise en demeure (copie au maître de l’ouvrage), dans la limite de ce que le maître de l’ouvrage doit encore\n- pas de contrat entre maître de l’ouvrage et sous-traitant : action en responsabilité **extracontractuelle** en cas de malfaçon",
+      "source": "loi n° 75-1334 du 31 déc. 1975, art. 1, 12 et 13 ; Ass. plén., 12 juill. 1991 (Besse)"
     },
     {
       "id": "ue1-ch02-p008",
-      "titre": "Vente consensuelle",
-      "regle": "La vente est parfaite et la propriété transférée dès l'accord sur la chose et le prix, même si la chose n'est ni livrée ni payée. Le prix doit être déterminé ou déterminable.",
-      "source": "art. 1583 et 1591 C. civ."
+      "titre": "Franchise",
+      "regle": "La franchise repose sur la transmission d’un **savoir-faire** : informations pratiques non brevetées, issues de l’expérience et testées, secrètes, substantielles et identifiées (une simple exclusivité ne suffit pas).\n- **document d’information précontractuelle** sincère remis au moins 20 jours avant la signature ou tout versement ; nullité seulement si le consentement a été vicié\n- clause de non-concurrence post-contractuelle réputée non écrite, sauf biens ou services concurrents, limitée aux locaux, indispensable au savoir-faire et d’un an au plus\n- le franchisé peut préparer une activité concurrente pendant le contrat si elle ne commence qu’après la fin du contrat et de l’engagement",
+      "source": "règl. (UE) 2022/720, art. 1 ; art. L. 330-3 et L. 341-2 C. com. ; Com., 19 mars 2025"
     },
     {
       "id": "ue1-ch02-p009",
-      "titre": "Garantie des vices cachés",
-      "regle": "Le vendeur garantit les défauts de la chose qui la rendent impropre à son usage ou en diminuent fortement l'usage. Le vice doit être **grave**, **caché** et **antérieur** à la vente ; la mauvaise foi du vendeur n'est pas une condition.",
-      "source": "art. 1641 C. civ."
-    },
-    {
-      "id": "ue1-ch02-p010",
-      "titre": "Délai de l'action en garantie des vices",
-      "regle": "L'action doit être engagée dans les deux ans de la découverte du vice ; c'est un délai de prescription. Elle reste enfermée dans le délai butoir de vingt ans à compter de la vente.",
-      "source": "art. 1648 C. civ. ; Ch. mixte, 21 juill. 2023"
-    },
-    {
-      "id": "ue1-ch02-p011",
-      "titre": "Actions rédhibitoire et estimatoire",
-      "regle": "L'acheteur choisit de rendre la chose et récupérer le prix (action rédhibitoire), ou de la garder et obtenir une réduction du prix (action estimatoire).",
-      "source": "art. 1644 C. civ."
-    },
-    {
-      "id": "ue1-ch02-p012",
-      "titre": "Vendeur qui connaissait le vice",
-      "regle": "Le vendeur qui connaissait le vice doit, en plus de la restitution du prix, tous les dommages-intérêts. Le vendeur professionnel est présumé de manière irréfragable connaître le vice, s'il vend habituellement ce type de bien.",
-      "source": "art. 1645 C. civ. ; Com., 17 janv. 2024"
-    },
-    {
-      "id": "ue1-ch02-p013",
-      "titre": "Clause de non-garantie des vices",
-      "regle": "La clause de non-garantie est valable pour le vendeur de bonne foi, ou entre professionnels de même spécialité. Elle est inefficace si le vendeur connaissait le vice ou est un professionnel face à un acheteur d'une autre spécialité.",
-      "source": "art. 1643 C. civ. ; 3e civ., 5 juin 2025"
-    },
-    {
-      "id": "ue1-ch02-p014",
-      "titre": "Chaîne de ventes et vices cachés",
-      "regle": "Le sous-acquéreur agit directement contre le vendeur originaire, car l'action en garantie suit la chose. La connaissance du vice s'apprécie chez le premier acquéreur, à la date de la première vente.",
-      "source": "1re civ., 3 sept. 2025"
-    },
-    {
-      "id": "ue1-ch02-p015",
-      "titre": "Garantie d'éviction du fait personnel",
-      "regle": "Le vendeur garantit toujours l'acheteur contre son propre fait, et aucune clause ne peut l'en dispenser. Il garantit aussi les droits antérieurs à la vente qu'un tiers fait valoir sur la chose.",
-      "source": "art. 1626 et 1628 C. civ."
-    },
-    {
-      "id": "ue1-ch02-p016",
-      "titre": "Obligation de moyens ou de résultat",
-      "regle": "Pour une obligation de moyens, le client doit prouver un manque de diligence du prestataire. Pour une obligation de résultat, l'absence de résultat suffit et seule la force majeure exonère.",
-      "source": "cours"
-    },
-    {
-      "id": "ue1-ch02-p017",
-      "titre": "Réception de l'ouvrage",
-      "regle": "La réception est l'acte par lequel le maître de l'ouvrage accepte l'ouvrage, avec ou sans réserves. Elle rend le prix exigible, transfère les risques et couvre les défauts apparents non réservés.",
-      "source": "art. 1792-6 C. civ."
-    },
-    {
-      "id": "ue1-ch02-p018",
-      "titre": "Garanties après réception",
-      "regle": "La garantie de parfait achèvement dure un an, celle de bon fonctionnement des équipements dissociables deux ans. La garantie **décennale** couvre les dommages qui compromettent la solidité de l'ouvrage ou le rendent impropre à sa destination.",
-      "source": "art. 1792, 1792-3 et 1792-6 C. civ."
-    },
-    {
-      "id": "ue1-ch02-p019",
-      "titre": "Sous-traitance",
-      "regle": "La sous-traitance est l'opération par laquelle l'entrepreneur confie à un autre, sous sa responsabilité, tout ou partie de l'exécution du contrat conclu avec le maître de l'ouvrage.",
-      "source": "loi n° 75-1334 du 31 déc. 1975, art. 1"
-    },
-    {
-      "id": "ue1-ch02-p020",
-      "titre": "Action directe du sous-traitant",
-      "regle": "Le sous-traitant accepté, dont les conditions de paiement ont été agréées, peut agir directement contre le maître de l'ouvrage si l'entrepreneur ne paie pas un mois après mise en demeure, dont copie est adressée au maître de l'ouvrage. Il obtient au plus ce que le maître de l'ouvrage doit encore.",
-      "source": "loi du 31 déc. 1975, art. 12 et 13"
-    },
-    {
-      "id": "ue1-ch02-p021",
-      "titre": "Maître de l'ouvrage contre sous-traitant",
-      "regle": "Le maître de l'ouvrage et le sous-traitant ne sont pas liés par un contrat : en cas de malfaçon, le maître de l'ouvrage agit contre le sous-traitant en responsabilité extracontractuelle.",
-      "source": "Ass. plén., 12 juill. 1991, Besse"
-    },
-    {
-      "id": "ue1-ch02-p022",
-      "titre": "Savoir-faire, critère de la franchise",
-      "regle": "La franchise se reconnaît à la transmission d'un **savoir-faire** : un ensemble d'informations pratiques non brevetées, issues de l'expérience du franchiseur et testées, secret, substantiel et identifié. Une simple exclusivité ne suffit pas.",
-      "source": "règl. (UE) 2022/720, art. 1"
-    },
-    {
-      "id": "ue1-ch02-p023",
-      "titre": "Document d'information précontractuelle",
-      "regle": "Celui qui met à disposition une marque ou une enseigne en exigeant une exclusivité doit remettre un document d'information sincère au moins 20 jours avant la signature ou tout versement. Son manquement n'entraîne la nullité que si le consentement a été vicié.",
-      "source": "art. L. 330-3 C. com."
-    },
-    {
-      "id": "ue1-ch02-p024",
-      "titre": "Non-concurrence après un contrat de détail",
-      "regle": "Dans un réseau de commerce de détail, la clause de non-concurrence post-contractuelle est réputée non écrite, sauf si elle porte sur des biens ou services concurrents, se limite aux locaux exploités, est indispensable à la protection d'un savoir-faire et ne dépasse pas un an.",
-      "source": "art. L. 341-2 C. com."
-    },
-    {
-      "id": "ue1-ch02-p025",
-      "titre": "Actes préparatoires du franchisé",
-      "regle": "Le franchisé peut préparer une activité concurrente pendant le contrat sans violer sa clause de non-concurrence ni son obligation de loyauté, si l'activité ne commence qu'après la fin du contrat et de l'engagement.",
-      "source": "Com., 19 mars 2025"
-    },
-    {
-      "id": "ue1-ch02-p026",
-      "titre": "Rupture brutale d'une relation établie",
-      "regle": "Engage sa responsabilité celui qui rompt brutalement, même partiellement, une relation commerciale établie sans préavis écrit suffisant au regard de sa durée. Un préavis de dix-huit mois suffit toujours.",
+      "titre": "Rupture brutale d’une relation établie",
+      "regle": "Rompre brutalement, même partiellement, une relation commerciale établie sans **préavis écrit** suffisant au regard de sa durée engage la responsabilité de son auteur ; un préavis de 18 mois suffit toujours.",
       "source": "art. L. 442-1, II C. com."
     },
     {
-      "id": "ue1-ch02-p027",
-      "titre": "Clause d'exclusion de garantie",
-      "regle": "Une exclusion doit être formelle et limitée, et figurer en caractères très apparents. C'est à l'assureur de prouver que ses conditions de fait sont réunies, alors qu'une condition de garantie se prouve par l'assuré.",
-      "source": "art. L. 112-4 et L. 113-1 C. assur. ; 2e civ., 9 nov. 2023"
+      "id": "ue1-ch02-p010",
+      "titre": "Contrat d’assurance",
+      "regle": "Les obligations de l’assuré et les limites de la garantie sont strictement encadrées :\n- déclaration du risque : réponses exactes aux seules questions posées par l’assureur\n- fausse déclaration de **mauvaise foi** changeant l’opinion de l’assureur : nullité, primes acquises ; de **bonne foi** après sinistre : indemnité réduite (prime payée / prime due)\n- aggravation du risque déclarée dans les 15 jours : l’assureur résilie ou propose une nouvelle prime\n- exclusion formelle, limitée et très apparente, prouvée par l’assureur ; une condition de garantie se prouve par l’assuré\n- prescription de **2 ans** à compter de l’événement qui donne naissance à l’action (le sinistre pour l’assuré)",
+      "source": "art. L. 112-4, L. 113-1, L. 113-2, L. 113-4, L. 113-8, L. 113-9 et L. 114-1 C. assur. ; Ch. mixte, 7 févr. 2014 ; 2e civ., 9 nov. 2023"
     },
     {
-      "id": "ue1-ch02-p028",
-      "titre": "Déclaration du risque à la souscription",
-      "regle": "L'assuré doit répondre exactement aux questions posées par l'assureur. L'assureur ne peut invoquer une fausse déclaration que sur les questions qu'il a posées.",
-      "source": "art. L. 113-2 C. assur. ; Ch. mixte, 7 févr. 2014"
-    },
-    {
-      "id": "ue1-ch02-p029",
-      "titre": "Sanction de la fausse déclaration",
-      "regle": "La mauvaise foi qui change l'opinion de l'assureur entraîne la **nullité** du contrat, primes acquises à l'assureur. De bonne foi et après sinistre, l'indemnité est réduite en proportion de la prime payée sur la prime due.",
-      "source": "art. L. 113-8 et L. 113-9 C. assur."
-    },
-    {
-      "id": "ue1-ch02-p030",
-      "titre": "Aggravation du risque en cours de contrat",
-      "regle": "L'assuré déclare dans les 15 jours les circonstances nouvelles qui rendent inexactes ou caduques ses réponses initiales. L'assureur choisit alors de résilier ou de proposer une nouvelle prime.",
-      "source": "art. L. 113-2 et L. 113-4 C. assur."
-    },
-    {
-      "id": "ue1-ch02-p031",
-      "titre": "Prescription biennale en assurance",
-      "regle": "Les actions dérivant du contrat d'assurance se prescrivent par deux ans à compter de l'événement qui y donne naissance, pour l'assuré le sinistre, et non le refus de l'assureur.",
-      "source": "art. L. 114-1 C. assur."
-    },
-    {
-      "id": "ue1-ch02-p032",
-      "titre": "Droit de rétractation",
-      "regle": "Pour un contrat conclu à distance ou hors établissement, le consommateur dispose de 14 jours pour se rétracter, sans motif ni pénalité. Le délai est prolongé de 12 mois si l'information sur ce droit n'a pas été donnée.",
-      "source": "art. L. 221-18 et L. 221-20 C. consom."
-    },
-    {
-      "id": "ue1-ch02-p033",
-      "titre": "Petite entreprise démarchée",
-      "regle": "Le professionnel employant **cinq salariés au plus**, qui contracte hors établissement en dehors de son activité principale, bénéficie des règles protectrices du consommateur.",
-      "source": "art. L. 221-3 C. consom."
-    },
-    {
-      "id": "ue1-ch02-p034",
-      "titre": "Clause abusive",
-      "regle": "Est abusive la clause qui crée un déséquilibre significatif entre les droits et obligations des parties au détriment du consommateur. Elle est réputée non écrite, le reste du contrat subsiste et le juge doit la relever d'office.",
-      "source": "art. L. 212-1 et R. 632-1 C. consom."
-    },
-    {
-      "id": "ue1-ch02-p035",
-      "titre": "Garantie légale de conformité",
-      "regle": "Le vendeur professionnel répond des défauts de conformité apparus dans les deux ans de la délivrance, présumés exister dès l'origine (un an pour un bien d'occasion). Le consommateur obtient réparation ou remplacement, sinon réduction du prix ou résolution.",
-      "source": "art. L. 217-3 et L. 217-7 C. consom."
+      "id": "ue1-ch02-p011",
+      "titre": "Protection du consommateur",
+      "regle": "Le droit de la consommation corrige le déséquilibre avec le professionnel :\n- **rétractation** de 14 jours, sans motif, pour un contrat à distance ou hors établissement ; +12 mois sans information sur ce droit\n- même protection pour un professionnel de **5 salariés au plus** démarché hors établissement hors de son activité principale\n- **clause abusive** (déséquilibre significatif) réputée non écrite, relevée d’office par le juge, le reste du contrat subsiste\n- **garantie légale de conformité** : défauts apparus dans les 2 ans (1 an d’occasion) présumés d’origine ; réparation ou remplacement, sinon réduction du prix ou résolution",
+      "source": "art. L. 212-1, L. 217-3, L. 217-7, L. 221-3, L. 221-18, L. 221-20 et R. 632-1 C. consom."
     }
   ]
 }

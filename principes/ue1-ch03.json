@@ -4,327 +4,93 @@
   "principes": [
     {
       "id": "ue1-ch03-p001",
-      "titre": "Donnée à caractère personnel",
-      "regle": "Toute information se rapportant à une **personne physique identifiée ou identifiable**, directement ou indirectement (nom, numéro client, adresse IP, photo…).",
-      "source": "art. 4, 1) RGPD"
+      "titre": "Champ d'application du RGPD",
+      "regle": "Le RGPD s'applique à tout **traitement de données personnelles** :\n- donnée personnelle : information sur une personne physique identifiée ou identifiable (nom, adresse IP, photo…) ; une donnée pseudonymisée le reste, seule l'anonymisée y échappe\n- traitement : toute opération (collecte, conservation, transmission…), le simple stockage suffit\n- exclusion : activité strictement personnelle ou domestique\n- territoire : responsable établi dans l'Union, ou hors Union s'il cible ou suit des personnes dans l'Union (avec un représentant)",
+      "source": "art. 2, 3, 4 et 27 RGPD ; considérant 26"
     },
     {
       "id": "ue1-ch03-p002",
-      "titre": "Notion de traitement",
-      "regle": "Toute opération, automatisée ou non, appliquée à des données personnelles : collecte, enregistrement, conservation, consultation, transmission, effacement. Le simple stockage suffit.",
-      "source": "art. 4, 2) RGPD"
+      "titre": "Responsable, conjoints et sous-traitant",
+      "regle": "Les acteurs du traitement :\n- responsable : détermine les **finalités et les moyens**, débiteur des obligations\n- responsables conjoints : fixent ensemble finalités et moyens et répartissent leurs obligations par accord (ex. page sur un réseau social)\n- sous-traitant : agit sur les seules instructions du responsable, avec un **contrat écrit** obligatoire (confidentialité, sécurité, restitution ou destruction)",
+      "source": "art. 4, 7), 26 et 28 RGPD ; CJUE, 5 juin 2018, Wirtschaftsakademie"
     },
     {
       "id": "ue1-ch03-p003",
-      "titre": "Exclusion de l'usage domestique",
-      "regle": "Le RGPD ne s'applique pas au traitement effectué par une personne physique pour une activité **strictement personnelle ou domestique**.",
-      "source": "art. 2, 2, c) RGPD"
+      "titre": "Principes du traitement",
+      "regle": "Le traitement respecte six principes, et le responsable doit pouvoir le **démontrer** (accountability) :\n- licéité, loyauté et transparence\n- limitation des finalités : fixées avant la collecte, pas de réutilisation incompatible\n- minimisation : seules les données nécessaires\n- exactitude\n- durée de conservation limitée\n- sécurité et confidentialité",
+      "source": "art. 5 RGPD"
     },
     {
       "id": "ue1-ch03-p004",
-      "titre": "Donnée pseudonymisée ou anonymisée",
-      "regle": "Une donnée pseudonymisée (identité remplacée par un code, correspondance conservée) reste personnelle. Seule une donnée **anonymisée**, dont la ré-identification est impossible, échappe au RGPD.",
-      "source": "RGPD, considérant 26"
+      "titre": "Bases légales et consentement",
+      "regle": "Un traitement n'est licite que s'il repose sur l'une des six bases : consentement, contrat, obligation légale, intérêts vitaux, mission d'intérêt public, intérêts légitimes (sauf si les droits de la personne prévalent). Le consentement :\n- **libre, spécifique, éclairé et univoque**, par un acte positif clair : une case précochée ne vaut pas\n- prouvé par le responsable, retirable à tout moment aussi simplement (sans effet rétroactif)\n- mineur de **moins de 15 ans** : accord des parents en plus, pour un service en ligne",
+      "source": "art. 4, 11), 6, 7 et 8 RGPD ; art. 45 loi du 6 janv. 1978 ; CJUE, 1er oct. 2019, Planet49"
     },
     {
       "id": "ue1-ch03-p005",
-      "titre": "Responsable du traitement",
-      "regle": "Celui qui détermine les **finalités** et les **moyens** du traitement ; il est débiteur des obligations et répond de la conformité.",
-      "source": "art. 4, 7) RGPD"
+      "titre": "Données sensibles et pénales",
+      "regle": "Le traitement des données sensibles est **interdit par principe**, sauf exception comme le consentement explicite :\n- origine, opinions, religion, syndicat, génétique, biométrie d'identification, santé, vie ou orientation sexuelle\n- une donnée qui permet d'en déduire une est elle-même sensible\n- une photo n'est biométrique que si un procédé technique identifie la personne\n- infractions et condamnations : traitement seulement sous contrôle de l'autorité publique ou si la loi l'autorise",
+      "source": "art. 9 et 10 RGPD ; considérant 51 ; CJUE, gr. ch., 1er août 2022, OT"
     },
     {
       "id": "ue1-ch03-p006",
-      "titre": "Responsables conjoints",
-      "regle": "Lorsque plusieurs acteurs fixent ensemble finalités et moyens, ils sont responsables conjoints et répartissent leurs obligations par un accord. L'exploitant d'une page sur un réseau social l'est avec le réseau.",
-      "source": "art. 26 RGPD ; CJUE, 5 juin 2018, Wirtschaftsakademie"
+      "titre": "Droits des personnes",
+      "regle": "Le responsable répond gratuitement dans **un mois** (prolongeable de deux mois si complexe), refus motivé ; une demande manifestement infondée ou excessive peut être refusée. Droits :\n- accès : copie des données et informations sur le traitement\n- effacement (sauf exceptions) et déréférencement par un moteur de recherche, après mise en balance avec l'information du public\n- portabilité des données fournies, si traitement automatisé fondé sur consentement ou contrat\n- opposition pour motif tenant à sa situation ; **absolue** en prospection\n- pas de décision entièrement automatisée à effets importants (ex. score de crédit déterminant), sauf contrat, loi ou consentement explicite",
+      "source": "art. 12, 15, 17, 20, 21 et 22 RGPD ; CJUE, 13 mai 2014, Google Spain ; CJUE, 7 déc. 2023, SCHUFA"
     },
     {
       "id": "ue1-ch03-p007",
-      "titre": "Sous-traitant et contrat écrit",
-      "regle": "Le sous-traitant traite les données pour le compte du responsable et sur ses seules instructions. Un **contrat écrit** est obligatoire : confidentialité, sécurité, assistance, restitution ou destruction des données en fin de contrat.",
-      "source": "art. 28 RGPD"
-    },
-    {
-      "id": "ue1-ch03-p008",
-      "titre": "Champ territorial du RGPD",
-      "regle": "Le RGPD s'applique à un responsable établi dans l'Union, même si les données sont traitées ailleurs. Hors Union, il s'applique s'il offre des biens ou services à des personnes dans l'Union ou suit leur comportement dans l'Union, avec un représentant dans l'Union.",
-      "source": "art. 3 et 27 RGPD"
-    },
-    {
-      "id": "ue1-ch03-p009",
-      "titre": "Six bases légales",
-      "regle": "Un traitement n'est licite que s'il repose sur l'une des six bases : consentement, contrat ou mesures précontractuelles, obligation légale, intérêts vitaux, mission d'intérêt public, **intérêts légitimes** du responsable sauf si les droits de la personne prévalent.",
-      "source": "art. 6 RGPD"
-    },
-    {
-      "id": "ue1-ch03-p010",
-      "titre": "Consentement valable",
-      "regle": "Le consentement est une manifestation de volonté **libre, spécifique, éclairée et univoque**, exprimée par une déclaration ou un acte positif clair. Le responsable doit pouvoir le prouver.",
-      "source": "art. 4, 11) et art. 7 RGPD"
-    },
-    {
-      "id": "ue1-ch03-p011",
-      "titre": "Case précochée",
-      "regle": "Une case cochée par défaut ne constitue pas un consentement valable : le silence ou l'inaction ne sont pas un acte positif.",
-      "source": "CJUE, 1er oct. 2019, Planet49"
-    },
-    {
-      "id": "ue1-ch03-p012",
-      "titre": "Retrait du consentement",
-      "regle": "La personne peut retirer son consentement à tout moment, aussi simplement qu'elle l'a donné. Le retrait ne rend pas illicite le traitement effectué avant.",
-      "source": "art. 7, 3 RGPD"
-    },
-    {
-      "id": "ue1-ch03-p013",
-      "titre": "Consentement du mineur",
-      "regle": "Pour un service en ligne proposé directement à un mineur de **moins de 15 ans**, l'accord de ses parents est requis en plus du sien.",
-      "source": "art. 8 RGPD ; art. 45 loi du 6 janv. 1978"
-    },
-    {
-      "id": "ue1-ch03-p014",
-      "titre": "Six principes du traitement",
-      "regle": "Les données sont traitées de façon licite, loyale et transparente, pour des finalités déterminées, explicites et légitimes ; elles sont minimisées, exactes, conservées pour une durée limitée et sécurisées.",
-      "source": "art. 5, 1 RGPD"
-    },
-    {
-      "id": "ue1-ch03-p015",
-      "titre": "Accountability",
-      "regle": "Le responsable doit être en mesure de **démontrer** qu'il respecte les principes du traitement (documentation, politiques internes).",
-      "source": "art. 5, 2 RGPD"
-    },
-    {
-      "id": "ue1-ch03-p016",
-      "titre": "Limitation des finalités",
-      "regle": "Le but du traitement est fixé avant la collecte ; les données ne peuvent pas être réutilisées de manière incompatible avec ce but.",
-      "source": "art. 5, 1, b) RGPD"
-    },
-    {
-      "id": "ue1-ch03-p017",
-      "titre": "Minimisation des données",
-      "regle": "Seules les données adéquates, pertinentes et nécessaires à la finalité peuvent être collectées ; un champ sans lien avec la finalité doit être supprimé.",
-      "source": "art. 5, 1, c) RGPD"
-    },
-    {
-      "id": "ue1-ch03-p018",
-      "titre": "Champs obligatoires d'un formulaire",
-      "regle": "Lors de la collecte, la personne doit savoir si une réponse est obligatoire ou facultative et quelles sont les conséquences d'un refus de répondre.",
+      "titre": "Information lors de la collecte",
+      "regle": "La personne doit savoir si une réponse est obligatoire ou facultative et ce qu'entraîne un refus de répondre.",
       "source": "art. 13, 2, e) RGPD"
     },
     {
-      "id": "ue1-ch03-p019",
-      "titre": "Interdiction des données sensibles",
-      "regle": "Le traitement des catégories particulières (origine, opinions, religion, syndicat, génétique, biométrie d'identification, santé, vie ou orientation sexuelle) est **interdit par principe**, sauf exception comme le consentement explicite.",
-      "source": "art. 9 RGPD"
+      "id": "ue1-ch03-p008",
+      "titre": "Obligations de conformité du responsable",
+      "regle": "Le responsable organise la protection des données :\n- protection dès la conception et par défaut\n- **registre** des traitements (aussi pour le sous-traitant)\n- mesures de sécurité adaptées au risque (chiffrement, habilitations, sauvegardes)\n- **analyse d'impact** avant un traitement à risque élevé, et consultation de la CNIL si le risque résiduel reste élevé",
+      "source": "art. 25, 30, 32, 35 et 36 RGPD"
     },
     {
-      "id": "ue1-ch03-p020",
-      "titre": "Donnée révélant une donnée sensible",
-      "regle": "Une donnée qui permet de déduire indirectement une donnée sensible (le nom du conjoint révélant l'orientation sexuelle) est elle-même sensible.",
-      "source": "CJUE, gr. ch., 1er août 2022, OT"
+      "id": "ue1-ch03-p009",
+      "titre": "Violation de données",
+      "regle": "Toute violation est documentée en interne :\n- notification à la CNIL dans les **72 heures** après sa découverte, sauf risque improbable\n- information des personnes sans tarder si risque élevé, sauf données chiffrées, risque neutralisé ou efforts disproportionnés (communication publique)",
+      "source": "art. 33 et 34 RGPD"
     },
     {
-      "id": "ue1-ch03-p021",
-      "titre": "Photo et donnée biométrique",
-      "regle": "Une photographie n'est une donnée biométrique que si elle est traitée par un procédé technique permettant d'identifier la personne, comme la reconnaissance faciale.",
-      "source": "RGPD, considérant 51"
+      "id": "ue1-ch03-p010",
+      "titre": "Délégué à la protection des données",
+      "regle": "Le DPO est obligatoire pour un organisme public, un suivi régulier et systématique à grande échelle ou un traitement à grande échelle de données sensibles ou pénales :\n- il informe, conseille, contrôle et coopère avec la CNIL\n- il est indépendant : pas d'instructions, pas de sanction pour ses missions\n- il n'est pas responsable de la conformité",
+      "source": "art. 37 à 39 RGPD"
     },
     {
-      "id": "ue1-ch03-p022",
-      "titre": "Données d'infractions et condamnations",
-      "regle": "Elles ne sont pas des données sensibles, mais leur traitement n'est permis que sous le contrôle de l'autorité publique ou si la loi l'autorise.",
-      "source": "art. 10 RGPD"
-    },
-    {
-      "id": "ue1-ch03-p023",
-      "titre": "Délai de réponse aux demandes",
-      "regle": "Le responsable répond gratuitement dans **un mois**, délai prolongeable de deux mois si la demande est complexe, à condition d'en informer la personne. Tout refus est motivé.",
-      "source": "art. 12, 3 et 4 RGPD"
-    },
-    {
-      "id": "ue1-ch03-p024",
-      "titre": "Demande infondée ou excessive",
-      "regle": "Une demande manifestement infondée ou excessive, notamment répétitive, peut être refusée ou donner lieu à des frais raisonnables ; la preuve incombe au responsable.",
-      "source": "art. 12, 5 RGPD"
-    },
-    {
-      "id": "ue1-ch03-p025",
-      "titre": "Droit d'accès",
-      "regle": "La personne peut savoir si des données la concernant sont traitées, en obtenir une copie et les informations sur le traitement.",
-      "source": "art. 15 RGPD"
-    },
-    {
-      "id": "ue1-ch03-p026",
-      "titre": "Droit à l'effacement",
-      "regle": "La personne obtient l'effacement des données inutiles, illicitement traitées ou lorsqu'elle retire son consentement ou s'oppose, sauf exceptions (obligation légale, liberté d'information, défense en justice, archives).",
-      "source": "art. 17 RGPD"
-    },
-    {
-      "id": "ue1-ch03-p027",
-      "titre": "Droit au déréférencement",
-      "regle": "Un moteur de recherche peut devoir retirer des liens affichés sur le nom d'une personne, après mise en balance avec le droit du public à l'information.",
-      "source": "CJUE, 13 mai 2014, Google Spain"
-    },
-    {
-      "id": "ue1-ch03-p028",
-      "titre": "Droit à la portabilité",
-      "regle": "La personne reçoit les données qu'elle a **fournies** dans un format lisible par machine pour les transmettre à un autre responsable, si le traitement est automatisé et fondé sur le consentement ou le contrat.",
-      "source": "art. 20 RGPD"
-    },
-    {
-      "id": "ue1-ch03-p029",
-      "titre": "Droit d'opposition",
-      "regle": "Face à un traitement fondé sur l'intérêt légitime ou une mission publique, la personne s'oppose pour un motif tenant à sa situation, sauf motifs impérieux du responsable. En matière de prospection, l'opposition est **absolue** et sans motif.",
-      "source": "art. 21 RGPD"
-    },
-    {
-      "id": "ue1-ch03-p030",
-      "titre": "Décision entièrement automatisée",
-      "regle": "La personne a le droit de ne pas faire l'objet d'une décision fondée exclusivement sur un traitement automatisé produisant des effets juridiques ou importants, sauf contrat, loi ou consentement explicite. Un score de crédit déterminant peut constituer une telle décision.",
-      "source": "art. 22 RGPD ; CJUE, 7 déc. 2023, SCHUFA"
-    },
-    {
-      "id": "ue1-ch03-p031",
-      "titre": "Notification d'une violation",
-      "regle": "Toute violation de données est documentée en interne ; elle est notifiée à la CNIL dans les **72 heures** après sa découverte, sauf si un risque pour les personnes est improbable.",
-      "source": "art. 33 RGPD"
-    },
-    {
-      "id": "ue1-ch03-p032",
-      "titre": "Information des personnes après violation",
-      "regle": "En cas de risque élevé, les personnes sont informées sans tarder, sauf données chiffrées, risque neutralisé ou efforts disproportionnés (une communication publique suffit alors).",
-      "source": "art. 34 RGPD"
-    },
-    {
-      "id": "ue1-ch03-p033",
-      "titre": "Protection dès la conception et par défaut",
-      "regle": "Le responsable intègre la protection des données dès la conception du traitement et veille à ce que, par défaut, seules les données nécessaires soient traitées.",
-      "source": "art. 25 RGPD"
-    },
-    {
-      "id": "ue1-ch03-p034",
-      "titre": "Registre des traitements",
-      "regle": "Le responsable, et le sous-traitant pour son activité, tiennent un registre écrit des traitements : finalités, catégories de données et de personnes, destinataires, durées, mesures de sécurité.",
-      "source": "art. 30 RGPD"
-    },
-    {
-      "id": "ue1-ch03-p035",
-      "titre": "Obligation de sécurité",
-      "regle": "Le responsable et le sous-traitant mettent en œuvre des mesures techniques et organisationnelles adaptées au risque (chiffrement, pseudonymisation, habilitations, sauvegardes, tests).",
-      "source": "art. 32 RGPD"
-    },
-    {
-      "id": "ue1-ch03-p036",
-      "titre": "Analyse d'impact (AIPD)",
-      "regle": "Avant un traitement susceptible d'engendrer un **risque élevé**, le responsable mène une analyse d'impact. Si le risque résiduel reste élevé, il consulte la CNIL avant de lancer le traitement.",
-      "source": "art. 35 et 36 RGPD"
-    },
-    {
-      "id": "ue1-ch03-p037",
-      "titre": "Désignation obligatoire d'un DPO",
-      "regle": "Un délégué à la protection des données est obligatoire pour un organisme public, en cas de suivi régulier et systématique à grande échelle, ou de traitement à grande échelle de données sensibles ou pénales.",
-      "source": "art. 37 RGPD"
-    },
-    {
-      "id": "ue1-ch03-p038",
-      "titre": "Indépendance du DPO",
-      "regle": "Le DPO informe, conseille, contrôle et coopère avec la CNIL ; il ne reçoit pas d'instructions et ne peut être sanctionné pour ses missions. Il n'est pas responsable de la conformité.",
-      "source": "art. 38 et 39 RGPD"
-    },
-    {
-      "id": "ue1-ch03-p039",
+      "id": "ue1-ch03-p011",
       "titre": "Transferts hors de l'EEE",
-      "regle": "Un transfert est libre en cas de décision d'adéquation de la Commission ; à défaut, il exige des garanties appropriées (clauses contractuelles types, règles d'entreprise contraignantes) ou, exceptionnellement, une dérogation.",
+      "regle": "Un transfert est libre en cas de **décision d'adéquation** ; à défaut, il exige des garanties appropriées (clauses contractuelles types, règles d'entreprise contraignantes) ou, exceptionnellement, une dérogation.",
       "source": "art. 45, 46 et 49 RGPD"
     },
     {
-      "id": "ue1-ch03-p040",
-      "titre": "Missions de la CNIL",
-      "regle": "Autorité administrative indépendante, la CNIL informe et protège les droits, accompagne et conseille, contrôle et sanctionne, et anticipe les enjeux de l'innovation.",
-      "source": "art. 8 loi du 6 janv. 1978"
+      "id": "ue1-ch03-p012",
+      "titre": "CNIL : contrôle et sanctions",
+      "regle": "Autorité administrative indépendante, la CNIL informe, conseille, contrôle et sanctionne ; pour un traitement transfrontalier, l'autorité de l'**établissement principal** est chef de file :\n- président : avertissement, **mise en demeure**, saisine de la formation restreinte\n- formation restreinte : rappel à l'ordre, injonction sous astreinte jusqu'à **100 000 € par jour**, limitation ou interdiction, amende, publicité\n- procédure simplifiée pour les affaires simples (amende plafonnée à 20 000 €)",
+      "source": "art. 8, 20 et 22-1 loi du 6 janv. 1978 ; art. 56 RGPD"
     },
     {
-      "id": "ue1-ch03-p041",
-      "titre": "Mesures du président de la CNIL",
-      "regle": "Le président peut adresser un avertissement pour un projet de traitement et une **mise en demeure** de se conformer dans un délai ; il peut saisir la formation restreinte.",
-      "source": "art. 20 loi du 6 janv. 1978"
+      "id": "ue1-ch03-p013",
+      "titre": "Plafonds des amendes administratives",
+      "regle": "Le montant le plus élevé est retenu :\n- **10 M€ ou 2 %** du CA annuel mondial : obligations d'organisation (registre, sécurité, notification, AIPD, DPO, sous-traitance, protection dès la conception)\n- **20 M€ ou 4 %** : principes, base légale, consentement, données sensibles, droits des personnes, transferts, non-respect d'une injonction",
+      "source": "art. 83, 4 à 6 RGPD"
     },
     {
-      "id": "ue1-ch03-p042",
-      "titre": "Sanctions de la formation restreinte",
-      "regle": "La formation restreinte prononce rappel à l'ordre, injonction sous astreinte jusqu'à **100 000 € par jour**, limitation ou interdiction du traitement, suspension des flux et amende, avec publicité possible.",
-      "source": "art. 20 loi du 6 janv. 1978"
+      "id": "ue1-ch03-p014",
+      "titre": "Réparation et sanctions pénales",
+      "regle": "La personne lésée obtient réparation du responsable ou du sous-traitant :\n- il faut un dommage (matériel ou moral) et un lien de causalité, mais **aucun seuil de gravité**\n- le responsable ne s'exonère qu'en prouvant que le dommage ne lui est pas imputable ; le sous-traitant ne répond que de ses obligations propres ou d'un dépassement des instructions\n- action possible par une association mandatée\n- délits Informatique et Libertés (collecte illicite, détournement de finalité, défaut de sécurité) : 5 ans et 300 000 €, quintuplé pour une personne morale\n- hors RGPD, l'atteinte à la vie privée ouvre droit à cessation et dommages-intérêts",
+      "source": "art. 80 et 82 RGPD ; CJUE, 4 mai 2023, Österreichische Post ; art. 226-16 s. C. pén. ; art. 9 C. civ."
     },
     {
-      "id": "ue1-ch03-p043",
-      "titre": "Procédure de sanction simplifiée",
-      "regle": "Pour les affaires simples, une procédure non publique permet un rappel à l'ordre, une injonction sous astreinte et une amende plafonnée (20 000 € pour le régime de base).",
-      "source": "art. 22-1 loi du 6 janv. 1978"
-    },
-    {
-      "id": "ue1-ch03-p044",
-      "titre": "Plafond de 10 M€ ou 2 %",
-      "regle": "Les manquements aux obligations d'organisation (registre, sécurité, notification, AIPD, DPO, sous-traitance, protection dès la conception) exposent à 10 M€ ou 2 % du CA annuel mondial, le montant le plus élevé étant retenu.",
-      "source": "art. 83, 4 RGPD"
-    },
-    {
-      "id": "ue1-ch03-p045",
-      "titre": "Plafond de 20 M€ ou 4 %",
-      "regle": "La violation des principes, de la base légale, du consentement, des données sensibles, des droits des personnes, des règles de transfert ou d'une injonction expose à 20 M€ ou 4 % du CA annuel mondial, le montant le plus élevé étant retenu.",
-      "source": "art. 83, 5 et 6 RGPD"
-    },
-    {
-      "id": "ue1-ch03-p046",
-      "titre": "Droit à réparation",
-      "regle": "Toute personne ayant subi un dommage matériel ou moral du fait d'une violation du RGPD obtient réparation du responsable ou du sous-traitant, qui ne s'exonère qu'en prouvant que le dommage ne lui est pas imputable.",
-      "source": "art. 82 RGPD"
-    },
-    {
-      "id": "ue1-ch03-p047",
-      "titre": "Dommage nécessaire sans seuil",
-      "regle": "La simple violation du RGPD ne suffit pas à ouvrir droit à réparation : il faut un dommage et un lien de causalité, mais aucun seuil de gravité n'est exigé.",
-      "source": "CJUE, 4 mai 2023, Österreichische Post"
-    },
-    {
-      "id": "ue1-ch03-p048",
-      "titre": "Responsabilité limitée du sous-traitant",
-      "regle": "Le sous-traitant ne répond du dommage que s'il a manqué à ses obligations propres ou agi hors des instructions licites du responsable.",
-      "source": "art. 82, 2 RGPD"
-    },
-    {
-      "id": "ue1-ch03-p049",
-      "titre": "Mandat à une association",
-      "regle": "La personne peut mandater une association à but non lucratif active dans la protection des données pour réclamer, agir en justice et demander réparation en son nom.",
-      "source": "art. 80 RGPD"
-    },
-    {
-      "id": "ue1-ch03-p050",
-      "titre": "Délits Informatique et Libertés",
-      "regle": "Collecte frauduleuse, déloyale ou illicite, détournement de finalité, défaut de sécurité ou conservation de certaines données sensibles sans consentement exprès sont des délits punis de 5 ans et 300 000 € (quintuplé pour une personne morale).",
-      "source": "art. 226-16 s. C. pén."
-    },
-    {
-      "id": "ue1-ch03-p051",
-      "titre": "Guichet unique",
-      "regle": "Pour un traitement transfrontalier, l'autorité de l'**établissement principal** est chef de file et coopère avec les autres autorités concernées ; sans établissement principal dans l'Union, chaque autorité concernée est compétente.",
-      "source": "art. 56 RGPD"
-    },
-    {
-      "id": "ue1-ch03-p052",
-      "titre": "Preuve illicite et données personnelles",
-      "regle": "Une preuve obtenue en méconnaissance des règles de protection des données (adresses IP) n'est pas écartée d'office : le juge la retient si elle est indispensable au droit à la preuve et l'atteinte proportionnée au but.",
-      "source": "Cass. soc., 25 nov. 2020, n° 17-19.523"
-    },
-    {
-      "id": "ue1-ch03-p053",
-      "titre": "Production de données en justice",
-      "regle": "La communication de données personnelles dans un procès reste un traitement : le juge en contrôle la nécessité et la proportionnalité.",
-      "source": "CJUE, 2 mars 2023, Norra Stockholm Bygg"
-    },
-    {
-      "id": "ue1-ch03-p054",
-      "titre": "Respect de la vie privée",
-      "regle": "Hors RGPD, chacun a droit au respect de sa vie privée ; le juge peut prescrire toute mesure propre à faire cesser l'atteinte, outre des dommages-intérêts.",
-      "source": "art. 9 C. civ."
+      "id": "ue1-ch03-p015",
+      "titre": "Données personnelles comme preuve",
+      "regle": "Une preuve obtenue en méconnaissance du RGPD n'est pas écartée d'office : le juge la retient si elle est **indispensable** au droit à la preuve et l'atteinte **proportionnée** ; produire des données en justice reste un traitement contrôlé par le juge.",
+      "source": "Cass. soc., 25 nov. 2020, n° 17-19.523 ; CJUE, 2 mars 2023, Norra Stockholm Bygg"
     }
   ]
 }

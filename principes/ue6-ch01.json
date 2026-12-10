@@ -4,92 +4,32 @@
   "principes": [
     {
       "id": "ue6-ch01-p001",
-      "titre": "Format de l'oral de l'UE 6",
-      "regle": "L'épreuve est orale, en anglais, sur un court document en anglais : **1 heure** de préparation, puis 30 minutes au plus de passage.",
+      "titre": "Format de l'oral",
+      "regle": "Oral en anglais sur un court document en anglais :\n- **1 heure** de préparation\n- exposé en continu de 15 minutes au plus\n- entretien avec le jury de 15 minutes au plus\n- document tiré de l'un des sept champs du programme (finance, comptabilité et audit, gouvernance et RSE, SI, management, production, marketing) : aucune impasse",
       "source": "cours"
     },
     {
       "id": "ue6-ch01-p002",
-      "titre": "Exposé puis entretien : 15 + 15",
-      "regle": "Le passage se divise en un exposé en continu de 15 minutes au plus, puis un entretien avec le jury de 15 minutes au plus.",
+      "titre": "Plan de l'exposé",
+      "regle": "L'exposé suit quatre étapes reliées par des transitions claires :\n- introduction\n- **synthèse** : jamais omise, sinon forte pénalité\n- commentaire argumenté, annoncé en anglais (« Now I would like to move on to my own analysis. »)\n- conclusion",
       "source": "cours"
     },
     {
       "id": "ue6-ch01-p003",
-      "titre": "Sept champs, aucune impasse",
-      "regle": "Le document est tiré de l'un des sept champs du programme (finance, comptabilité et audit, gouvernance et RSE, SI, management, production, marketing) : prépare lexique et arguments pour chacun.",
+      "titre": "Synthèse et commentaire",
+      "regle": "Deux parties aux rôles distincts :\n- synthèse : reformuler les arguments de l'auteur et leurs liens logiques, sans avis personnel\n- commentaire : répondre à la problématique en axes annoncés puis respectés, avec connaissances et actualité, **au moins 5 minutes**\n- exposé de moins de 10 minutes : en général trop court\n- reprise mot à mot admise seulement comme citation avec les lignes (« As the author says in lines 12 to 14… »)",
       "source": "cours"
     },
     {
       "id": "ue6-ch01-p004",
-      "titre": "Plan de l'exposé en quatre étapes",
-      "regle": "L'exposé suit l'ordre introduction, **synthèse**, commentaire argumenté, conclusion, avec des transitions claires.",
+      "titre": "Entretien et notes",
+      "regle": "Pendant l'entretien, réagis, reformule, justifie et développe à partir de ton commentaire sans le répéter ; pas de notes entièrement rédigées, seules l'introduction, les transitions et la conclusion peuvent l'être.",
       "source": "cours"
     },
     {
       "id": "ue6-ch01-p005",
-      "titre": "Ne jamais omettre la synthèse",
-      "regle": "Oublier la synthèse est fortement pénalisé par le jury, quel que soit le niveau d'anglais.",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch01-p006",
-      "titre": "Synthèse : sans avis personnel",
-      "regle": "La synthèse reformule les arguments de l'auteur et fait ressortir leurs liens logiques, sans commentaire ni analyse personnelle.",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch01-p007",
-      "titre": "Annoncer le passage au commentaire",
-      "regle": "Dis en anglais que tu passes de la synthèse au commentaire, par exemple « Now I would like to move on to my own analysis. »",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch01-p008",
-      "titre": "Commentaire : au moins 5 minutes",
-      "regle": "Le commentaire répond à la problématique en axes annoncés puis respectés, avec connaissances et actualité ; moins de 5 minutes est jugé trop court.",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch01-p009",
-      "titre": "Citer avec l'indication des lignes",
-      "regle": "Un segment repris tel quel n'est admis que comme citation signalée, avec les lignes, par exemple « As the author says in lines 12 to 14… » ; le reste se reformule.",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch01-p010",
-      "titre": "Exposé trop court",
-      "regle": "Un exposé de moins de 10 minutes ne permet généralement pas de montrer toute ta maîtrise.",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch01-p011",
-      "titre": "Entretien : approfondir sans répéter",
-      "regle": "Pendant l'entretien, réagis, reformule, justifie et développe ; pars de ton commentaire pour explorer d'autres aspects au lieu de le répéter.",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch01-p012",
-      "titre": "Pas de notes entièrement rédigées",
-      "regle": "La lecture d'un texte rédigé est exclue : seules l'introduction, les transitions et la conclusion peuvent être rédigées.",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch01-p013",
-      "titre": "Les huit points faibles du jury",
-      "regle": "Verbes (négation, question), temps, discours indirect, passif, modaux, but et cause, prépositions, pronoms relatifs.",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch01-p014",
-      "titre": "Prononcer les terminaisons -s et -ed",
-      "regle": "Les -s (nombre, 3e personne) et -ed (passé) doivent s'entendre : dans « The firm acquired two rivals », sans le -ed le jury ne sait pas que c'est du passé.",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch01-p015",
-      "titre": "Chiffres, dates et connecteurs",
-      "regle": "Dis chiffres et dates sans erreur ni longue hésitation, et structure ton discours avec des connecteurs logiques.",
+      "titre": "Points de langue surveillés",
+      "regle": "Le jury relève surtout :\n- verbes (négation, question), temps, discours indirect, passif, modaux\n- but et cause, prépositions, pronoms relatifs\n- terminaisons -s et -ed audibles (« The firm acquired two rivals »)\n- chiffres et dates sans erreur, connecteurs logiques",
       "source": "cours"
     }
   ]

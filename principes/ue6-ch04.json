@@ -4,56 +4,26 @@
   "principes": [
     {
       "id": "ue6-ch04-p001",
-      "titre": "Present perfect : passé lié au présent",
-      "regle": "Le present perfect parle d'une chose passée qui compte encore maintenant : « We have increased our sales. »",
+      "titre": "Present perfect : forme",
+      "regle": "Have / has + participe passé :\n- has avec he, she, it (production has improved), have ailleurs (sales have increased)\n- négation : haven't / hasn't + participe passé\n- question : « Has production improved? »",
       "source": "cours"
     },
     {
       "id": "ue6-ch04-p002",
-      "titre": "Forme : have / has + participe passé",
-      "regle": "Has s'emploie avec he, she, it (production has improved), have avec I, you, we, they et les pluriels (sales have increased).",
+      "titre": "Present perfect : emplois",
+      "regle": "Un fait passé qui compte encore maintenant, sans moment précis :\n- changement ou tendance : « Sales have increased by 15 %. »\n- réussite atteinte : « We have reached our annual sales target. »\n- période non terminée (this year, so far) : « So far, we have received 150 orders. »",
       "source": "cours"
     },
     {
       "id": "ue6-ch04-p003",
-      "titre": "Négation et question au present perfect",
-      "regle": "Négation : haven't / hasn't + participe passé ; question : have / has avant le sujet : « Has production improved? »",
+      "titre": "Past simple : moment terminé",
+      "regle": "Le past simple date une action finie ; en principe, pas de present perfect avec yesterday, last week, in 2024, two days ago : « Sales increased in 2024. »",
       "source": "cours"
     },
     {
       "id": "ue6-ch04-p004",
-      "titre": "Décrire un changement ou une tendance",
-      "regle": "On décrit une évolution dont compte le résultat aujourd'hui, pas le moment précis : « Sales have increased by 15 %. »",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch04-p005",
-      "titre": "Annoncer une réussite",
-      "regle": "Le present perfect présente ce que l'entreprise a atteint : « We have reached our annual sales target. »",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch04-p006",
-      "titre": "Période non terminée",
-      "regle": "Avec une période en cours (this month, this year, so far), le résultat peut encore changer : « So far, we have received 150 orders. »",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch04-p007",
-      "titre": "Past simple : moment précis terminé",
-      "regle": "Le past simple date une action finie : « We sold 2,000 units last month. »",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch04-p008",
-      "titre": "Pas de present perfect avec un temps fini",
-      "regle": "En principe, pas de present perfect avec yesterday, last week, in 2024, two days ago : dis « Sales increased in 2024. »",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch04-p009",
-      "titre": "Present perfect continuous : durée jusqu'à maintenant",
-      "regle": "Le present perfect continuous insiste sur la durée d'une action jusqu'au moment présent : « We have been testing the new software for six months. »",
+      "titre": "Present perfect continuous",
+      "regle": "Have / has been + -ing insiste sur la durée d'une action jusqu'à maintenant : « We have been testing the new software for six months. »",
       "source": "cours"
     }
   ]

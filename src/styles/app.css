@@ -887,4 +887,10 @@ label.kv { cursor: pointer; }
 .principe-body { min-width: 0; }
 .principe-titre { margin: 0 0 4px; font: 700 17px/1.35 var(--font-body); color: var(--ink); }
 .principe-regle { margin: 0; font-size: 16px; line-height: 1.5; color: var(--ink); }
+.principe-regle p { margin: 0; }
+.principe-regle p + p, .principe-regle p + .principe-puces, .principe-puces + p { margin-top: 4px; }
+.principe-puces { margin: 4px 0 0; padding: 0; list-style: none; }
+.principe-puces li { position: relative; padding-left: 16px; }
+.principe-puces li + li { margin-top: 2px; }
+.principe-puces li::before { content: ''; position: absolute; left: 3px; top: 0.66em; width: 5px; height: 5px; border-radius: 50%; background: var(--muted); }
 .principe-source { margin: 6px 0 0; font-size: 13.5px; line-height: 1.4; color: var(--muted); }

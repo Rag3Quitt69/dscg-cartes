@@ -4,50 +4,20 @@
   "principes": [
     {
       "id": "ue6-ch07-p001",
-      "titre": "Définition de The Great Flattening",
-      "regle": "Tendance des entreprises à supprimer des postes de cadres intermédiaires (middle management) pour des organisations plus simples et plus rapides.",
+      "titre": "The Great Flattening",
+      "regle": "Tendance à supprimer des postes de cadres intermédiaires (middle management) pour des organisations plus simples et plus rapides :\n- objectifs : décider plus vite, économiser, gagner en flexibilité et en efficacité\n- causes du cours : coûts sous pression, IA et automatisation, préférence de la Gen Z pour moins de niveaux, lenteur due aux managers\n- résultats pas toujours positifs : prépare le pour et le contre",
       "source": "cours"
     },
     {
       "id": "ue6-ch07-p002",
-      "titre": "Objectif : décider vite, économiser",
-      "regle": "Moins de managers doit permettre de décider plus vite, d'économiser et d'être plus flexible et efficace.",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch07-p003",
-      "titre": "Des résultats pas toujours positifs",
-      "regle": "Le cours souligne « However, the results are not always positive » : prépare toujours le pour et le contre.",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch07-p004",
-      "titre": "Les quatre causes du cours",
-      "regle": "Réduire les coûts quand les profits sont sous pression, l'IA et l'automatisation, la préférence de la Gen Z pour moins de niveaux, la lenteur due aux managers.",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch07-p005",
       "titre": "Vocabulaire de la structure",
       "regle": "Middle management = encadrement intermédiaire, levels of authority = niveaux hiérarchiques, a flat organisation = organisation à plat : « A flat organisation has few levels. »",
       "source": "cours"
     },
     {
-      "id": "ue6-ch07-p006",
-      "titre": "To what extent : réponse nuancée",
-      "regle": "Un sujet en « To what extent… ? » attend une réponse nuancée (jusqu'à quel point), jamais un simple oui ou non.",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch07-p007",
-      "titre": "Plan : synthèse puis deux axes",
-      "regle": "Synthèse de l'article (cause, définition, résultats), puis commentaire en deux axes : apport des managers, puis effets et limites de la structure plate.",
-      "source": "cours"
-    },
-    {
-      "id": "ue6-ch07-p008",
-      "titre": "Ajouter actualité et exemple",
-      "regle": "Le jury attend des faits d'actualité et un exemple d'entreprise dans le commentaire",
+      "id": "ue6-ch07-p003",
+      "titre": "Traiter le sujet",
+      "regle": "Un sujet en « To what extent… ? » appelle une réponse nuancée :\n- synthèse de l'article : cause, définition, résultats\n- commentaire en deux axes : apport des managers, puis effets et limites de la structure plate\n- avec actualité et un exemple d'entreprise",
       "source": "cours"
     }
   ]

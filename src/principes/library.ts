@@ -3,11 +3,11 @@
 // Pure: no DOM, no storage, no clock, so it is covered by tests.
 
 export interface Principe {
-  /** Definitive: `<deckId>-p001`. Never renumbered nor reused. */
+  /** `<deckId>-p001`, stable once published. */
   id: string;
   /** Name of the principle, shown on the front. */
   titre: string;
-  /** The rule, one or two sentences; only **bold** is interpreted. */
+  /** The rule: one sentence, or an intro then bullets ("- " at line start, one per line). Only **bold** is interpreted. */
   regle: string;
   /** Article, text or case law, or "cours". */
   source?: string;
@@ -44,10 +44,33 @@ export function validatePrincipes(data: unknown, deckId: string): string[] {
     else seen.add(p.id);
     if (typeof p.titre !== 'string' || !p.titre.trim()) errors.push(`${where} : « titre » manquant`);
     if (typeof p.regle !== 'string' || !p.regle.trim()) errors.push(`${where} : « regle » manquante`);
+    else if (parseRegle(p.regle).some((b) => b.kind === 'list' && b.items.some((item) => !item)))
+      errors.push(`${where} : « regle » contient une puce vide`);
     if (p.source !== undefined && (typeof p.source !== 'string' || !p.source.trim()))
       errors.push(`${where} : « source » doit être un texte non vide`);
   });
   return errors;
+}
+
+export type RegleBlock = { kind: 'text'; text: string } | { kind: 'list'; items: string[] };
+
+/**
+ * Splits a rule into paragraphs and bullet lists. A line starting with "- " is a bullet;
+ * consecutive bullets form one list. Blank lines are ignored.
+ */
+export function parseRegle(regle: string): RegleBlock[] {
+  const blocks: RegleBlock[] = [];
+  for (const raw of regle.split('\n')) {
+    const line = raw.trim();
+    if (!line) continue;
+    if (line === '-' || line.startsWith('- ')) {
+      const item = line.slice(1).trim();
+      const last = blocks[blocks.length - 1];
+      if (last?.kind === 'list') last.items.push(item);
+      else blocks.push({ kind: 'list', items: [item] });
+    } else blocks.push({ kind: 'text', text: line });
+  }
+  return blocks;
 }
 
 /** Deck id from a path such as `../../principes/ue1-ch01.json`. */

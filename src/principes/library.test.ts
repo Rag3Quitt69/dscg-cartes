@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buildPrincipes, deckIdFromPath, principesFor, validatePrincipes } from './library.ts';
+import { buildPrincipes, deckIdFromPath, parseRegle, principesFor, validatePrincipes } from './library.ts';
 
 const p = (id: string, extra: Record<string, unknown> = {}) => ({ id, titre: `Titre ${id}`, regle: `Règle ${id}`, source: 'cours', ...extra });
 const file = (deck: string, principes: unknown[]) => ({ schema: 1, deck, principes });
@@ -63,5 +63,29 @@ describe('buildPrincipes and principesFor', () => {
 
   it('accepts no file at all', () => {
     expect(buildPrincipes([]).size).toBe(0);
+  });
+});
+
+describe('parseRegle', () => {
+  it('keeps a plain sentence as one paragraph', () => {
+    expect(parseRegle('Une **règle** simple.')).toEqual([{ kind: 'text', text: 'Une **règle** simple.' }]);
+  });
+
+  it('groups consecutive "- " lines into one list after an intro', () => {
+    expect(parseRegle('Trois conditions :\n- consentement\n-  capacité \n\n- contenu licite\nSinon, nullité.')).toEqual([
+      { kind: 'text', text: 'Trois conditions :' },
+      { kind: 'list', items: ['consentement', 'capacité', 'contenu licite'] },
+      { kind: 'text', text: 'Sinon, nullité.' },
+    ]);
+  });
+
+  it('does not treat a dash inside a sentence as a bullet', () => {
+    expect(parseRegle('Délai de 5 ans - sauf exception.')).toEqual([{ kind: 'text', text: 'Délai de 5 ans - sauf exception.' }]);
+  });
+
+  it('is rejected by the validator when a bullet is empty', () => {
+    expect(validatePrincipes(file('ue1-ch01', [p('ue1-ch01-p001', { regle: 'Intro :\n- a\n-' })]), 'ue1-ch01')).toEqual([
+      'ue1-ch01-p001 : « regle » contient une puce vide',
+    ]);
   });
 });

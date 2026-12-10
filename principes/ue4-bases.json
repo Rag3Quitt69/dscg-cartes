@@ -4,146 +4,50 @@
   "principes": [
     {
       "id": "ue4-bases-p001",
-      "titre": "Égalité de l'actif et du passif",
-      "regle": "Le bilan décrit le patrimoine à la date de clôture : les emplois à l'actif, les ressources (capitaux propres et dettes) au passif. Les deux totaux sont toujours **égaux**.",
+      "titre": "Bilan et compte de résultat",
+      "regle": "Le bilan décrit le patrimoine à la clôture, le compte de résultat l'activité de l'exercice :\n- actif (emplois) = passif (capitaux propres et dettes), toujours **égaux**\n- **résultat = produits − charges** ; un bénéfice augmente les capitaux propres, une perte les diminue\n- PCG : classes 1 à 5 au bilan, classes 6 (charges) et 7 (produits) au résultat",
       "source": "cours"
     },
     {
       "id": "ue4-bases-p002",
-      "titre": "Résultat : produits moins charges",
-      "regle": "Le compte de résultat retrace l'activité de l'exercice : **résultat = produits − charges**. Un bénéfice augmente les capitaux propres, une perte les diminue.",
+      "titre": "Partie double et sens des comptes",
+      "regle": "Toute opération touche au moins deux comptes, avec total des débits = total des crédits :\n- l'actif et les charges augmentent au **débit** ; le passif, les capitaux propres et les produits au **crédit**\n- solde débiteur : classes 2, 3, 5 et 6 ; solde créditeur : classes 1 et 7\n- amortissements (28) et dépréciations (29, 39, 49) : solde **créditeur**, en déduction de l'actif brut\n- débit et crédit ne signifient pas dépense et recette : un encaissement se passe au débit de la banque",
       "source": "cours"
     },
     {
       "id": "ue4-bases-p003",
-      "titre": "Emprunt et immobilisation ne sont pas des charges",
-      "regle": "Recevoir un emprunt ou acheter une machine ne touche pas le résultat. Seuls les **intérêts** de l'emprunt et l'**amortissement** de la machine sont des charges.",
+      "titre": "Opérations sans effet sur le résultat",
+      "regle": "Certaines opérations ne touchent que le bilan :\n- recevoir un emprunt ou acheter une immobilisation : seuls les **intérêts** et l'**amortissement** sont des charges\n- payer un fournisseur ou encaisser un client\n- la TVA : charges et produits **hors taxe**, TVA déductible en créance, TVA collectée en dette, tiers TTC",
       "source": "cours"
     },
     {
       "id": "ue4-bases-p004",
-      "titre": "Principe de la partie double",
-      "regle": "Toute opération est enregistrée dans au moins deux comptes, et le total des débits est toujours égal au total des crédits.",
-      "source": "cours"
+      "titre": "Amortissement, dépréciation et provision",
+      "regle": "Trois corrections de valeur distinctes :\n- amortissement : consommation prévue et **irréversible** d'une immobilisation, sur sa durée d'utilisation, prorata temporis la première année\n- dépréciation : perte de valeur **probable et réversible** d'un actif, reprise possible ; sur une créance, base HT\n- provision : passif d'échéance ou de montant incertain, supposant une obligation à la clôture et une sortie de ressources probable\n- valeur nette comptable = valeur brute − amortissements − dépréciations",
+      "source": "art. 322-1 PCG ; cours"
     },
     {
       "id": "ue4-bases-p005",
-      "titre": "Sens des comptes de bilan",
-      "regle": "Un compte de bilan augmente du côté où il figure : l'actif augmente au **débit**, le passif et les capitaux propres augmentent au **crédit**.",
+      "titre": "Stocks et charges constatées d'avance",
+      "regle": "Le résultat ne retient que les charges de l'exercice :\n- variation de stock = stock initial − stock final ; un stock qui **augmente** augmente le résultat\n- charge payée pour l'exercice suivant : retirée des charges, inscrite à l'actif, contrepassée à l'ouverture",
       "source": "cours"
     },
     {
       "id": "ue4-bases-p006",
-      "titre": "Sens des charges et des produits",
-      "regle": "Le résultat augmente au crédit : un produit, qui l'augmente, s'inscrit au **crédit** ; une charge, qui le diminue, s'inscrit au **débit**.",
+      "titre": "Résultat de cession d'une immobilisation",
+      "regle": "Plus ou moins-value = prix de cession − valeur nette comptable, après dotation de l'amortissement de l'exercice jusqu'à la date de cession.",
       "source": "cours"
     },
     {
       "id": "ue4-bases-p007",
-      "titre": "Débit et crédit ne signifient pas dépense et recette",
-      "regle": "Un encaissement se passe au débit de la banque, car la trésorerie, un actif, augmente. Un décaissement se passe à son crédit.",
-      "source": "cours"
-    },
-    {
-      "id": "ue4-bases-p008",
-      "titre": "Solde normal des classes du PCG",
-      "regle": "Les classes 2 (immobilisations), 3 (stocks), 5 (trésorerie) et 6 (charges) ont un solde débiteur ; les classes 1 (capitaux) et 7 (produits) un solde créditeur.",
-      "source": "cours"
-    },
-    {
-      "id": "ue4-bases-p009",
-      "titre": "Amortissements et dépréciations : comptes créditeurs",
-      "regle": "Les amortissements (28) et dépréciations (29, 39, 49) sont classés avec l'actif mais ont un solde **créditeur** : ils viennent en déduction de la valeur brute de l'actif.",
-      "source": "cours"
-    },
-    {
-      "id": "ue4-bases-p010",
-      "titre": "Bilan et résultat dans le plan de comptes",
-      "regle": "Les classes 1 à 5 du PCG sont des comptes de bilan ; les classes 6 (charges) et 7 (produits) forment le compte de résultat.",
-      "source": "cours"
-    },
-    {
-      "id": "ue4-bases-p011",
-      "titre": "TVA hors du résultat",
-      "regle": "Achats et ventes sont enregistrés en charge ou en produit **hors taxe** ; la TVA déductible est une créance sur l'État, la TVA collectée une dette, et le tiers est enregistré TTC.",
-      "source": "cours"
-    },
-    {
-      "id": "ue4-bases-p012",
-      "titre": "Règlements sans effet sur le résultat",
-      "regle": "Payer un fournisseur ou encaisser un client éteint une dette ou une créance contre de la trésorerie : le résultat ne bouge pas.",
-      "source": "cours"
-    },
-    {
-      "id": "ue4-bases-p013",
-      "titre": "Définition de l'amortissement",
-      "regle": "L'amortissement constate la consommation prévue et **irréversible** d'une immobilisation, répartie sur sa durée d'utilisation, au prorata temporis la première année.",
-      "source": "cours"
-    },
-    {
-      "id": "ue4-bases-p014",
-      "titre": "Définition de la dépréciation",
-      "regle": "La dépréciation constate une perte de valeur **probable et réversible** d'un actif (créance douteuse, stock, titres) ; elle peut être reprise. Celle d'une créance se calcule sur le montant HT.",
-      "source": "cours"
-    },
-    {
-      "id": "ue4-bases-p015",
-      "titre": "Définition de la provision",
-      "regle": "Une provision est un passif dont l'échéance ou le montant n'est pas fixé de façon précise ; elle suppose une obligation existant à la clôture et une sortie de ressources probable.",
-      "source": "art. 322-1 PCG"
-    },
-    {
-      "id": "ue4-bases-p016",
-      "titre": "Variation de stock et résultat",
-      "regle": "La variation de stock est égale au stock initial moins le stock final : un stock qui **augmente** diminue les charges et augmente le résultat.",
-      "source": "cours"
-    },
-    {
-      "id": "ue4-bases-p017",
-      "titre": "Charges constatées d'avance",
-      "regle": "La part d'une charge payée qui concerne l'exercice suivant est retirée des charges et inscrite à l'actif ; l'écriture est contrepassée à l'ouverture de l'exercice suivant.",
-      "source": "cours"
-    },
-    {
-      "id": "ue4-bases-p018",
-      "titre": "Valeur nette comptable",
-      "regle": "La valeur nette comptable d'un actif est égale à sa valeur brute diminuée des amortissements et des dépréciations.",
-      "source": "cours"
-    },
-    {
-      "id": "ue4-bases-p019",
-      "titre": "Résultat de cession d'une immobilisation",
-      "regle": "La plus ou moins-value de cession est égale au prix de cession moins la valeur nette comptable, après avoir doté l'amortissement de l'exercice jusqu'à la date de cession.",
-      "source": "cours"
-    },
-    {
-      "id": "ue4-bases-p020",
-      "titre": "Crédit-bail dans les comptes sociaux",
-      "regle": "Dans les comptes sociaux, le bien pris en crédit-bail n'est pas à l'actif, faute de propriété, et chaque loyer est une charge de l'exercice.",
-      "source": "cours"
-    },
-    {
-      "id": "ue4-bases-p021",
-      "titre": "Crédit-bail en consolidation",
-      "regle": "En consolidation, le bien loué est inscrit à l'actif et amorti, avec une dette en contrepartie ; le loyer est remplacé par une dotation aux amortissements et des intérêts. La **réalité économique** prime sur la forme juridique.",
+      "titre": "Crédit-bail : comptes sociaux et consolidés",
+      "regle": "Le traitement dépend des comptes :\n- comptes sociaux : bien hors de l'actif, faute de propriété ; chaque loyer est une charge\n- consolidation : bien à l'actif et amorti, dette en contrepartie ; loyer remplacé par amortissement et intérêts, la **réalité économique** primant sur la forme juridique",
       "source": "ANC 2020-01 ; IFRS 16"
     },
     {
-      "id": "ue4-bases-p022",
-      "titre": "Affectation du résultat",
-      "regle": "Le bénéfice de l'exercice est affecté par les associés en réserves, qui restent dans les capitaux propres, et en dividendes, qui deviennent une dette envers les associés.",
-      "source": "cours"
-    },
-    {
-      "id": "ue4-bases-p023",
-      "titre": "Subvention d'investissement",
-      "regle": "Dans les comptes sociaux, la subvention d'investissement est inscrite en capitaux propres, puis reprise en résultat au rythme de l'amortissement du bien financé.",
-      "source": "cours"
-    },
-    {
-      "id": "ue4-bases-p024",
-      "titre": "Amortissement dérogatoire",
-      "regle": "L'amortissement dérogatoire est une charge purement fiscale, inscrite en provisions réglementées dans les capitaux propres ; la consolidation l'élimine, avec un impôt différé.",
+      "id": "ue4-bases-p008",
+      "titre": "Capitaux propres : résultat, subvention, dérogatoire",
+      "regle": "Éléments propres aux capitaux propres des comptes sociaux :\n- bénéfice affecté en réserves (capitaux propres) ou en dividendes (dette envers les associés)\n- subvention d'investissement en capitaux propres, reprise en résultat au rythme de l'amortissement du bien\n- amortissement dérogatoire : charge purement fiscale en provisions réglementées, éliminée en consolidation avec impôt différé",
       "source": "cours"
     }
   ]

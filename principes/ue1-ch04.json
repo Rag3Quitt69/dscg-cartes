@@ -4,231 +4,69 @@
   "principes": [
     {
       "id": "ue1-ch04-p001",
-      "titre": "Contrat en ligne soumis au droit commun",
-      "regle": "Le contrat conclu par voie électronique reste soumis aux conditions de validité du droit commun (consentement, capacité, contenu licite et certain). Le Code civil et le Code de la consommation y **ajoutent** des règles propres.",
-      "source": "art. 1127-1 s. C. civ."
+      "titre": "Formation du contrat électronique",
+      "regle": "Le contrat en ligne reste soumis au droit commun (consentement, capacité, contenu licite et certain), avec des règles propres :\n- **double clic** : le client vérifie le détail et le prix total et corrige ses erreurs avant de confirmer\n- accusé de réception électronique de la commande sans délai injustifié\n- CGV opposables seulement si **connues et acceptées** avant la commande (un lien en pied de page ne suffit pas)\n- exceptions : entre professionnels par convention, ou contrat conclu exclusivement par courriels ; jamais face à un consommateur sur un site",
+      "source": "art. 1119 et 1127-1 à 1127-3 C. civ."
     },
     {
       "id": "ue1-ch04-p002",
-      "titre": "Règle du double clic",
-      "regle": "Le contrat électronique n'est valablement conclu que si le client a pu **vérifier le détail et le prix total** de sa commande et corriger ses erreurs, avant de la confirmer.",
-      "source": "art. 1127-2 C. civ."
+      "titre": "Commande par un consommateur",
+      "regle": "Face à un consommateur, le professionnel doit :\n- libeller le bouton final « commande avec obligation de paiement » ou formule analogue\n- confirmer le contrat sur **support durable** (courriel, PDF ; pas une page web modifiable) au plus tard à la livraison ou avant le service, avec le formulaire de rétractation\n- manquement : amende administrative DGCCRF jusqu'à 15 000 € (personne physique) ou 75 000 € (personne morale)",
+      "source": "art. liminaire, L. 221-13, L. 221-14 et L. 242-10 C. consom."
     },
     {
       "id": "ue1-ch04-p003",
-      "titre": "Accusé de réception de la commande",
-      "regle": "L'auteur de l'offre accuse réception de la commande par voie électronique, **sans délai injustifié**. Commande et accusé de réception sont reçus dès que le destinataire peut y avoir accès.",
-      "source": "art. 1127-2 C. civ."
+      "titre": "Preuve et signature électroniques",
+      "regle": "L'écrit électronique a la **même force probante** que le papier si l'auteur est identifié et l'intégrité garantie. La signature identifie l'auteur et exprime son consentement :\n- signature **qualifiée** : présumée fiable jusqu'à preuve contraire, équivaut à la manuscrite\n- signature simple ou avancée : recevable, mais celui qui l'invoque prouve la fiabilité du procédé\n- contrat d'au moins **120 €** : conservation 10 ans par le professionnel (obligation de preuve, pas condition de validité)",
+      "source": "art. 1366 et 1367 C. civ. ; décret n° 2017-1416 du 28 sept. 2017 ; art. 25 règl. (UE) n° 910/2014 (eIDAS) ; art. L. 213-1 et D. 213-1 C. consom."
     },
     {
       "id": "ue1-ch04-p004",
-      "titre": "Exceptions au double clic",
-      "regle": "Entre **professionnels**, une convention peut écarter le double clic et l'information sur les étapes ; ces règles ne s'appliquent pas non plus aux contrats conclus exclusivement par **courriels**. Jamais face à un consommateur sur un site.",
-      "source": "art. 1127-3 C. civ."
+      "titre": "Livraison et résiliation en ligne",
+      "regle": "Exécution du contrat à distance :\n- sans date convenue, livraison au plus tard **30 jours** après la conclusion\n- en cas de retard : injonction de livrer dans un délai supplémentaire raisonnable, puis résolution par écrit et remboursement sous 14 jours\n- abonnement souscrit en ligne : fonctionnalité gratuite « résilier votre contrat », facile d'accès, sous peine d'amende administrative",
+      "source": "art. L. 215-1-1, L. 216-1, L. 216-6 et L. 216-7 C. consom."
     },
     {
       "id": "ue1-ch04-p005",
-      "titre": "Bouton de commande avec obligation de paiement",
-      "regle": "Face à un consommateur, le bouton final doit indiquer clairement l'obligation de payer, par la mention « commande avec obligation de paiement » ou une formule analogue. Un simple « Continuer » ne suffit pas.",
-      "source": "art. L. 221-14 C. consom."
+      "titre": "Droit de rétractation à distance",
+      "regle": "Le **consommateur** (pas la société qui achète pour son activité) dispose de **14 jours** pour se rétracter sans motif ni pénalité :\n- point de départ : réception du bien ou conclusion du contrat de service\n- exercice : formulaire type, déclaration non ambiguë ou fonctionnalité de rétractation en ligne gratuite (depuis le 19 juin 2026) ; la preuve lui incombe\n- remboursement sous 14 jours, livraison standard comprise ; frais de renvoi à sa charge s'il en a été informé\n- extension aux entreprises de 5 salariés au plus : seulement hors établissement",
+      "source": "art. L. 221-3, L. 221-18 et L. 221-21 à L. 221-24 C. consom."
     },
     {
       "id": "ue1-ch04-p006",
-      "titre": "Amende pour manquement aux règles de commande",
-      "regle": "Le professionnel qui manque à ses obligations d'information ou de bouton de paiement encourt une **amende administrative** prononcée par la DGCCRF : 15 000 € au plus pour une personne physique, 75 000 € pour une personne morale.",
-      "source": "art. L. 242-10 C. consom."
-    },
-    {
-      "id": "ue1-ch04-p007",
-      "titre": "Confirmation sur support durable",
-      "regle": "Le professionnel confirme le contrat à distance sur **support durable**, au plus tard à la livraison du bien ou avant le début du service, avec le formulaire de rétractation.",
-      "source": "art. L. 221-13 C. consom."
-    },
-    {
-      "id": "ue1-ch04-p008",
-      "titre": "Support durable",
-      "regle": "Tout instrument permettant de **stocker** une information adressée personnellement, de s'y reporter et de la reproduire à l'identique, comme un courriel ou un PDF. Une page web modifiable par le vendeur n'en est pas un.",
-      "source": "art. liminaire C. consom."
-    },
-    {
-      "id": "ue1-ch04-p009",
-      "titre": "Valeur probante de l'écrit électronique",
-      "regle": "L'écrit électronique a la **même force probante** que l'écrit papier, si son auteur peut être identifié et s'il est conservé dans des conditions qui garantissent son intégrité.",
-      "source": "art. 1366 C. civ."
-    },
-    {
-      "id": "ue1-ch04-p010",
-      "titre": "Fonctions de la signature",
-      "regle": "La signature **identifie** son auteur et manifeste son **consentement** aux obligations de l'acte. Électronique, elle repose sur un procédé fiable d'identification garantissant son lien avec l'acte.",
-      "source": "art. 1367 C. civ."
-    },
-    {
-      "id": "ue1-ch04-p011",
-      "titre": "Présomption de fiabilité de la signature qualifiée",
-      "regle": "Seule la signature électronique **qualifiée** (dispositif et certificat qualifiés) est présumée fiable, jusqu'à preuve contraire. Elle équivaut à la signature manuscrite.",
-      "source": "art. 1367 C. civ. ; décret n° 2017-1416 du 28 sept. 2017"
-    },
-    {
-      "id": "ue1-ch04-p012",
-      "titre": "Signature simple ou avancée",
-      "regle": "Une signature électronique simple ou avancée est recevable en justice, mais sans présomption : **celui qui l'invoque** doit prouver la fiabilité du procédé.",
-      "source": "art. 25 règl. (UE) n° 910/2014 (eIDAS)"
-    },
-    {
-      "id": "ue1-ch04-p013",
-      "titre": "Délai de livraison par défaut",
-      "regle": "Sans date convenue, le professionnel livre sans retard injustifié et **au plus tard 30 jours** après la conclusion du contrat.",
-      "source": "art. L. 216-1 C. consom."
-    },
-    {
-      "id": "ue1-ch04-p014",
-      "titre": "Résolution pour retard de livraison",
-      "regle": "En cas de retard, le consommateur enjoint au professionnel de livrer dans un **délai supplémentaire raisonnable**, puis peut résoudre le contrat par écrit faute de livraison. Il est remboursé sous 14 jours.",
-      "source": "art. L. 216-6 et L. 216-7 C. consom."
-    },
-    {
-      "id": "ue1-ch04-p015",
-      "titre": "Conservation du contrat d'au moins 120 €",
-      "regle": "Le professionnel conserve pendant **10 ans** l'écrit d'un contrat électronique d'au moins 120 € et en garantit l'accès au consommateur. C'est une obligation de preuve, **pas une condition de validité**.",
-      "source": "art. L. 213-1 et D. 213-1 C. consom."
-    },
-    {
-      "id": "ue1-ch04-p016",
-      "titre": "Résiliation en ligne des abonnements",
-      "regle": "Un contrat souscrit en ligne doit pouvoir être résilié par une **fonctionnalité gratuite** « résilier votre contrat », facile d'accès ; le professionnel confirme la date de fin. À défaut : amende administrative.",
-      "source": "art. L. 215-1-1 C. consom."
-    },
-    {
-      "id": "ue1-ch04-p017",
-      "titre": "Droit de rétractation à distance",
-      "regle": "Le consommateur qui contracte à distance dispose de **14 jours** pour se rétracter, sans motif ni pénalité, à compter de la réception du bien ou de la conclusion du contrat de service.",
-      "source": "art. L. 221-18 C. consom."
-    },
-    {
-      "id": "ue1-ch04-p018",
-      "titre": "Exercice de la rétractation",
-      "regle": "Le consommateur se rétracte par le formulaire type, par toute déclaration dénuée d'ambiguïté ou par la **fonctionnalité de rétractation** en ligne, gratuite, exigée depuis le 19 juin 2026. Il prouve qu'il s'est rétracté.",
-      "source": "art. L. 221-21 et L. 221-22 C. consom."
-    },
-    {
-      "id": "ue1-ch04-p019",
-      "titre": "Remboursement après rétractation",
-      "regle": "Le professionnel rembourse sous **14 jours**, livraison standard comprise ; pour un bien, il peut attendre sa récupération ou la preuve de son expédition. Les frais de renvoi restent au consommateur s'il en a été informé.",
-      "source": "art. L. 221-23 et L. 221-24 C. consom."
-    },
-    {
-      "id": "ue1-ch04-p020",
-      "titre": "Exceptions au droit de rétractation",
-      "regle": "Pas de rétractation notamment pour un bien sur mesure ou périssable, un contenu numérique téléchargé avec accord exprès et renonciation, un service pleinement exécuté avec renonciation, ou un loisir ou hébergement à date fixe.",
+      "titre": "Exceptions à la rétractation",
+      "regle": "Pas de rétractation notamment pour :\n- un bien sur mesure ou périssable\n- un contenu numérique téléchargé avec accord exprès et renonciation\n- un service pleinement exécuté avec renonciation\n- un loisir ou un hébergement à date fixe",
       "source": "art. L. 221-28 C. consom."
     },
     {
-      "id": "ue1-ch04-p021",
-      "titre": "Rétractation réservée au consommateur",
-      "regle": "À distance, seul le **consommateur** a un droit de rétractation : la société qui achète pour son activité n'en a pas. L'extension aux entreprises de 5 salariés au plus vise seulement les contrats hors établissement.",
-      "source": "art. L. 221-3 C. consom."
+      "id": "ue1-ch04-p007",
+      "titre": "Nom de domaine",
+      "regle": "Le nom de domaine est attribué au **premier demandeur**, mais ne neutralise pas les droits antérieurs : s'il porte atteinte à un droit de propriété intellectuelle ou de la personnalité, il peut être supprimé ou transféré par l'AFNIC ou le juge, sauf **intérêt légitime et bonne foi** du titulaire.",
+      "source": "art. L. 45-1 s., L. 45-2 et L. 45-6 CPCE"
     },
     {
-      "id": "ue1-ch04-p022",
-      "titre": "Attribution du nom de domaine",
-      "regle": "Le nom de domaine est attribué au **premier demandeur**, pour une durée renouvelable, mais son enregistrement ne neutralise pas les droits antérieurs des tiers.",
-      "source": "art. L. 45-1 s. CPCE"
+      "id": "ue1-ch04-p008",
+      "titre": "Marque et contrefaçon",
+      "regle": "La marque est protégée selon le **principe de spécialité** :\n- pour les produits et services désignés et similaires, sauf marque renommée protégée au-delà\n- contrefaçon : usage non autorisé dans la vie des affaires d'un signe identique pour des produits identiques, ou similaire avec risque de confusion",
+      "source": "art. L. 713-2, L. 713-3 et L. 716-4 CPI"
     },
     {
-      "id": "ue1-ch04-p023",
-      "titre": "Suppression ou transfert du nom de domaine",
-      "regle": "Un nom de domaine « .fr » qui porte atteinte à un droit de propriété intellectuelle ou de la personnalité peut être supprimé ou transféré, sauf **intérêt légitime et bonne foi** de son titulaire, devant l'AFNIC ou le juge.",
-      "source": "art. L. 45-2 et L. 45-6 CPCE"
+      "id": "ue1-ch04-p009",
+      "titre": "Droit d'auteur sur un site ou un logiciel",
+      "regle": "L'œuvre est protégée dès sa création, sans dépôt, si elle est **originale** (empreinte de la personnalité ; le coût est indifférent) :\n- le client qui fait créer un site n'acquiert les droits que par **cession écrite** (chaque droit, étendue, destination, lieu, durée)\n- logiciel créé par un salarié dans ses fonctions : droits dévolus automatiquement à l'employeur, sauf stipulation contraire\n- droit moral sur un logiciel : opposition à une modification seulement si elle nuit à l'honneur ou à la réputation",
+      "source": "art. L. 111-1, L. 112-1, L. 113-9, L. 121-7, L. 131-2 et L. 131-3 CPI"
     },
     {
-      "id": "ue1-ch04-p024",
-      "titre": "Principe de spécialité de la marque",
-      "regle": "La marque n'est protégée que pour les produits et services désignés au dépôt et les produits similaires, sauf la **marque renommée**, protégée au-delà.",
-      "source": "art. L. 713-2 et L. 713-3 CPI"
+      "id": "ue1-ch04-p010",
+      "titre": "Concurrence déloyale et parasitisme",
+      "regle": "Ces actions reposent sur la responsabilité civile, même sans droit privatif :\n- concurrence déloyale : **faute** contraire aux usages loyaux, préjudice, lien de causalité\n- parasitisme : profiter des efforts d'autrui ; la victime identifie une **valeur économique individualisée** et la volonté d'en profiter, sans confusion ni concurrence exigée\n- cumul possible avec la contrefaçon si préjudice distinct (nom de domaine, nom commercial), sans double indemnisation",
+      "source": "art. 1240 C. civ. ; Com., 26 juin 2024 ; Com., 26 mars 2025 (Meta c/ Cargo Media)"
     },
     {
-      "id": "ue1-ch04-p025",
-      "titre": "Contrefaçon de marque",
-      "regle": "Constitue une contrefaçon l'usage sans autorisation, dans la vie des affaires, d'un signe **identique** pour des produits identiques, ou **similaire** avec risque de confusion.",
-      "source": "art. L. 713-2 et L. 716-4 CPI"
-    },
-    {
-      "id": "ue1-ch04-p026",
-      "titre": "Naissance du droit d'auteur",
-      "regle": "Une œuvre de l'esprit est protégée du seul fait de sa création, sans dépôt, si elle est **originale** (empreinte de la personnalité de l'auteur). L'investissement ou le coût ne sont pas des conditions.",
-      "source": "art. L. 111-1 et L. 112-1 CPI"
-    },
-    {
-      "id": "ue1-ch04-p027",
-      "titre": "Concurrence déloyale",
-      "regle": "L'action en concurrence déloyale repose sur la responsabilité civile : une **faute** contraire aux usages loyaux du commerce, un préjudice et un lien de causalité, même sans droit privatif.",
-      "source": "art. 1240 C. civ."
-    },
-    {
-      "id": "ue1-ch04-p028",
-      "titre": "Parasitisme économique",
-      "regle": "Le parasitisme consiste à se placer dans le sillage d'autrui pour profiter de ses efforts. La victime identifie une **valeur économique individualisée** et prouve la volonté du tiers d'en profiter, sans qu'une confusion ou une concurrence soit exigée.",
-      "source": "Com., 26 juin 2024"
-    },
-    {
-      "id": "ue1-ch04-p029",
-      "titre": "Cumul contrefaçon et concurrence déloyale",
-      "regle": "Un même acte peut être une contrefaçon de marque et une concurrence déloyale s'il atteint aussi le nom de domaine ou le nom commercial : préjudice distinct, sans double indemnisation.",
-      "source": "Com., 26 mars 2025 (Meta c/ Cargo Media)"
-    },
-    {
-      "id": "ue1-ch04-p030",
-      "titre": "Opposabilité des CGV au consommateur",
-      "regle": "Les CGV ne sont opposables au client que s'il les a **connues et acceptées** avant la commande ; un simple lien en pied de page ne suffit pas.",
-      "source": "art. 1119 C. civ."
-    },
-    {
-      "id": "ue1-ch04-p031",
-      "titre": "Absence d'obligation générale de surveillance",
-      "regle": "L'hébergeur n'a **aucune obligation générale de surveillance** des contenus qu'il stocke ni de recherche active des activités illicites.",
-      "source": "art. 8 règl. (UE) 2022/2065 (DSA)"
-    },
-    {
-      "id": "ue1-ch04-p032",
-      "titre": "Responsabilité limitée de l'hébergeur",
-      "regle": "L'hébergeur n'est pas responsable d'un contenu illicite s'il n'en avait pas connaissance, ou si, dès qu'il en a eu connaissance, il a agi **promptement** pour le retirer ou le rendre inaccessible.",
-      "source": "art. 6 règl. (UE) 2022/2065 (DSA)"
-    },
-    {
-      "id": "ue1-ch04-p033",
-      "titre": "Signalement d'un contenu illicite",
-      "regle": "Le signalement donne connaissance à l'hébergeur s'il est assez précis : **emplacement exact** du contenu, motifs de son illicéité, identité du notifiant et déclaration de bonne foi.",
-      "source": "art. 16 règl. (UE) 2022/2065 (DSA)"
-    },
-    {
-      "id": "ue1-ch04-p034",
-      "titre": "Pas de blocage préventif des remises en ligne",
-      "regle": "On ne peut pas imposer à l'hébergeur d'empêcher toute remise en ligne future d'un contenu retiré : chaque nouvelle mise en ligne exige un **nouveau signalement**.",
-      "source": "Cass. 1re civ., 12 juill. 2012"
-    },
-    {
-      "id": "ue1-ch04-p035",
-      "titre": "Hébergeur ou éditeur",
-      "regle": "Modérer ne fait pas perdre la qualité d'hébergeur. Celui qui joue un **rôle actif** sur le contenu (le choisit, le rédige, le met en avant) est éditeur et répond pleinement, civilement et pénalement, de ce qu'il publie.",
-      "source": "cours"
-    },
-    {
-      "id": "ue1-ch04-p036",
-      "titre": "Cession écrite des droits d'auteur",
-      "regle": "Le client qui fait créer un site n'acquiert les droits patrimoniaux que par une **cession écrite** mentionnant chaque droit cédé, son étendue, sa destination, son lieu et sa durée.",
-      "source": "art. L. 131-2 et L. 131-3 CPI"
-    },
-    {
-      "id": "ue1-ch04-p037",
-      "titre": "Logiciel créé par un salarié",
-      "regle": "Les droits patrimoniaux sur le logiciel créé par un salarié dans ses fonctions ou sur instructions de l'employeur sont **dévolus automatiquement** à l'employeur, sans écrit, sauf stipulation contraire.",
-      "source": "art. L. 113-9 CPI"
-    },
-    {
-      "id": "ue1-ch04-p038",
-      "titre": "Droit moral sur le logiciel",
-      "regle": "Pour un logiciel, l'auteur ne peut s'opposer à une modification que si elle nuit à son **honneur** ou à sa **réputation** ; le droit au respect est plus fort pour le graphisme.",
-      "source": "art. L. 121-7 CPI"
+      "id": "ue1-ch04-p011",
+      "titre": "Responsabilité de l'hébergeur",
+      "regle": "L'hébergeur n'a **aucune obligation générale de surveillance** et sa responsabilité est limitée :\n- il ne répond d'un contenu illicite que si, en ayant connaissance, il n'a pas agi **promptement** pour le retirer\n- le signalement doit être précis : emplacement exact, motifs, identité du notifiant, bonne foi\n- pas de blocage préventif des remises en ligne : chaque nouvelle mise en ligne exige un nouveau signalement\n- celui qui joue un **rôle actif** sur le contenu est éditeur et répond pleinement ; modérer ne fait pas perdre la qualité d'hébergeur",
+      "source": "art. 6, 8 et 16 règl. (UE) 2022/2065 (DSA) ; Cass. 1re civ., 12 juill. 2012"
     }
   ]
 }
