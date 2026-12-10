@@ -2,11 +2,13 @@ import { chapterLabel } from '../cards/catalog.ts';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { FicheDoneBox } from '../components/FicheDoneBox.tsx';
+import { PrincipeCards } from '../components/PrincipeCards.tsx';
 import { themeStyle } from '../components/themeStyle.ts';
 import { useAppData } from '../data/AppData.tsx';
 import { ficheUrl } from '../fiches/fiches.ts';
 import { prepareFiche, shareTheme } from '../fiches/frame.ts';
 import { ficheSections, toggleFicheDone } from '../fiches/library.ts';
+import { principesFor } from '../principes/load.ts';
 import { studyDayKey } from '../scheduler/day.ts';
 import { NotFound } from './NotFound.tsx';
 
@@ -41,6 +43,8 @@ export function FicheScreen() {
   const [failed, setFailed] = useState(false);
   const [ready, setReady] = useState(false);
   const [tocOpen, setTocOpen] = useState(false);
+  const [tab, setTab] = useState<'fiche' | 'principes'>('fiche');
+  const principes = principesFor(deckId);
   const sections = useMemo(() => (raw ? ficheSections(raw) : []), [raw]);
   const html = useMemo(() => (raw ? prepareFiche(raw, READER_CSS) : null), [raw]);
 
@@ -101,18 +105,43 @@ export function FicheScreen() {
             void updateSettings({ fichesFaites: toggleFicheDone(settings.fichesFaites, deckId, studyDayKey(new Date(), settings.dayStartHour)) })
           }
         />
-        {sections.length > 0 && (
+        {tab === 'fiche' && sections.length > 0 && (
           <button className="toc-btn" aria-expanded={tocOpen} onClick={() => setTocOpen((o) => !o)}>
             Sommaire
           </button>
         )}
       </header>
+      {principes.length > 0 && (
+        <div className="reader-tabs">
+          <div className="segmented" role="tablist" aria-label="Contenu de la fiche">
+            {(['fiche', 'principes'] as const).map((t) => (
+              <button
+                key={t}
+                type="button"
+                role="tab"
+                aria-selected={tab === t}
+                className={tab === t ? 'on' : ''}
+                onClick={() => {
+                  setTab(t);
+                  setTocOpen(false);
+                }}
+              >
+                {t === 'fiche' ? 'Fiche' : `Principes (${principes.length})`}
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
       <div className="reader-body">
-        {failed ? (
-          <p className="muted sheet-error">La fiche n’a pas pu s’ouvrir. Réessaie une fois connecté.</p>
-        ) : (
-          html && <iframe ref={frame} className={`reader-frame${ready ? ' ready' : ''}`} srcDoc={html} title={`Fiche : ${title}`} onLoad={onLoad} />
-        )}
+        {/* The fiche stays mounted under the principles, so it keeps its place. */}
+        <div className="reader-pane" hidden={tab !== 'fiche'}>
+          {failed ? (
+            <p className="muted sheet-error">La fiche n’a pas pu s’ouvrir. Réessaie une fois connecté.</p>
+          ) : (
+            html && <iframe ref={frame} className={`reader-frame${ready ? ' ready' : ''}`} srcDoc={html} title={`Fiche : ${title}`} onLoad={onLoad} />
+          )}
+        </div>
+        {tab === 'principes' && <PrincipeCards principes={principes} />}
         {tocOpen && (
           <>
             <button className="toc-backdrop" aria-label="Fermer le sommaire" onClick={() => setTocOpen(false)} />
