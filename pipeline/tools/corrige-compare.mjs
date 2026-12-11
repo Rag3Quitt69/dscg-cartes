@@ -11,9 +11,11 @@ const LAYOUT = ['Sources', 'Source', 'Statut', 'Légende'];
 /** Text without layout: no Markdown marks, escapes, entities or spacing. */
 export function flat(md) {
   return md
-    .replace(/&#10;/g, ' ')
+    .replace(/&#10;/g, '\n')
     .replace(/^\s*\|?(\s*:?-+:?\s*\|)+\s*$/gm, ' ')
-    .replace(/^\s*([-*+]|\d+[.)])\s+/gm, ' ')
+    .replace(/^\s*([-*+]|\d+\\?[.)])\s+/gm, ' ')
+    // An ordered list inside a box (table cell) is exported glued to the text before it: "peut :1\.  exiger".
+    .replace(/(?<=[:;.])\d+\\[.)]\s+/g, ' ')
     .replace(/[\\*#|`_]/g, '')
     .replace(/[\s  ]+/g, '');
 }
@@ -21,9 +23,9 @@ export function flat(md) {
 /** Words of the old text (punctuation-only tokens dropped), each without spacing. */
 export function words(md) {
   return md
-    .replace(/&#10;/g, ' ')
+    .replace(/&#10;/g, '\n')
     .replace(/^\s*\|?(\s*:?-+:?\s*\|)+\s*$/gm, ' ')
-    .replace(/^\s*([-*+]|\d+[.)])\s+/gm, ' ')
+    .replace(/^\s*([-*+]|\d+\\?[.)])\s+/gm, ' ')
     .replace(/[\\*#|`_]/g, ' ')
     .split(/[\s  ]+/)
     .filter((w) => /[\p{L}\p{N}]/u.test(w));

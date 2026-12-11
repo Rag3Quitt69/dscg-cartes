@@ -35,7 +35,7 @@ export function inline(src) {
 // ---------- Parsing into blocks ----------
 
 const TABLE_SEP = /^\|(\s*:?-+:?\s*\|)+\s*$/;
-const DIAGRAM = /[│└┘┌┐├┤┬┴┼─▶◀▼▲→←↓↑═║]/;
+const DIAGRAM = /[│└┘┌┐├┤┬┴┼─▶◀▼▲►◄→←↓↑═║]/;
 
 export function parse(md) {
   const lines = md.replace(/\r/g, '').split('\n');
@@ -66,11 +66,11 @@ export function parse(md) {
       blocks.push({ t: 'table', rows });
       continue;
     }
-    const li = /^(\s*)([-*+]|\d+[.)])\s+(.*)$/.exec(line);
+    const li = /^(\s*)([-*]|\d+[.)])\s+(.*)$/.exec(line);
     if (li) {
       const items = [];
       for (; i < lines.length; i++) {
-        const m = /^(\s*)([-*+]|\d+[.)])\s+(.*)$/.exec(lines[i]);
+        const m = /^(\s*)([-*]|\d+[.)])\s+(.*)$/.exec(lines[i]);
         if (!m) break;
         items.push({ level: Math.max(0, Math.floor((m[1].length - 2) / 2)), ordered: /\d/.test(m[2]), text: m[3] });
       }
@@ -79,18 +79,22 @@ export function parse(md) {
       continue;
     }
     // A bold-labelled sentence with arrows ("**Conclusion.** A → B") is prose, not a diagram.
-    if (DIAGRAM.test(line) && !/^\*\*/.test(line)) {
-      // A text diagram: Drive exports each of its lines as a paragraph, separated by empty lines.
-      const CONT = (l) => !/^\s*([-*+]|\d+[.)])\s+/.test(l) && (DIAGRAM.test(l) || /^\s+\S/.test(l) || /^\s*\\?\[/.test(l));
+    // A text diagram starts on a line with box-drawing characters or arrows, or on an indented line (Drive keeps
+    // the diagram's leading spaces; list items are not indented that way).
+    const CONT = (l) =>
+      l !== undefined && !!l.trim() && !/^\s*([-*]|\d+[.)])\s+/.test(l) && !/^\*\*/.test(l) &&
+      (DIAGRAM.test(l) || /^\s+\S/.test(l) || /^\s*\\?\[/.test(l));
+    if ((DIAGRAM.test(line) || /^\s+\S/.test(line)) && CONT(line)) {
       const pre = [];
       while (blocks.length && blocks[blocks.length - 1].t === 'p' && CONT(blocks[blocks.length - 1].text)) pre.unshift(blocks.pop().text);
+      // Drive separates the diagram's lines by empty lines; a line of spaces inside it is an empty diagram line.
+      const spacer = (k) => lines[k] !== undefined && lines[k].length > 0 && !lines[k].trim() &&
+        (CONT(lines[k + 1]) || (lines[k + 1] === '' && CONT(lines[k + 2])));
       for (; i < lines.length; i++) {
-        if (!lines[i].length) {
-          if (i + 1 < lines.length && lines[i + 1].trim() && CONT(lines[i + 1])) continue;
-          break;
-        }
-        if (!lines[i].trim() || !CONT(lines[i])) break;
-        pre.push(lines[i]);
+        if (CONT(lines[i])) { pre.push(lines[i]); continue; }
+        if (lines[i] === '' && (CONT(lines[i + 1]) || spacer(i + 1))) continue;
+        if (spacer(i)) { pre.push(''); continue; }
+        break;
       }
       i--;
       blocks.push({ t: 'pre', lines: pre });
