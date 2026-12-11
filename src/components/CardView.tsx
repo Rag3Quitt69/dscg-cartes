@@ -3,6 +3,7 @@ import { TYPE_LABELS } from '../cards/catalog.ts';
 import { splitCasAnswer, splitCasQuestion } from '../cards/richText.ts';
 import type { Card, Theme } from '../cards/types.ts';
 import { ficheUrl } from '../fiches/fiches.ts';
+import { AnswerText } from './AnswerText.tsx';
 import { FicheSheet } from './FicheSheet.tsx';
 import { JournalTable } from './JournalTable.tsx';
 import { RichText } from './RichText.tsx';
@@ -46,8 +47,11 @@ export function CardView({ card, theme, deckId, showAnswer, onReveal, chosen = n
       <div className="card-band" />
       <div className="card-body">
         <div className="card-tags">
-          <span className="label theme-tag">{theme.titre}</span>
-          {typeLabel && <span className="label">{typeLabel}</span>}
+          <span className="label theme-tag">
+            <span className="theme-dot" aria-hidden="true" />
+            {theme.titre}
+          </span>
+          {typeLabel && <span className="label type-tag">{typeLabel}</span>}
         </div>
         {casQuestion ? (
           <>
@@ -79,7 +83,7 @@ export function CardView({ card, theme, deckId, showAnswer, onReveal, chosen = n
                     <span className="qcm-text">
                       <RichText text={card.choix![i] ?? ''} />
                     </span>
-                    {showAnswer && i === card.bonne && <span className="qcm-mark">Bonne réponse</span>}
+                    {showAnswer && i === card.bonne && <span className="qcm-mark">✓ Bonne réponse</span>}
                     {showAnswer && i === chosen && i !== card.bonne && <span className="qcm-mark">Ton choix</span>}
                   </button>
                 </li>
@@ -89,6 +93,7 @@ export function CardView({ card, theme, deckId, showAnswer, onReveal, chosen = n
         )}
         {showAnswer && (
           <div className="answer">
+            <div className="answer-divider" aria-hidden="true"><span>Réponse</span></div>
             {card.journal && <JournalTable lines={card.journal} />}
             {casSteps ? (
               <ol className="cas-steps">
@@ -102,11 +107,15 @@ export function CardView({ card, theme, deckId, showAnswer, onReveal, chosen = n
                 ))}
               </ol>
             ) : (
-              <p>
-                <RichText text={card.reponse} />
+              <AnswerText text={card.reponse} />
+            )}
+            {card.source && (
+              <p className="answer-source">
+                <span aria-hidden="true">§</span>
+                <span className="visually-hidden">Source : </span>
+                {card.source}
               </p>
             )}
-            {card.source && <div className="answer-source">{card.source}</div>}
             {fiche && (
               <button className="fiche-link" onClick={() => setFicheOpen(true)}>
                 Voir dans la fiche

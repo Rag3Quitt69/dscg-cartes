@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { parseBold, splitCasAnswer, splitCasQuestion } from './richText.ts';
+import { isNumericCell, parseAnswer, parseBold, splitCasAnswer, splitCasQuestion } from './richText.ts';
 
 describe('parseBold', () => {
   it('keeps plain text and line breaks', () => {
@@ -46,5 +46,56 @@ describe('splitCasQuestion', () => {
 
   it('returns null for a one-paragraph question', () => {
     expect(splitCasQuestion('Que faire ?')).toBeNull();
+  });
+});
+
+describe('parseAnswer', () => {
+  it('keeps a plain answer as paragraphs, one per line', () => {
+    expect(parseAnswer('Non : le retrait empêche le contrat.\nMais il est **fautif**.')).toEqual([
+      { kind: 'text', text: 'Non : le retrait empêche le contrat.' },
+      { kind: 'text', text: 'Mais il est **fautif**.' },
+    ]);
+  });
+
+  it('turns "- " and "• " lines into one bullet list', () => {
+    expect(parseAnswer('Trois conditions :\n- un\n• deux\n- trois\nFin.')).toEqual([
+      { kind: 'text', text: 'Trois conditions :' },
+      { kind: 'bullets', items: ['un', 'deux', 'trois'] },
+      { kind: 'text', text: 'Fin.' },
+    ]);
+  });
+
+  it('turns consecutive numbered lines into steps, keeping the numbers', () => {
+    expect(parseAnswer('1. Comporter les éléments.\n2. Exprimer la volonté.')).toEqual([
+      { kind: 'steps', items: [{ n: 1, text: 'Comporter les éléments.' }, { n: 2, text: 'Exprimer la volonté.' }] },
+    ]);
+    // A single numbered line stays a paragraph.
+    expect(parseAnswer('2026. Une date.')).toEqual([{ kind: 'text', text: '2026. Une date.' }]);
+  });
+
+  it('reads "|" columns as a table and drops the separator line', () => {
+    expect(parseAnswer('Compte | Montant\n--- | ---\nStocks | 1 200 €\nTotal | 1 200 €')).toEqual([
+      { kind: 'table', rows: [['Compte', 'Montant'], ['Stocks', '1 200 €'], ['Total', '1 200 €']] },
+    ]);
+    expect(parseAnswer('A | B seul')).toEqual([{ kind: 'text', text: 'A | B seul' }]);
+  });
+
+  it('loses no text', () => {
+    const text = 'Intro\n- a **b**\n1. un\n2. deux\nX | 3\nY | 4\nFin';
+    const flat = parseAnswer(text)
+      .flatMap((b) =>
+        b.kind === 'text' ? [b.text] : b.kind === 'bullets' ? b.items : b.kind === 'steps' ? b.items.map((s) => s.text) : b.rows.flat(),
+      )
+      .join('');
+    expect(flat).toBe('Introa **b**undeuxX3Y4Fin');
+  });
+});
+
+describe('isNumericCell', () => {
+  it('spots amounts and percentages only', () => {
+    expect(isNumericCell('1 200 €')).toBe(true);
+    expect(isNumericCell('**12,5 %**')).toBe(true);
+    expect(isNumericCell('Stocks')).toBe(false);
+    expect(isNumericCell('Art. 1112')).toBe(false);
   });
 });

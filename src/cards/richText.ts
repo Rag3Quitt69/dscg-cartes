@@ -47,3 +47,56 @@ export function splitCasQuestion(text: string): { facts: string; ask: string } |
   if (at < 0) return null;
   return { facts: text.slice(0, at).trim(), ask: text.slice(at + 2).trim() };
 }
+
+export type AnswerBlock =
+  | { kind: 'text'; text: string }
+  | { kind: 'bullets'; items: string[] }
+  | { kind: 'steps'; items: { n: number; text: string }[] }
+  | { kind: 'table'; rows: string[][] };
+
+const BULLET = /^[-•]\s+(.*)$/;
+const NUMBERED = /^(\d{1,2})[.)]\s+(.*)$/;
+const isTableLine = (l: string) => l.includes('|') && l.split('|').filter((c) => c.trim()).length >= 2;
+const tableCells = (l: string) => l.replace(/^\s*\|/, '').replace(/\|\s*$/, '').split('|').map((c) => c.trim());
+
+/**
+ * Splits an answer into display blocks, without changing a character of its text: "- " or "• " lines become
+ * a bullet list, consecutive "1. " lines a numbered list (numbers kept), consecutive lines with "|" columns
+ * a table (a "---" separator line is dropped), anything else a paragraph. Blank lines are ignored.
+ */
+export function parseAnswer(text: string): AnswerBlock[] {
+  const blocks: AnswerBlock[] = [];
+  const lines = text.split('\n').map((l) => l.trim());
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i] ?? '';
+    if (!line) continue;
+    const last = blocks[blocks.length - 1];
+    const b = BULLET.exec(line);
+    if (b) {
+      if (last?.kind === 'bullets') last.items.push(b[1] ?? '');
+      else blocks.push({ kind: 'bullets', items: [b[1] ?? ''] });
+      continue;
+    }
+    const n = NUMBERED.exec(line);
+    const next = NUMBERED.exec(lines[i + 1] ?? '');
+    if (n && (last?.kind === 'steps' || next)) {
+      const item = { n: Number(n[1]), text: n[2] ?? '' };
+      if (last?.kind === 'steps') last.items.push(item);
+      else blocks.push({ kind: 'steps', items: [item] });
+      continue;
+    }
+    if (isTableLine(line) && (last?.kind === 'table' || isTableLine(lines[i + 1] ?? ''))) {
+      if (/^\|?[\s:|-]+$/.test(line)) continue;
+      if (last?.kind === 'table') last.rows.push(tableCells(line));
+      else blocks.push({ kind: 'table', rows: [tableCells(line)] });
+      continue;
+    }
+    blocks.push({ kind: 'text', text: line });
+  }
+  return blocks;
+}
+
+/** True for a cell that holds only a number or an amount (aligned right in tables). */
+export function isNumericCell(cell: string): boolean {
+  return /\d/.test(cell) && /^[−+-]?\s*[\d\s  ,.]+\s*(€|k€|K€|M€|%)?$/.test(cell.replace(/\*\*/g, '').trim());
+}
