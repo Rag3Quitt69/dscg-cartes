@@ -18,7 +18,12 @@ export interface Exercice {
   titre: string;
   enonce?: DriveDoc;
   corrige?: DriveDoc;
+  /** Status written in the corrigé: checked against the prof's correction, or still to be checked in class. */
+  statutCorrige?: StatutCorrige;
 }
+
+export type StatutCorrige = 'prof' | 'a-valider';
+export const STATUTS_CORRIGE: readonly StatutCorrige[] = ['prof', 'a-valider'];
 
 export interface ExercicesFile {
   schema: 1;
@@ -85,6 +90,11 @@ export function validateExercices(data: unknown): string[] {
     if (ex.enonce === undefined && ex.corrige === undefined)
       errors.push(`${where} : il faut au moins un énoncé ou un corrigé`);
     errors.push(...docErrors(where, 'enonce', ex.enonce), ...docErrors(where, 'corrige', ex.corrige));
+    if (ex.statutCorrige !== undefined) {
+      if (!STATUTS_CORRIGE.includes(ex.statutCorrige as StatutCorrige))
+        errors.push(`${where} : « statutCorrige » doit valoir "prof" ou "a-valider"`);
+      else if (ex.corrige === undefined) errors.push(`${where} : « statutCorrige » sans corrigé`);
+    }
 
     // The id must agree with the UE and chapter, so that it never needs renumbering.
     const m = typeof id === 'string' ? ID_RE.exec(id) : null;

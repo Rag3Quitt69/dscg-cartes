@@ -77,6 +77,37 @@ describe('validateExercices', () => {
   });
 });
 
+describe('statutCorrige', () => {
+  const corrige = { nom: 'C', url: 'https://docs.google.com/document/d/x/edit' };
+  it('is optional and accepts "prof" and "a-valider"', () => {
+    expect(
+      validateExercices({
+        schema: 1,
+        exercices: [
+          ex('ue4-ch03-ex01', 'UE4', 3, { corrige, statutCorrige: 'prof' }),
+          ex('ue4-ch03-ex02', 'UE4', 3, { corrige, statutCorrige: 'a-valider' }),
+          ex('ue4-ch03-ex03', 'UE4', 3, { corrige }),
+        ],
+      }),
+    ).toEqual([]);
+  });
+
+  it('rejects other values and a status without corrigé', () => {
+    expect(
+      validateExercices({
+        schema: 1,
+        exercices: [
+          { ...ex('ue4-ch03-ex01', 'UE4', 3, { corrige }), statutCorrige: 'valide' },
+          ex('ue4-ch03-ex02', 'UE4', 3, { statutCorrige: 'prof' }),
+        ],
+      }),
+    ).toEqual([
+      'ue4-ch03-ex01 : « statutCorrige » doit valoir "prof" ou "a-valider"',
+      'ue4-ch03-ex02 : « statutCorrige » sans corrigé',
+    ]);
+  });
+});
+
 describe('exerciseShelves', () => {
   const tree = [ue('UE4', [deck('ue4-ch00', 'UE4', 0, 'Prérequis'), deck('ue4-ch02', 'UE4', 2, 'Intro conso')])];
 
