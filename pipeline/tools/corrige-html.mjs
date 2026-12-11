@@ -36,6 +36,8 @@ export function inline(src) {
 
 const TABLE_SEP = /^\|(\s*:?-+:?\s*\|)+\s*$/;
 const DIAGRAM = /[│└┘┌┐├┤┬┴┼─▶◀▼▲►◄→←↓↑═║]/;
+// Only frame characters start a diagram: a sentence with an arrow ("60 % > 50 % → contrôle") stays prose.
+const FRAME = /[│└┘┌┐├┤┬┴┼─▶◀▼▲►◄═║]/;
 
 export function parse(md) {
   const lines = md.replace(/\r/g, '').split('\n');
@@ -84,7 +86,7 @@ export function parse(md) {
     const CONT = (l) =>
       l !== undefined && !!l.trim() && !/^\s*([-*]|\d+[.)])\s+/.test(l) && !/^\*\*/.test(l) &&
       (DIAGRAM.test(l) || /^\s+\S/.test(l) || /^\s*\\?\[/.test(l));
-    if ((DIAGRAM.test(line) || /^\s+\S/.test(line)) && CONT(line)) {
+    if ((FRAME.test(line) || /^\s+\S/.test(line)) && CONT(line)) {
       const pre = [];
       while (blocks.length && blocks[blocks.length - 1].t === 'p' && CONT(blocks[blocks.length - 1].text)) pre.unshift(blocks.pop().text);
       // Drive separates the diagram's lines by empty lines; a line of spaces inside it is an empty diagram line.
