@@ -1,0 +1,564 @@
+{
+ "schema": 1,
+ "deck": {
+  "id": "ue6-ch08",
+  "ue": "UE6",
+  "ueTitre": "Anglais des affaires",
+  "chapitre": 8,
+  "titre": "Le discours indirect (reported speech)",
+  "themes": [
+   {
+    "id": "temps",
+    "titre": "Le recul des temps",
+    "couleur": "sarcelle",
+    "ordre": 1
+   },
+   {
+    "id": "reperes",
+    "titre": "Pronoms, temps et lieu",
+    "couleur": "bleu",
+    "ordre": 2
+   },
+   {
+    "id": "saytell",
+    "titre": "Say ou tell",
+    "couleur": "violet",
+    "ordre": 3
+   },
+   {
+    "id": "questions",
+    "titre": "Questions et consignes rapportées",
+    "couleur": "vert",
+    "ordre": 4
+   },
+   {
+    "id": "prepositions",
+    "titre": "Révision : verbes et adjectifs + préposition",
+    "couleur": "rouge",
+    "ordre": 5
+   }
+  ]
+ },
+ "cards": [
+  {
+   "id": "ue6-ch08-001",
+   "theme": "temps",
+   "type": "regle",
+   "question": "À quoi sert le discours indirect (reported speech) ?",
+   "reponse": "Rapporter **ce qu'une personne a dit** sans reprendre ses mots exacts : compte rendu de réunion, propos d'un client, décision de la direction.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-002",
+   "theme": "temps",
+   "type": "regle",
+   "question": "Quand le temps du verbe recule-t-il au discours indirect ?",
+   "reponse": "Quand le verbe introducteur est **au passé** (said, told, explained, asked) : le temps recule **d'un cran**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-003",
+   "theme": "temps",
+   "type": "regle",
+   "question": "Discours indirect : que devient le present simple ?",
+   "reponse": "Il devient **past simple** : \"Sales increase.\" → He said that sales **increased**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-004",
+   "theme": "temps",
+   "type": "regle",
+   "question": "Discours indirect : que devient le present continuous ?",
+   "reponse": "Il devient **past continuous** : \"We are checking the accounts.\" → She said they **were checking** the accounts.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-005",
+   "theme": "temps",
+   "type": "regle",
+   "question": "Discours indirect : que devient le present perfect ?",
+   "reponse": "Il devient **past perfect** : \"We have completed the audit.\" → He said they **had completed** the audit.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-006",
+   "theme": "temps",
+   "type": "regle",
+   "question": "Discours indirect : que devient le past simple ?",
+   "reponse": "Il devient **past perfect** : \"We signed the contract.\" → She said they **had signed** the contract.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-007",
+   "theme": "temps",
+   "type": "regle",
+   "question": "Discours indirect : que devient le past perfect ?",
+   "reponse": "Il **ne change pas** : c'est le temps le plus ancien, il ne peut plus reculer.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-008",
+   "theme": "temps",
+   "type": "regle",
+   "question": "Discours indirect : que deviennent will, can et must ?",
+   "reponse": "**will → would**, **can → could**, **must → had to** (obligation).",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-009",
+   "theme": "temps",
+   "type": "regle",
+   "question": "Discours indirect : que deviennent may et have to ?",
+   "reponse": "**may → might**, **have to → had to**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-010",
+   "theme": "temps",
+   "type": "regle",
+   "question": "Quels modaux ne changent pas au discours indirect ?",
+   "reponse": "**would, could, should, might, ought to** restent identiques.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-011",
+   "theme": "temps",
+   "type": "regle",
+   "question": "Peut-on garder le présent au discours indirect après « said » ?",
+   "reponse": "Oui, si l'information est **toujours vraie** ou générale : He said that the company **employs** 200 people.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-012",
+   "theme": "temps",
+   "type": "qcm",
+   "question": "« \"I don't agree.\" » → He said he ___ agree.",
+   "reponse": "**don't** devient **didn't**, le verbe reste à la base : he **didn't agree**.",
+   "source": "",
+   "choix": [
+    "doesn't",
+    "didn't",
+    "hadn't",
+    "wasn't"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch08-013",
+   "theme": "temps",
+   "type": "qcm",
+   "question": "« \"We will reduce costs.\" » → He said that they ___ costs.",
+   "reponse": "**will → would** : they **would reduce** costs.",
+   "source": "",
+   "choix": [
+    "will reduce",
+    "would reduce",
+    "reduced",
+    "had reduced"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch08-014",
+   "theme": "temps",
+   "type": "qcm",
+   "question": "« \"I have finished the report.\" » → She said she ___ the report.",
+   "reponse": "Present perfect → **past perfect** : had finished.",
+   "source": "",
+   "choix": [
+    "has finished",
+    "had finished",
+    "finished",
+    "have finished"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch08-015",
+   "theme": "temps",
+   "type": "cas",
+   "question": "Rapporte : « \"We can meet the deadline.\" » (He said…)",
+   "reponse": "**He said that they could meet the deadline.**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-016",
+   "theme": "temps",
+   "type": "cas",
+   "question": "Rapporte : « \"We are preparing the annual accounts.\" » (She said…)",
+   "reponse": "**She said that they were preparing the annual accounts.**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-017",
+   "theme": "temps",
+   "type": "cas",
+   "question": "Rapporte : « \"We lost a major client.\" » (He said…)",
+   "reponse": "**He said that they had lost a major client.**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-018",
+   "theme": "temps",
+   "type": "cas",
+   "question": "Rapporte : « \"We must file the tax return.\" » (She said…)",
+   "reponse": "**She said that they had to file the tax return.**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-019",
+   "theme": "temps",
+   "type": "memo",
+   "question": "Comment retenir ce qui change au discours indirect ?",
+   "reponse": "Trois choses bougent : le **temps** (recule d'un cran), le **pronom**, les **repères** de temps et de lieu.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-020",
+   "theme": "reperes",
+   "type": "regle",
+   "question": "Discours indirect : comment changent les pronoms ?",
+   "reponse": "Ils suivent **la personne qui rapporte** : I → he / she, we → they, my → his / her, our → their.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-021",
+   "theme": "reperes",
+   "type": "regle",
+   "question": "Discours indirect : que devient « you » quand c'est à moi qu'on parlait ?",
+   "reponse": "**I** ou **me** : \"I'll call you.\" → She said she would call **me**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-022",
+   "theme": "reperes",
+   "type": "regle",
+   "question": "Discours indirect : que deviennent today et now ?",
+   "reponse": "**today → that day**, **now → then**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-023",
+   "theme": "reperes",
+   "type": "regle",
+   "question": "Discours indirect : que deviennent yesterday et tomorrow ?",
+   "reponse": "**yesterday → the day before** (the previous day), **tomorrow → the following day** (the next day).",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-024",
+   "theme": "reperes",
+   "type": "regle",
+   "question": "Discours indirect : que deviennent last week et next month ?",
+   "reponse": "**last week → the previous week**, **next month → the following month**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-025",
+   "theme": "reperes",
+   "type": "regle",
+   "question": "Discours indirect : que deviennent here, this et these ?",
+   "reponse": "**here → there**, **this → that**, **these → those**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-026",
+   "theme": "reperes",
+   "type": "regle",
+   "question": "Discours indirect : que devient « two days ago » ?",
+   "reponse": "**two days before**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-027",
+   "theme": "reperes",
+   "type": "qcm",
+   "question": "« \"I'll send it tomorrow.\" » → He said he would send it ___.",
+   "reponse": "**tomorrow → the following day** (ou the next day).",
+   "source": "",
+   "choix": [
+    "tomorrow",
+    "the following day",
+    "the day before",
+    "yesterday"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch08-028",
+   "theme": "reperes",
+   "type": "cas",
+   "question": "Rapporte : « \"We will open an office next year.\" » (The CEO said…)",
+   "reponse": "**The CEO said that they would open an office the following year.**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-029",
+   "theme": "reperes",
+   "type": "cas",
+   "question": "Rapporte : « \"I sent the invoice yesterday.\" » (She said…)",
+   "reponse": "**She said that she had sent the invoice the day before.**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-030",
+   "theme": "saytell",
+   "type": "regle",
+   "question": "Quelle construction avec « say » ?",
+   "reponse": "**say + (that) + phrase** : The accountant said (that) the figures were incorrect. Avec une personne : **say to** somebody.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-031",
+   "theme": "saytell",
+   "type": "regle",
+   "question": "Quelle construction avec « tell » ?",
+   "reponse": "**tell + personne + (that) + phrase** : She told **the manager** that the figures were incorrect.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-032",
+   "theme": "saytell",
+   "type": "regle",
+   "question": "Pourquoi « He told that the figures were wrong » est-il faux ?",
+   "reponse": "**Tell** exige la personne : He told **us** that… (ou He **said** that…).",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-033",
+   "theme": "saytell",
+   "type": "regle",
+   "question": "Pourquoi « He said me he was tired » est-il faux ?",
+   "reponse": "**Say** n'a pas de complément de personne : He **said** he was tired, ou He **told me** he was tired.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-034",
+   "theme": "saytell",
+   "type": "regle",
+   "question": "Le mot « that » est-il obligatoire après said ou told ?",
+   "reponse": "**Non** : He said (that) he was tired. Les deux sont corrects.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-035",
+   "theme": "saytell",
+   "type": "qcm",
+   "question": "Jack ___ me that you were ill.",
+   "reponse": "Une personne suit (me) : **told**.",
+   "source": "",
+   "choix": [
+    "said",
+    "told",
+    "said to",
+    "told to"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch08-036",
+   "theme": "saytell",
+   "type": "qcm",
+   "question": "Did Lucy ___ she would be late?",
+   "reponse": "Pas de personne après, et base verbale après did : **say**.",
+   "source": "",
+   "choix": [
+    "say",
+    "tell",
+    "said",
+    "told"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "ue6-ch08-037",
+   "theme": "saytell",
+   "type": "qcm",
+   "question": "They asked me questions, but I didn't ___ them anything.",
+   "reponse": "Une personne suit (them) : **tell**.",
+   "source": "",
+   "choix": [
+    "say",
+    "tell",
+    "said",
+    "told"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch08-038",
+   "theme": "saytell",
+   "type": "memo",
+   "question": "Comment retenir la différence entre say et tell ?",
+   "reponse": "**TELL** a toujours quelqu'un à qui parler : tell **me**, tell **us**, tell **the client**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-039",
+   "theme": "questions",
+   "type": "regle",
+   "question": "Comment rapporter une question fermée (oui / non) ?",
+   "reponse": "**asked if** ou **asked whether** + ordre affirmatif : She asked **if the accounts were** ready.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-040",
+   "theme": "questions",
+   "type": "regle",
+   "question": "Comment rapporter une question ouverte (when, why, where…) ?",
+   "reponse": "On garde le mot interrogatif + **ordre affirmatif** : He asked **when the audit would** finish.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-041",
+   "theme": "questions",
+   "type": "regle",
+   "question": "Quelles sont les trois règles de la question rapportée ?",
+   "reponse": "**Ordre affirmatif** (sujet + verbe), **pas de do / does / did**, **pas de point d'interrogation**.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-042",
+   "theme": "questions",
+   "type": "qcm",
+   "question": "Quelle question rapportée est correcte ?",
+   "reponse": "Ordre affirmatif, sans did, et recul : **where I had put** the documents.",
+   "source": "",
+   "choix": [
+    "He asked where did I put the documents",
+    "He asked where I had put the documents",
+    "He asked where had I put the documents?",
+    "He asked where I put the documents?"
+   ],
+   "bonne": 1
+  },
+  {
+   "id": "ue6-ch08-043",
+   "theme": "questions",
+   "type": "regle",
+   "question": "Comment rapporter une consigne ou une demande ?",
+   "reponse": "**tell / ask + personne + to + verbe** : \"Send me the report.\" → The manager told me **to send** him the report.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-044",
+   "theme": "questions",
+   "type": "regle",
+   "question": "Comment rapporter une consigne négative ?",
+   "reponse": "**not to + verbe** : \"Don't share it.\" → She told us **not to share** it.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-045",
+   "theme": "questions",
+   "type": "cas",
+   "question": "Rapporte : « \"Is the audit finished?\" » (The client asked…)",
+   "reponse": "**The client asked if (whether) the audit was finished.**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-046",
+   "theme": "questions",
+   "type": "cas",
+   "question": "Rapporte : « \"Why did you change the fee?\" » (The client asked…)",
+   "reponse": "**The client asked why we had changed the fee.**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-047",
+   "theme": "questions",
+   "type": "cas",
+   "question": "Rapporte : « \"Call the bank tomorrow.\" » (The director told his assistant…)",
+   "reponse": "**The director told his assistant to call the bank the following day.**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-048",
+   "theme": "questions",
+   "type": "cas",
+   "question": "Rapporte : « \"Don't sign the contract.\" » (The lawyer told us…)",
+   "reponse": "**The lawyer told us not to sign the contract.**",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-049",
+   "theme": "prepositions",
+   "type": "regle",
+   "question": "Quelle préposition : « responsible ___ (responsable de) » ?",
+   "reponse": "responsible **for** (+ -ing) : responsible for preparing the accounts.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-050",
+   "theme": "prepositions",
+   "type": "regle",
+   "question": "Quelle préposition : « invest ___ (investir dans) » ?",
+   "reponse": "invest **in** : We invested in new software.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-051",
+   "theme": "prepositions",
+   "type": "regle",
+   "question": "Quelle préposition : « comply ___ (se conformer à) » ?",
+   "reponse": "comply **with** : comply with tax rules.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-052",
+   "theme": "prepositions",
+   "type": "regle",
+   "question": "Quelle préposition : « in charge ___ (chargé de) » ?",
+   "reponse": "in charge **of** : in charge of cash management.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-053",
+   "theme": "prepositions",
+   "type": "regle",
+   "question": "Quelle préposition : « expand ___ a market (s'étendre à) » ?",
+   "reponse": "expand **into** : expand into the European market.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-054",
+   "theme": "prepositions",
+   "type": "regle",
+   "question": "Quelle préposition : « an increase ___ costs (hausse des coûts) » ?",
+   "reponse": "an increase **in** : in donne le domaine qui change.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-055",
+   "theme": "prepositions",
+   "type": "regle",
+   "question": "Quelle préposition : « depend ___ (dépendre de) » ?",
+   "reponse": "depend **on** : We depend on foreign suppliers.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-056",
+   "theme": "prepositions",
+   "type": "regle",
+   "question": "Quelle préposition : « apologise ___ (s'excuser de) » ?",
+   "reponse": "apologise **for** : She apologised for the delay.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-057",
+   "theme": "prepositions",
+   "type": "regle",
+   "question": "Quelle préposition : « interested ___ (intéressé par) » ?",
+   "reponse": "interested **in** (+ -ing) : interested in developing partnerships.",
+   "source": ""
+  },
+  {
+   "id": "ue6-ch08-058",
+   "theme": "prepositions",
+   "type": "regle",
+   "question": "Quelle forme prend le verbe après une préposition (for, in, of…) ?",
+   "reponse": "La forme en **-ing** : responsible for **preparing**, interested in **developing**.",
+   "source": ""
+  }
+ ]
+}

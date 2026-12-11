@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "deck": "ue6-ch08",
+  "principes": [
+    {
+      "id": "ue6-ch08-p001",
+      "titre": "Discours indirect : le recul des temps",
+      "regle": "Verbe introducteur au passé (said, told) : le temps recule d'un cran :\n- présent → prétérit ; present continuous → past continuous\n- present perfect et prétérit → **past perfect**\n- will → would, can → could, must / have to → had to\n- le past perfect ne bouge plus ; would, could, should, might restent",
+      "source": "cours"
+    },
+    {
+      "id": "ue6-ch08-p002",
+      "titre": "Garder le présent",
+      "regle": "Pas de recul si l'information est toujours vraie (He said the company **employs** 200 people) ou si le verbe introducteur est au présent (she says…).",
+      "source": "cours"
+    },
+    {
+      "id": "ue6-ch08-p003",
+      "titre": "Pronoms et repères",
+      "regle": "Les pronoms suivent la personne qui rapporte, et les repères changent :\n- I → he / she, we → they, my → his / her\n- today → that day, yesterday → the day before, tomorrow → the following day\n- last week → the previous week, next month → the following month\n- here → there, this → that, two days ago → two days before",
+      "source": "cours"
+    },
+    {
+      "id": "ue6-ch08-p004",
+      "titre": "Say ou tell",
+      "regle": "**Tell** + personne (+ that) : She told **the manager** that… ; **say** + (that) + phrase, ou say **to** somebody. Jamais « he told that » ni « he said me ».",
+      "source": "cours"
+    },
+    {
+      "id": "ue6-ch08-p005",
+      "titre": "Questions rapportées",
+      "regle": "asked + **if / whether** (oui / non) ou mot interrogatif, puis **ordre affirmatif**, sans do / does / did ni point d'interrogation : He asked when the audit **would finish**.",
+      "source": "cours"
+    },
+    {
+      "id": "ue6-ch08-p006",
+      "titre": "Consignes rapportées",
+      "regle": "tell / ask + personne + **(not) to** + verbe : The manager told me **to send** the report ; She told us **not to forget**.",
+      "source": "cours"
+    },
+    {
+      "id": "ue6-ch08-p007",
+      "titre": "Préposition + verbe en -ing",
+      "regle": "Certains verbes et adjectifs imposent leur préposition, suivie d'un verbe en **-ing** :\n- responsible **for**, apologise **for**\n- invest **in**, interested **in**\n- comply **with**, depend **on**, in charge **of**, expand **into**",
+      "source": "cours"
+    }
+  ]
+}

@@ -1863,5 +1863,63 @@
     "doublonDe": null,
     "date": "2026-12-11",
     "note": "Mise en page moderne, contenu identique"
+  },
+  {
+    "driveId": "1ARhAsvgEFhC7K9UvBhvm87VPLmxCe9bt",
+    "titre": "Class 8 Reported Speech.pptx",
+    "taille": 137567,
+    "modifiedTime": "2026-12-11T07:31:20.292Z",
+    "categorie": "cours",
+    "statut": "publie",
+    "deckId": "ue6-ch08",
+    "note": "Reported speech ; revisions present perfect (voir Class 4) et prepositions (reponses ajoutees)",
+    "ue": "UE6",
+    "md5": null,
+    "doublonDe": null,
+    "date": "2026-12-11"
+  },
+  {
+    "driveId": "18QkL-dqy-u9AMuUOh5cWWfq7XnOgUtxf",
+    "titre": "Class 8  Reported Speech Verb Concordance.pdf",
+    "taille": 124561,
+    "modifiedTime": "2026-12-11T07:30:36.477Z",
+    "categorie": "cours",
+    "statut": "publie",
+    "deckId": "ue6-ch08",
+    "note": "Tableau de concordance des temps, integre a la fiche ue6-ch08",
+    "ue": "UE6",
+    "md5": null,
+    "doublonDe": null,
+    "date": "2026-12-11"
+  },
+  {
+    "driveId": "1S6ApljnKLmn6MsR7lXmJxl-vwzEUiNZF",
+    "titre": "Class 8 Unit 50 Reported Speech.pdf",
+    "taille": 2829560,
+    "modifiedTime": "2026-12-11T07:30:39.450Z",
+    "categorie": "enonce",
+    "statut": "exercice",
+    "deckId": "ue6-ch08",
+    "exerciceId": "ue6-ch08-ex01",
+    "note": "Manuel Unit 50 (lecon say/tell + 3 exercices) ; corrige redige par Claude",
+    "ue": "UE6",
+    "md5": "4a3621c98a981f109978c4fe419de35f",
+    "doublonDe": null,
+    "date": "2026-12-11"
+  },
+  {
+    "driveId": "1F_HbLgAHAkqQI3k8IL87V9VTYpT7cSt1u8IxEl5PF5U",
+    "titre": "Corrigé – UE6 Ch08 – Reported speech (Unit 50)",
+    "taille": null,
+    "modifiedTime": "2026-12-11T08:07:11.342Z",
+    "categorie": "corrige",
+    "statut": "exercice",
+    "deckId": null,
+    "exerciceId": "ue6-ch08-ex01",
+    "note": "Corrige redige par Claude",
+    "ue": "UE6",
+    "md5": null,
+    "doublonDe": null,
+    "date": "2026-12-11"
   }
 ]

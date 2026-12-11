@@ -1,0 +1,106 @@
+@eyebrow DSCG · UE 6 · Anglais des affaires · Class 8
+@title Le discours indirect (reported speech)
+@lede Class 8 apprend à **rapporter ce qu'une personne a dit** sans reprendre ses mots exacts : résumer une réunion, rapporter l'avis d'un client, expliquer une décision de la direction. Quand le verbe introducteur est au passé (said, told), le **temps recule d'un cran**, et les **pronoms** et **repères de temps** changent. Fil rouge : le cabinet inventé **Harlow & Co**, aux propos fictifs. La Class 8 révise aussi les **prépositions** après certains verbes et adjectifs.
+@footer Sources : diaporama de la Class 8 (Drive, UE 6 Anglais) : règles du reported speech, tableau de concordance des temps (« Verb Concordance ») et fiche du manuel (Unit 50, say et tell). Le diaporama révise aussi present perfect et past simple (voir Class 4) et les prépositions : les réponses de cet exercice ne figurent pas au diaporama, elles sont **ajoutées**. Harlow & Co et ses propos sont inventés ; les exemples marqués « ajouté » aussi. Les exercices du diaporama et du manuel ne sont pas reproduits ; le manuel a son corrigé dans le Drive. Programme : arrêté du 4 août 2025 (UE 6 Anglais des affaires).
+
+== 1 | t1 | temps | Le recul des temps
+-- box | Pourquoi et quand | Quand utilise-t-on le discours indirect, et que change-t-il ? | *
+txt: On rapporte **ce qu'une personne a dit**, sans citer ses mots exacts. Très utile en cabinet : compte rendu de réunion, échange avec un client, décision de la direction.
+txt: Si le verbe introducteur est **au passé** (said, told, explained, asked), le temps du verbe **recule d'un cran** dans le passé.
+txt: Direct : The finance director said: "We **are reviewing** the budget."
+txt: Indirect : The finance director said that they **were reviewing** the budget.
+memo[Mémo]: Trois choses bougent : le **temps**, le **pronom** (we → they), les **repères** (tomorrow → the following day).
+-- table | La concordance des temps | Discours direct | Discours indirect | Exemple
+| Present simple | Past simple | "Sales increase every year." → He said that sales **increased** every year.
+| Present continuous | Past continuous | "We are checking the accounts." → She said that they **were checking** the accounts.
+| Present perfect | Past perfect | "We have completed the audit." → He said that they **had completed** the audit.
+| Present perfect continuous | Past perfect continuous | "We have been testing it." → She said they **had been testing** it. (ajouté)
+| Past simple | Past perfect | "We signed the contract." → She said that they **had signed** the contract.
+| Past continuous | Past perfect continuous | "I was working." → He said he **had been working**. (ajouté)
+| Past perfect | Past perfect (ne bouge plus) | "We had paid." → She said they **had paid**. (ajouté)
+| will | would | "We will reduce costs." → He said that they **would reduce** costs.
+-- table | Les modaux | Direct | Indirect | Exemple
+| can | could | "We can improve profitability." → She said they **could** improve it.
+| must (obligation) | had to (ou must) | "We must pay the tax." → He said they **had to** pay the tax.
+| have to | had to | "I have to leave early." → He said he **had to** leave early. (ajouté)
+| may | might | "We may hire." → She said they **might** hire. (ajouté)
+| would, could, should, might, ought to | ne changent pas | "You should check it." → He said I **should** check it. (ajouté)
+trap: Le past perfect est le **temps le plus ancien** : il ne recule plus. Et **don't / doesn't** devient **didn't**, le verbe restant à la base : "I don't agree." → He said he **didn't agree**.
+-- tiles
+tile: Fait toujours vrai
+On peut **garder le temps** si l'information est encore vraie ou générale.
+Ex. "The company employs 200 people." → He said that the company **employs** 200 people.
+tile: Verbe introducteur au présent
+Pas de recul si le verbe introducteur est au présent : **she says** that…
+Ex. The CFO says the figures **are** final. (ajouté)
+trap: Le recul n'est pas une faute de sens : « He said they **were** reviewing the budget » parle bien d'une révision en cours au moment où il parlait.
+
+== 2 | t2 | reperes | Pronoms, temps et lieu
+-- box | Changer les pronoms | Qui parle, et à qui ? | *
+txt: Les pronoms et possessifs suivent **la personne qui rapporte** : I → he / she, my → his / her, we → they, our → their.
+txt: Si l'on me parlait : **you → I / me**. "I'll send you the file." → She said she would send **me** the file. (ajouté)
+fil: Harlow & Co. L'associée a dit : "**We** will audit **our** largest client next month." → She said that **they** would audit **their** largest client **the following month**. (inventé)
+-- table | Les repères de temps et de lieu | Discours direct | Discours indirect
+| today | that day
+| yesterday | the day before / the previous day
+| tomorrow | the following day / the next day
+| last week | the previous week
+| next month | the following month
+| now | then
+| here | there
+| this / these | that / those
+| two days ago | two days before
+trap: Ces repères ne changent que si le moment ou le lieu ont changé. Rapporté le jour même, "today" peut rester **today**. (ajouté)
+
+== 3 | t3 | saytell | Say ou tell
+-- table | Deux constructions | Verbe | Construction | Exemple
+| say (said) | say + (that) + phrase | The accountant **said** (that) the figures were incorrect.
+| say to | say something **to** somebody | What did she **say to** you?
+| tell (told) | tell + **personne** + (that) + phrase | The accountant **told the manager** (that) the figures were incorrect.
+| tell + to | tell + personne + **to** + verbe (consigne) | The manager **told me to send** the report.
+trap: « He **told that**… » et « He **said me**… » sont faux. **Tell** exige la personne, **say** la refuse (sauf say **to** somebody). Pas de « tell to me ».
+memo[Mémo]: **TELL** a toujours quelqu'un à qui parler : tell **me**, tell **us**, tell **the client**.
+-- tiles
+tile: That facultatif
+He said **(that)** he was tired. Les deux sont corrects.
+tile: Autres verbes utiles
+**explain** (that), **confirm** (that), **ask** (if / wh-), **warn** (somebody not to). (ajouté pour confirm et warn)
+
+== 4 | t4 | questions | Questions et consignes rapportées
+-- box | Rapporter une question | Comment rapporter une question sans faute ? | *
+txt: Question fermée (oui / non) : **asked if** ou **asked whether**. "Are the accounts ready?" → She asked **if the accounts were** ready.
+txt: Question ouverte : on garde le mot interrogatif. "When will the audit finish?" → He asked **when the audit would** finish.
+txt: - **Ordre affirmatif** : sujet puis verbe, pas d'inversion.
+txt: - **Pas de do / does / did** dans la question rapportée.
+txt: - **Pas de point d'interrogation.**
+fil: Harlow & Co. Le client a demandé : "Why did you change the fee?" → The client asked **why we had changed** the fee. (inventé)
+trap: « He asked where **did I put** the documents » est faux : **where I had put** the documents.
+-- box | Rapporter une consigne | Comment rapporter un ordre ou une demande ? | *
+txt: **tell / ask + personne + to + verbe** : "Send me the report." → The manager told me **to send** him the report.
+txt: Négation : **not to** + verbe. "Don't forget to check the figures." → She told us **not to forget** to check the figures.
+memo[Mémo]: Consigne = **to** + base verbale ; pas de recul des temps.
+
+== 5 | t5 | prepositions | Révision : verbes et adjectifs + préposition
+-- table | Prépositions à connaître (révision de la Class 8) | Expression | Français | Exemple
+| responsible **for** | responsable de | She is responsible **for** preparing the accounts.
+| invest **in** | investir dans | We invested €50,000 **in** new software. (inventé)
+| comply **with** | se conformer à | We must comply **with** tax rules.
+| in charge **of** | chargé de | He is in charge **of** cash management.
+| expand **into** | s'étendre à (un marché) | They plan to expand **into** Asia. (inventé)
+| an increase **in** | une hausse de (domaine) | an increase **in** production costs
+| look **at** / look **into** | regarder / examiner | The auditor is looking **at** the records.
+| depend **on** | dépendre de | We depend **on** foreign suppliers.
+| apologise **for** | s'excuser de | She apologised **for** the delay.
+| interested **in** | intéressé par | They are interested **in** a partnership.
+trap[Ajouté]: Les réponses de cet exercice ne sont pas dans le diaporama : elles sont **ajoutées**. Après une préposition, le verbe prend **-ing** : responsible for **preparing**, interested in **developing**.
+
+== 6 | t0 | reciter | À réciter
+-- table | Le reported speech en un coup d'œil | Question | Réponse
+| Quand le temps recule-t-il ? | Verbe introducteur au passé (said, told)
+| Présent → | prétérit
+| Present perfect, prétérit → | past perfect
+| will / can / must → | would / could / had to
+| Question fermée | asked if / whether + ordre affirmatif
+| Question ouverte | asked + wh- + ordre affirmatif, sans do
+| Consigne | told + personne + (not) to + verbe
+| say ou tell ? | tell + personne ; say + phrase
