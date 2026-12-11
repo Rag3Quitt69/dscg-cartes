@@ -1921,5 +1921,19 @@
     "md5": null,
     "doublonDe": null,
     "date": "2026-12-11"
+  },
+  {
+    "driveId": "1BZikudZHb7VZusLoyC9XI9mLGDV3yfq6epg1x6_LV0k",
+    "titre": "CSR – Who benefits the most (DSCG 2021)",
+    "taille": 9521,
+    "modifiedTime": "2026-12-11T10:45:50.305Z",
+    "categorie": "cours",
+    "statut": "deja-couvert",
+    "deckId": "ue6-ch05",
+    "note": "Preparation d oral redigee par l utilisateur (article Forbes 2020) ; sujet RSE deja couvert par ue6-ch05, notions nouvelles signalees par e-mail",
+    "ue": "UE6",
+    "md5": null,
+    "doublonDe": null,
+    "date": "2026-12-11"
   }
 ]
