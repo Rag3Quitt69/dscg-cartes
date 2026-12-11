@@ -1935,5 +1935,50 @@
     "md5": null,
     "doublonDe": null,
     "date": "2026-12-11"
+  },
+  {
+    "driveId": "1zdYwzyjZDKH-Wv7GzrUOXrUjp9Bq_3K-",
+    "titre": "Chapitre_3_perimetre_consolidation_pourcentage_controle_et_interets.docx",
+    "ue": "UE4",
+    "md5": null,
+    "taille": 1401513,
+    "modifiedTime": "2026-12-11T13:04:24.070Z",
+    "categorie": "cours",
+    "statut": "deja-couvert",
+    "deckId": "ue4-ch03",
+    "exerciceId": null,
+    "doublonDe": null,
+    "date": "2026-12-11",
+    "note": "Nouvelle version du cours chapitre 3 (ajoute participations reciproques et circulaires, autocontrole : hors programme DSCG 2027) ; sujet deja couvert par ue4-ch03, notions signalees par e-mail"
+  },
+  {
+    "driveId": "1wxnM54TRZHqYam7_URiAGxKjFnnA3aIe",
+    "titre": "Exercices CHAP 3 pourcentage contrôle.doc",
+    "ue": "UE4",
+    "md5": null,
+    "taille": 291328,
+    "modifiedTime": "2026-12-11T12:47:26.906Z",
+    "categorie": "enonce",
+    "statut": "doublon",
+    "deckId": null,
+    "exerciceId": "ue4-ch03-ex02",
+    "doublonDe": "1UghEELtnk_OSlU6d0R3p481n4BWDMCNR",
+    "date": "2026-12-11",
+    "note": "Meme enonce que la version MAJ201126, avec une phrase ajoutee a l exercice 1 (accord contractuel sur Clea : controle conjoint) ; conclusion du corrige inchangee"
+  },
+  {
+    "driveId": "1LDDP_KFJzT76Nkc7y7O1B3m__o2WjSacsn7ry89qhNM",
+    "titre": "Comparaison ANC/IFRS",
+    "ue": "UE4",
+    "md5": null,
+    "taille": 1024,
+    "modifiedTime": "2026-12-11T13:00:55.703Z",
+    "categorie": "autre",
+    "statut": "ignore",
+    "deckId": null,
+    "exerciceId": null,
+    "doublonDe": null,
+    "date": "2026-12-11",
+    "note": "Tableau d aide (types de controle et methodes ANC/IFRS, chapitre 3), notions deja couvertes par ue4-ch03"
   }
 ]
