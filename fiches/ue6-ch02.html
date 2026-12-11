@@ -242,13 +242,33 @@ h1{font-weight:700;font-size:clamp(30px,6vw,46px);line-height:1.08;letter-spacin
 .core{font-family:var(--body);font-weight:600;letter-spacing:.05em;border-radius:999px;padding:1px 8px}
 .chip{font-weight:600}
 .memo b{font-family:var(--body);font-weight:700}
-.check li::before{border-radius:5px}
 
 /* Tables: airy cells */
 th,td{padding:10px 14px}
 caption{padding:14px 16px 10px}
 
 /* Test-mode button: an accent pill */
+/* Callouts as soft colored blocks: Attention (red-orange), Mémo (theme color), example and principle boxes */
+.trap,.memo{margin:8px 12px;padding:12px 14px;border-radius:var(--r-sm);border-top:0!important}
+.trap{background:color-mix(in srgb,var(--nuls) 70%,var(--surface))}
+.memo{background:color-mix(in srgb,var(--hs) 80%,var(--surface))}
+.trap+.memo,.memo+.trap,.memo+.ex,.trap+.ex,.ex+.memo,.ex+.trap{margin-top:0}
+.card.box>header{padding-bottom:6px}
+.box .bbody{gap:10px}
+.box .blist li::marker{color:var(--h)}
+
+/* Tables: grey header row, numbers aligned */
+thead th{background:var(--wash)}
+td{font-variant-numeric:tabular-nums}
+.tw,.jrnl{border-radius:var(--r-md)}
+
+/* Article references as soft chips */
+.art{border:0;background:var(--wash);border-radius:999px;padding:2px 9px}
+.fchip{border-width:1px;border-radius:999px;padding:1px 9px}
+
+/* "À réciter": round checkboxes in the section color */
+.check li::before{border-radius:50%;width:16px;height:16px}
+
 #toggle{font-family:var(--body);font-weight:600;padding:12px 20px;min-height:44px;box-shadow:0 4px 14px color-mix(in srgb,var(--ink) 18%,transparent)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 @media print{.card,.tile,.tw,.path a,.method{box-shadow:none}}
