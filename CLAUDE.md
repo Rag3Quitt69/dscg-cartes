@@ -87,4 +87,6 @@ Chaque fiche a un onglet « Principes » : la liste des principes, tout visible 
 - Les corrigés restent dans le Drive privé : jamais leur contenu dans ce dépôt public.
 - Presentation obligatoire : suivre docs/MODELE-CORRIGE.md.
 - **Corrigés aérés** : une idée par paragraphe, données en puces, chaque calcul sur sa ligne avec le résultat en gras, séparation entre les questions. Voir docs/MODELE-CORRIGE.md.
+- **Mise en page obligatoire : squelette HTML de docs/MODELE-CORRIGE.md (section Mise en page)**. Le plus simple : rédiger le corrigé en Markdown avec les rubriques du modèle, puis `node pipeline/tools/corrige-html.mjs` pour obtenir le HTML à importer dans Google Docs.
+- **Statut du corrigé dans l'app** : dans `exercices/liens.json`, renseigner `"statutCorrige": "prof"` si le corrigé est conforme à la correction du prof (ou confirmé par lui), `"a-valider"` s'il est rédigé sans correction du prof. Champ facultatif, à remplir dès qu'on connaît le statut, et à mettre à jour si le prof valide plus tard.
 - **Schéma des relations entre sociétés obligatoire** dès que l'énoncé met en jeu au moins deux sociétés (détentions en %, tiers, sens de l'opération), avant et après l'opération si elle change la structure. Autres schémas bienvenus, y compris ceux du cours dans le corrigé privé. Voir docs/MODELE-CORRIGE.md.
