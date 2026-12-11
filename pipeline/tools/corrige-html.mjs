@@ -19,7 +19,8 @@ const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, 
 
 /** Inline Markdown (as exported by Drive) to HTML: escapes, **bold**, *italic*, [Prof] and (hors cours) tags. */
 export function inline(src) {
-  let s = src.replace(/\\\*/g, '\u0001'); // escaped asterisks (bold inside table cells)
+  // Table cells are escaped twice by Drive: "1\\\\." is a plain "1.".
+  let s = src.replace(/\\\\(?=[.\-+#!()])/g, '\\').replace(/\\\*/g, '\u0001'); // escaped asterisks (bold inside table cells)
   s = s.replace(/\\([\[\]<>_#\-+.!()`|~=])/g, '$1');
   s = esc(s);
   s = s.replace(/\u0001\u0001(.+?)\u0001\u0001/g, '**$1**').replace(/\u0001/g, '*');
@@ -77,9 +78,20 @@ export function parse(md) {
       blocks.push({ t: 'list', items });
       continue;
     }
-    if (DIAGRAM.test(line)) {
+    // A bold-labelled sentence with arrows ("**Conclusion.** A → B") is prose, not a diagram.
+    if (DIAGRAM.test(line) && !/^\*\*/.test(line)) {
+      // A text diagram: Drive exports each of its lines as a paragraph, separated by empty lines.
+      const CONT = (l) => !/^\s*([-*+]|\d+[.)])\s+/.test(l) && (DIAGRAM.test(l) || /^\s+\S/.test(l) || /^\s*\\?\[/.test(l));
       const pre = [];
-      for (; i < lines.length && lines[i].trim() && (DIAGRAM.test(lines[i]) || /^\s{2,}\S/.test(lines[i]) || /^\s*\[/.test(lines[i])); i++) pre.push(lines[i]);
+      while (blocks.length && blocks[blocks.length - 1].t === 'p' && CONT(blocks[blocks.length - 1].text)) pre.unshift(blocks.pop().text);
+      for (; i < lines.length; i++) {
+        if (!lines[i].length) {
+          if (i + 1 < lines.length && lines[i + 1].trim() && CONT(lines[i + 1])) continue;
+          break;
+        }
+        if (!lines[i].trim() || !CONT(lines[i])) break;
+        pre.push(lines[i]);
+      }
       i--;
       blocks.push({ t: 'pre', lines: pre });
       continue;
@@ -131,7 +143,7 @@ function table(rows) {
 }
 
 function pre(lines) {
-  const html = lines.map((l) => esc(l).replace(/ /g, '&nbsp;')).join('<br>');
+  const html = lines.map((l) => esc(l.replace(/\\([\[\]<>_#\-+.!()`|~=*])/g, '$1')).replace(/ /g, '&nbsp;')).join('<br>');
   return `<p style="${MONO};font-size:10pt;line-height:1.2;margin:6pt 0 12pt 0;color:${C.ink}">${html}</p>\n`;
 }
 
@@ -220,9 +232,10 @@ export function render(md) {
     const sectionKind = section === 'méthode' ? 'methode' : section === 'à retenir' ? 'retenir' : null;
     if (sectionKind) {
       // The whole section sits in one colored box.
+      // A table stands on its own: do not open (then close) an empty box before it.
+      if (b.t === 'table') { close(); out += table(b.rows); continue; }
       if (!open) open = { kind: sectionKind, inner: '' };
       if (b.t === 'spacer') continue;
-      if (b.t === 'table') { close(); out += table(b.rows); continue; }
       open.inner += b.t === 'list' ? list(b.items) : b.t === 'pre' ? pre(b.lines) : b.t === 'p' ? para(b.text) : '';
       continue;
     }
