@@ -1752,12 +1752,12 @@
     "taille": null,
     "modifiedTime": "2026-12-11T08:00:00Z",
     "categorie": "corrige",
-    "statut": "exercice",
+    "statut": "doublon",
     "deckId": null,
     "exerciceId": "ue4-ch03-ex02",
-    "doublonDe": null,
+    "doublonDe": "1i7rgz7caRW3Depy8DoPbtF4B_0L3ijIf_P0IazB9Atw",
     "date": "2026-12-11",
-    "note": "Mise en page moderne, contenu identique"
+    "note": "Mise en page moderne, contenu identique | 11/12 : remplacé par la synthèse avec le corrigé déposé le 11/12, mis à la corbeille"
   },
   {
     "driveId": "1ZjR2xLTnenRttlvotXnFYmpuotU-SUyiZtFr4AtjkHw",
@@ -1980,5 +1980,35 @@
     "doublonDe": null,
     "date": "2026-12-11",
     "note": "Tableau d aide (types de controle et methodes ANC/IFRS, chapitre 3), notions deja couvertes par ue4-ch03"
+  },
+  {
+    "driveId": "1r6uoeTGiRHPgpzbt61BlyTDWzDpl-3RG7E3c8isgGjE",
+    "titre": "UE4 – Chap 3 – Corrigé pourcentage de contrôle et périmètre",
+    "ue": "UE4",
+    "md5": null,
+    "taille": 11869,
+    "modifiedTime": "2026-12-11T15:16:45.747Z",
+    "categorie": "corrige",
+    "statut": "doublon",
+    "deckId": null,
+    "exerciceId": "ue4-ch03-ex02",
+    "doublonDe": "1i7rgz7caRW3Depy8DoPbtF4B_0L3ijIf_P0IazB9Atw",
+    "date": "2026-12-11",
+    "note": "Corrige depose (sans correction du prof) des exercices Alice, Mistral, Liran, VLV ; fusionne dans le corrige unique ; laisse en place (auteur non robot)"
+  },
+  {
+    "driveId": "1i7rgz7caRW3Depy8DoPbtF4B_0L3ijIf_P0IazB9Atw",
+    "titre": "Corrigé – UE4 Ch03 – Pourcentage de contrôle",
+    "ue": "UE4",
+    "md5": null,
+    "taille": null,
+    "modifiedTime": "2026-12-11T16:07:53.496Z",
+    "categorie": "corrige",
+    "statut": "exercice",
+    "deckId": null,
+    "exerciceId": "ue4-ch03-ex02",
+    "doublonDe": null,
+    "date": "2026-12-11",
+    "note": "Corrige redige par Claude : synthese de l ancien corrige et du corrige depose le 11/12 ; IP gardee pour le controle conjoint (cours), MEE du corrige depose signalee"
   }
 ]
