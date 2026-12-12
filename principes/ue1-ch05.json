@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "deck": "ue1-ch05",
+  "principes": [
+    {
+      "id": "ue1-ch05-p001",
+      "titre": "Intérêt social et enjeux sociaux et environnementaux",
+      "regle": "La société est **gérée dans son intérêt social**, en **prenant en considération** les enjeux sociaux et environnementaux de son activité : obligation de prise en compte, pas de résultat, à documenter.",
+      "source": "art. 1833 C. civ. (loi PACTE du 22 mai 2019)"
+    },
+    {
+      "id": "ue1-ch05-p002",
+      "titre": "Raison d'être et société à mission",
+      "regle": "Deux degrés d'engagement statutaire :\n- **raison d'être** : principes auxquels la société affecte des moyens, facultative\n- **société à mission** : raison d'être, objectifs sociaux et environnementaux, comité de mission, vérification par un organisme tiers indépendant, déclaration au greffe",
+      "source": "art. 1835 C. civ. ; art. L. 210-10 s. C. com."
+    },
+    {
+      "id": "ue1-ch05-p003",
+      "titre": "Identifier le dirigeant selon la forme sociale",
+      "regle": "Qualifier d'abord la forme sociale :\n- SNC, SCS, sociétés civiles, SARL : **gérant**\n- SAS : **président**\n- SA moniste : **directeur général**\n- SA dualiste : **directoire**",
+      "source": "cours ; art. L. 225-64 C. com."
+    },
+    {
+      "id": "ue1-ch05-p004",
+      "titre": "Conseil d'administration et conseil de surveillance",
+      "regle": "Deux missions distinctes :\n- **conseil d'administration** : détermine les orientations et veille à leur mise en œuvre, en considérant les enjeux sociaux et environnementaux\n- **conseil de surveillance** : contrôle permanent de la gestion du directoire, sans gérer",
+      "source": "art. L. 225-35 et L. 225-68 C. com."
+    },
+    {
+      "id": "ue1-ch05-p005",
+      "titre": "Comités du conseil et censeurs",
+      "regle": "Des acteurs qui éclairent sans décider :\n- les **comités** (audit, rémunérations, nominations, risques, RSE) préparent et recommandent\n- le **comité d'audit** suit l'information comptable, financière et de durabilité et le contrôle interne\n- le **censeur**, facultatif, n'a que les pouvoirs prévus par les statuts",
+      "source": "art. L. 821-67 C. com. ; cours"
+    },
+    {
+      "id": "ue1-ch05-p006",
+      "titre": "Le CSE",
+      "regle": "Instance de représentation du personnel, **sans pouvoir de direction ni veto** :\n- mise en place à **11 salariés pendant 12 mois consécutifs**\n- mandat de **4 ans** (2 ans minimum par accord)\n- consultations récurrentes, avec information sur les **conséquences environnementales**",
+      "source": "art. L. 2311-2, L. 2312-8 et L. 2312-17 C. trav."
+    },
+    {
+      "id": "ue1-ch05-p007",
+      "titre": "Droits d'alerte du CSE",
+      "regle": "Alertes propres au CSE, distinctes du régime du lanceur d'alerte :\n- atteinte aux **droits des personnes**, à la santé ou aux libertés\n- **situation économique préoccupante**\n- **danger grave et imminent**",
+      "source": "art. L. 2312-59 et L. 2312-60 C. trav."
+    },
+    {
+      "id": "ue1-ch05-p008",
+      "titre": "Acteurs externes",
+      "regle": "Des pouvoirs de nature différente :\n- **siège** : juge ; **parquet** : action publique et suites à donner\n- **AMF** : autorité publique indépendante de régulation, contrôle et sanction, pas un tribunal\n- **associations et ONG** : vigilance, opinion, action en justice si recevables",
+      "source": "cours"
+    },
+    {
+      "id": "ue1-ch05-p009",
+      "titre": "Définition du lanceur d'alerte",
+      "regle": "**Personne physique** qui signale ou divulgue, **sans contrepartie financière directe** et **de bonne foi**, des informations sur un crime, un délit, une menace ou un préjudice pour l'intérêt général, ou une violation du droit.",
+      "source": "art. 6 loi n° 2016-1691 du 9 décembre 2016 (Sapin II), mod. loi n° 2022-401 du 21 mars 2022"
+    },
+    {
+      "id": "ue1-ch05-p010",
+      "titre": "Canaux et protection du lanceur d'alerte",
+      "regle": "Un régime en trois temps :\n- signalement **interne ou externe** au choix depuis 2022\n- **divulgation publique** protégée seulement dans les cas prévus\n- **confidentialité**, interdiction des représailles, recours prud'homal",
+      "source": "art. 8, 9, 10-1 et 12 loi Sapin II"
+    },
+    {
+      "id": "ue1-ch05-p011",
+      "titre": "Protection européenne de celui qui divulgue",
+      "regle": "La sanction d'une divulgation d'informations professionnelles s'apprécie globalement : canaux, intérêt public, authenticité, préjudice, bonne foi, sévérité de la sanction (art. 10 CEDH).",
+      "source": "CEDH, gde ch., 12 février 2008, Guja c. Moldova ; CEDH, gde ch., 14 février 2023, Halet c. Luxembourg"
+    }
+  ]
+}

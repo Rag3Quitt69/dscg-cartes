@@ -1,0 +1,660 @@
+<title>Les acteurs de l'éthique et de la durabilité</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout : chaque notion est une bande à trois colonnes fixes, Majeure | Mineure | Conclusion.
+   La position ne change jamais, pour que la mémoire spatiale aide. Une teinte par étape de la vie du contrat. */
+:root{
+  --bg:#f4f6fa; --surface:#ffffff; --ink:#172033; --muted:#566178; --line:#dce1ea; --wash:#eef1f6;
+  --s0:#44506a; --s0s:#e9ecf2;
+  --s1:#0b7a75; --s1s:#dff3f1;
+  --s2:#2a5bd7; --s2s:#e3ebfd;
+  --s3:#7440c4; --s3s:#efe6fb;
+  --s4:#33793a; --s4s:#e3f2e4;
+  --s5:#bf3350; --s5s:#fbe5ea;
+  --nul:#b3261e; --nuls:#fde7e5; --di:#8a5a00; --dis:#fdf0d0; --exe:#1f6f43; --exes:#def3e6; --cl:#5b3fb5; --cls:#ebe6fb;
+  --display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --body:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#10141c; --surface:#181d28; --ink:#e9edf5; --muted:#9ba6bb; --line:#2b3344; --wash:#1f2532;
+  --s0:#aab4c8; --s0s:#232a38;
+  --s1:#4fd0c8; --s1s:#12302f;
+  --s2:#86a8ff; --s2s:#1a2747;
+  --s3:#c19bff; --s3s:#2a1f45;
+  --s4:#7fd088; --s4s:#182f1c;
+  --s5:#ff8fa5; --s5s:#3d1a24;
+  --nul:#ff9a92; --nuls:#3f1b19; --di:#f2c261; --dis:#3a2c0c; --exe:#7fd9a4; --exes:#143021; --cl:#bfaaff; --cls:#2a2148;
+  color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#10141c; --surface:#181d28; --ink:#e9edf5; --muted:#9ba6bb; --line:#2b3344; --wash:#1f2532;
+  --s0:#aab4c8; --s0s:#232a38;
+  --s1:#4fd0c8; --s1s:#12302f;
+  --s2:#86a8ff; --s2s:#1a2747;
+  --s3:#c19bff; --s3s:#2a1f45;
+  --s4:#7fd088; --s4s:#182f1c;
+  --s5:#ff8fa5; --s5s:#3d1a24;
+  --nul:#ff9a92; --nuls:#3f1b19; --di:#f2c261; --dis:#3a2c0c; --exe:#7fd9a4; --exes:#143021; --cl:#bfaaff; --cls:#2a2148;
+  color-scheme:dark }
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5}
+.wrap{max-width:1060px;margin:0 auto;padding-block:28px 96px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:36px}
+h1,h2,h3,h4,p,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--s2);outline-offset:2px;border-radius:4px}
+
+/* En-tête */
+.top{display:flex;flex-direction:column;gap:14px}
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(34px,6vw,54px);line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
+.lede{max-width:62ch;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:14px;color:var(--muted)}
+
+/* Pastilles de sanction : la couleur dit la famille */
+.chip{display:inline-block;font-weight:700;font-size:13.5px;line-height:1.25;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.chip.nul{background:var(--nuls);color:var(--nul)}
+.chip.di{background:var(--dis);color:var(--di)}
+.chip.exe{background:var(--exes);color:var(--exe)}
+.chip.cl{background:var(--cls);color:var(--cl)}
+.art{font-family:var(--mono);font-size:12.5px;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:1px 6px;white-space:nowrap}
+.stage:not(#arrets) .art{display:none}
+.core{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--h);border:1.5px solid var(--h);border-radius:4px;padding:1px 6px;white-space:nowrap}
+
+/* Parcours : les 4 questions */
+.path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.path a{display:flex;flex-direction:column;gap:6px;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;border-top:5px solid var(--h)}
+.path b{font-family:var(--display);font-weight:600;font-size:17px;line-height:1.2}
+.path span{font-size:13.5px;color:var(--muted)}
+.path .no{color:var(--h);font-weight:700}
+
+/* Méthode */
+.method{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface)}
+.method li{padding:12px 14px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:4px;min-width:0}
+.method li:first-child{border-left:0}
+.method b{font-family:var(--display);font-weight:600;font-size:16px}
+.method span{font-size:13.5px;color:var(--muted)}
+.method i{font-style:normal;font-family:var(--mono);font-size:12px;color:var(--muted)}
+
+/* Étapes */
+.stage{display:flex;flex-direction:column;gap:16px;--h:var(--s0);--hs:var(--s0s)}
+.t0{--h:var(--s0);--hs:var(--s0s)} .t1{--h:var(--s1);--hs:var(--s1s)} .t2{--h:var(--s2);--hs:var(--s2s)}
+.t3{--h:var(--s3);--hs:var(--s3s)} .t4{--h:var(--s4);--hs:var(--s4s)} .t5{--h:var(--s5);--hs:var(--s5s)}
+.stage>h2{display:flex;align-items:center;gap:12px;font-family:var(--display);font-weight:800;font-size:clamp(24px,3.6vw,32px);letter-spacing:-.01em;line-height:1.1}
+.stage>h2 .n{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--h);color:var(--surface);font-size:20px}
+.stage>h2 small{font-family:var(--body);font-weight:400;font-size:14px;color:var(--muted);letter-spacing:0}
+
+/* Carte syllogisme */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.card>header{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:14px 18px 0}
+.card h3{font-family:var(--display);font-weight:600;font-size:21px;line-height:1.2;margin-right:auto}
+.q{padding:6px 18px 14px;font-size:17px;color:var(--h);font-weight:700}
+.syl{display:grid;grid-template-columns:1.25fr 1fr 1fr;border-top:1px solid var(--line)}
+.zone{padding:14px 18px 16px;min-width:0;border-left:1px solid var(--line);position:relative}
+.zone:first-child{border-left:0}
+.zone h4{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.zone h4 b{color:var(--h);font-weight:500}
+.maj{background:var(--hs)}
+.zbody{display:flex;flex-direction:column;gap:8px}
+.zbody ul{display:flex;flex-direction:column;gap:6px}
+.check li{padding-left:26px;position:relative}
+.check li::before{content:"";position:absolute;left:0;top:.28em;width:15px;height:15px;border:2px solid var(--h);border-radius:3px}
+.dots li{padding-left:16px;position:relative}
+.dots li::before{content:"";position:absolute;left:2px;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--h)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.never{color:var(--muted);font-size:15px}
+.foot{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
+.ex,.trap,.memo{padding:10px 18px;font-size:15.5px}
+.ex+.trap,.ex+.memo,.trap+.memo,.memo+.ex,.memo+.trap,.trap+.ex{border-top:1px dashed var(--line)}
+.tag{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;margin-right:8px;padding:1px 6px;border-radius:4px;background:var(--wash);color:var(--muted)}
+.trap .tag{background:var(--nuls);color:var(--nul)}
+.memo .tag{background:var(--hs);color:var(--h)}
+.memo b{font-family:var(--display);font-weight:800;letter-spacing:.04em;color:var(--h)}
+
+/* Tuiles */
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tiles.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.tile h3{font-family:var(--display);font-weight:600;font-size:19px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.tile p{font-size:15.5px}
+
+/* Tableaux de comparaison */
+.tw{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+caption{caption-side:top;text-align:left;padding:12px 16px 10px;font-family:var(--display);font-weight:600;font-size:19px}
+th,td{text-align:left;vertical-align:top;padding:9px 14px;border-top:1px solid var(--line)}
+thead th{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);background:var(--hs)}
+tbody th{font-weight:700;min-width:8.5em;color:var(--h)}
+td .chip{margin:1px 0}
+td .art{margin-left:2px}
+
+.eg{font-size:14.5px;color:var(--muted)}
+.eg b{color:var(--h)}
+td.eg{font-size:14.5px;color:var(--muted);min-width:11em}
+.note{font-size:15.5px;color:var(--muted);max-width:75ch}
+.note b{color:var(--ink)}
+footer{border-top:1px solid var(--line);padding-top:18px;display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--muted)}
+footer a{text-decoration:underline;text-underline-offset:2px}
+
+/* Mode test : on cache la règle et la sanction, on récite, on touche pour vérifier */
+#toggle{position:fixed;z-index:20;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));font:700 16px var(--body);color:var(--surface);background:var(--ink);border:0;border-radius:999px;padding:12px 20px;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+#toggle[aria-pressed="true"]{background:var(--s5);color:var(--surface)}
+body.test .hideable{cursor:pointer}
+body.test .hideable:not(.shown)>.zbody{visibility:hidden}
+body.test .zone.hideable:not(.shown)::after{content:"Récite, puis touche pour vérifier";position:absolute;inset:38px 18px auto 18px;font-size:14.5px;color:var(--muted);border:1.5px dashed var(--h);border-radius:8px;padding:10px 12px;background:var(--surface)}
+body.test tbody tr{cursor:pointer}
+body.test tbody tr:not(.shown) td{color:transparent}
+body.test tbody tr:not(.shown) td *{visibility:hidden}
+body.test tbody tr:not(.shown) td{background:repeating-linear-gradient(135deg,transparent 0 7px,var(--wash) 7px 9px)}
+body.test .hid:not(.shown){cursor:pointer}
+body.test .hid:not(.shown) .v{visibility:hidden}
+.teststate{display:none}
+body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-size:14px;color:var(--muted)}
+
+@media (max-width:820px){
+  .path{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .method{grid-template-columns:1fr}
+  .method li{border-left:0;border-top:1px solid var(--line);flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+  .method li:first-child{border-top:0}
+  .syl{grid-template-columns:1fr}
+  .zone{border-left:0;border-top:1px solid var(--line)}
+  .zone:first-child{border-top:0}
+  .tiles,.tiles.two{grid-template-columns:1fr}
+  .tw table{min-width:620px}
+}
+@media (max-width:460px){ .path{grid-template-columns:1fr} }
+@media print{
+  #toggle,.teststate{display:none!important}
+  body{background:#fff;font-size:11.5pt}
+  .wrap{gap:18px;padding-block:0}
+  .card,.tile,.tw,.path a,.method{break-inside:avoid}
+  .stage>h2{break-after:avoid}
+  body.test .hideable>.zbody,body.test td *{visibility:visible!important}
+}
+</style>
+
+<style>
+.flow{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.flow figcaption{font-family:var(--display);font-weight:600;font-size:19px;margin-bottom:14px}
+.frow,.fnext{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);column-gap:44px}
+.frow{align-items:stretch}
+.fstep{border:2px solid var(--h);border-radius:10px;overflow:hidden;background:var(--surface)}
+.fn{background:var(--h);color:var(--surface);font-family:var(--mono);font-weight:500;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px}
+.fq{padding:10px 12px 4px;font-weight:700}
+.ffacts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:8px 12px 6px}
+.ffacts li{background:var(--hs);border-radius:8px;padding:8px 10px;font-size:14px;line-height:1.3;text-align:center}
+.ffacts li b{display:block;font-size:19px;color:var(--h);font-family:var(--display)}
+.fsrc{padding:0 12px 10px;font-size:13.5px;color:var(--muted);font-style:italic}
+.fouts{display:flex;flex-direction:column;justify-content:center;gap:10px}
+.fout{position:relative;border-radius:10px;padding:10px 12px;display:flex;gap:10px;align-items:baseline;border:1.5px solid currentColor}
+.fout::before{content:"";position:absolute;right:100%;top:50%;width:44px;height:2px;margin-top:-1px;background:currentColor}
+.fout::after{content:"";position:absolute;right:100%;top:50%;margin-top:-6px;border-left:9px solid currentColor;border-block:6px solid transparent}
+.fout p{color:var(--ink);font-size:15.5px}
+.fout.nul{background:var(--nuls);color:var(--nul)} .fout.exe{background:var(--exes);color:var(--exe)} .fout.blue{background:var(--s2s);color:var(--s2)}
+.fchip{font-family:var(--mono);font-weight:500;font-size:12px;border:1.5px solid currentColor;border-radius:6px;padding:1px 6px;white-space:nowrap;background:var(--surface)}
+.fnext>div{display:flex;flex-direction:column;align-items:center;padding-top:14px;color:var(--h);background:linear-gradient(currentColor,currentColor) center top/2px calc(100% - 8px) no-repeat}
+.fnext>div::after{content:"";margin-top:6px;border-top:9px solid currentColor;border-inline:6px solid transparent}
+.fnote{margin-top:16px;background:var(--wash);border-radius:10px;padding:10px 12px;font-size:15px}
+@media (max-width:640px){
+  .frow,.fnext{grid-template-columns:1fr}
+  .fouts{margin-top:20px}
+  .fout::before,.fout::after{display:none}
+  .fout:first-child::before{display:block;right:auto;left:31px;top:auto;bottom:100%;width:2px;height:20px;margin:0 0 1px}
+  .fout:first-child::after{display:block;right:auto;left:26px;top:auto;bottom:100%;margin:0;border:0;border-top:9px solid currentColor;border-inline:6px solid transparent}
+}
+@media print{.flow{break-inside:avoid}}
+</style>
+<style>
+.box .bbody{padding:4px 18px 16px;display:flex;flex-direction:column;gap:8px}
+.box .blist{list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:4px}
+.box .blist li::marker{color:var(--h)}
+.zbody ul:not(.check){list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:4px;margin-top:4px}
+.zbody ul:not(.check) li::marker{color:var(--h)}
+.tile ul{list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:3px;font-size:15px}
+.tile ul li::marker{color:var(--h)}
+.tile ul+p{margin-top:8px}
+@media (max-width:760px){.tw table:not(:has(tr>:nth-child(3))){min-width:0}}
+</style>
+<style>
+.compare{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.compare figcaption{font-family:var(--display);font-weight:600;font-size:19px;margin-bottom:14px}
+.cgrid{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1fr) minmax(0,1fr);gap:10px}
+.ctop{font-family:var(--mono);font-weight:500;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--h);padding:0 4px;align-self:end}
+.crow{font-family:var(--display);font-weight:600;font-size:16px;line-height:1.3;color:var(--h);padding:12px 12px;border-left:4px solid var(--h);background:var(--hs);border-radius:0 10px 10px 0}
+.ccell{border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}
+.ccol{display:none}
+.chead{font-weight:700;font-size:16.5px}
+.cchecks{display:flex;flex-direction:column;gap:4px;font-size:15px}
+.cchecks li{padding-left:24px;position:relative}
+.cchecks li::before{content:"";position:absolute;left:2px;top:.35em;width:13px;height:13px;border:1.5px solid var(--h);border-radius:3px}
+.cchecks li::after{content:"";position:absolute;left:6px;top:calc(.35em + 2px);width:4px;height:7px;border:solid var(--h);border-width:0 2px 2px 0;transform:rotate(45deg)}
+@media (max-width:640px){
+  .cgrid{grid-template-columns:1fr}
+  .ccorner,.ctop{display:none}
+  .crow{margin-top:8px}
+  .ccol{display:block;font-family:var(--mono);font-weight:500;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+}
+@media print{.compare{break-inside:avoid}}
+</style>
+<style id="fiche-refresh">
+:root{
+  --display:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",system-ui,sans-serif;
+  --body:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",system-ui,sans-serif;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --r-sm:10px; --r-md:14px; --r-lg:20px;
+  --sh1:0 1px 2px color-mix(in srgb,var(--ink) 6%,transparent);
+}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.wrap{gap:32px}
+h1{font-weight:700;font-size:clamp(30px,6vw,46px);line-height:1.08;letter-spacing:-.025em}
+.eyebrow{font-family:var(--body);font-weight:600;font-size:12px;letter-spacing:.06em}
+.lede{font-size:17px}
+
+/* Cards and surfaces: rounded, thin border, very light shadow */
+.card,.tile,.tw,.path a,.method,.flow,.jrnl,.compare{border-radius:var(--r-md);box-shadow:var(--sh1)}
+.card h3,.tile h3,caption,.flow figcaption{font-family:var(--body);font-weight:650;letter-spacing:-.01em}
+.card h3{font-size:19px}
+.card>header{padding:16px 18px 0}
+.q{font-weight:600}
+.zone{padding:16px 18px}
+.zone h4,thead th,.fn{font-family:var(--body);font-weight:600;letter-spacing:.05em}
+.path b,.method b{font-family:var(--body);font-weight:650}
+
+/* Section headings with a soft numbered dot, as in the app's principles */
+.stage{gap:16px}
+.stage>h2{font-weight:700;letter-spacing:-.02em}
+.stage>h2 .n{width:36px;height:36px;font-size:17px;font-family:var(--body);font-weight:700;background:var(--hs);color:var(--h)}
+
+/* Tags, chips, article references */
+.tag{font-family:var(--body);font-weight:600;letter-spacing:.05em;border-radius:999px;padding:2px 8px}
+.art,.fchip{font-family:var(--body);font-weight:500;border-radius:999px;padding:1px 8px}
+.core{font-family:var(--body);font-weight:600;letter-spacing:.05em;border-radius:999px;padding:1px 8px}
+.chip{font-weight:600}
+.memo b{font-family:var(--body);font-weight:700}
+
+/* Tables: airy cells */
+th,td{padding:10px 14px}
+caption{padding:14px 16px 10px}
+
+/* Test-mode button: an accent pill */
+/* Callouts as soft colored blocks: Attention (red-orange), Mémo (theme color), example and principle boxes */
+.trap,.memo{margin:8px 12px;padding:12px 14px;border-radius:var(--r-sm);border-top:0!important}
+.trap{background:color-mix(in srgb,var(--nuls) 70%,var(--surface))}
+.memo{background:color-mix(in srgb,var(--hs) 80%,var(--surface))}
+.trap+.memo,.memo+.trap,.memo+.ex,.trap+.ex,.ex+.memo,.ex+.trap{margin-top:0}
+.card.box>header{padding-bottom:6px}
+.box .bbody{gap:10px}
+.box .blist li::marker{color:var(--h)}
+
+/* Tables: grey header row, numbers aligned */
+thead th{background:var(--wash)}
+td{font-variant-numeric:tabular-nums}
+.tw,.jrnl{border-radius:var(--r-md)}
+
+/* Article references as soft chips */
+.art{border:0;background:var(--wash);border-radius:999px;padding:2px 9px}
+.fchip{border-width:1px;border-radius:999px;padding:1px 9px}
+
+/* "À réciter": round checkboxes in the section color */
+.check li::before{border-radius:50%;width:16px;height:16px}
+
+#toggle{font-family:var(--body);font-weight:600;padding:12px 20px;min-height:44px;box-shadow:0 4px 14px color-mix(in srgb,var(--ink) 18%,transparent)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+@media print{.card,.tile,.tw,.path a,.method{box-shadow:none}}
+</style>
+<div class="wrap">
+
+<header class="top">
+  <p class="eyebrow">DSCG · UE 1 · Gestion juridique, fiscale et sociale · Chapitre 5</p>
+  <h1>Les acteurs de l'éthique et de la durabilité</h1>
+  <p class="lede">Qui décide, qui contrôle, qui est consulté, qui alerte, qui sanctionne ? Depuis la loi PACTE, l'éthique et la durabilité sont des sujets de gouvernance : la fiche passe en revue les acteurs internes (dirigeants, conseils, comités, censeurs, CSE, salariés), puis externes (juges, AMF, associations, lanceurs d'alerte), avec le texte qui fonde le pouvoir de chacun.</p>
+</header>
+
+<section class="stage t1" id="cadre">
+  <h2><span class="n">1</span>Gouvernance, intérêt social, raison d'être</h2>
+  <article class="card box">
+    <header><h3>La gouvernance d'entreprise</h3><span class="core">Par cœur</span></header>
+    <p class="q">Pourquoi l'éthique et la durabilité sont-elles devenues des sujets de gouvernance ?</p>
+    <div class="bbody"><p><b>Gouvernance</b> : ensemble des mécanismes par lesquels une société est <b>dirigée, contrôlée et rend compte</b> de son activité. Elle répartit les pouvoirs, organise l'information et permet la surveillance des décisions.</p><p>La <b>loi PACTE du 22 mai 2019</b> a fait entrer les enjeux sociaux et environnementaux dans le droit des sociétés (art. 1833 et 1835 C. civ.).</p><p>L'éthique et la durabilité ne sont plus de simples valeurs affichées dans une charte RSE : elles deviennent des sujets de <b>décision, de contrôle, d'information, de dialogue social</b> et, en cas de manquement, de <b>responsabilité</b>.</p><p><b>Gouvernance partenariale</b> : elle prend en compte la pluralité des parties prenantes (salariés, clients, fournisseurs, investisseurs, autorités, ONG), <b>sans leur donner des pouvoirs identiques</b>.</p></div>
+    <div class="foot"><p class="memo"><span class="tag">Distinction essentielle</span>Décider ≠ contrôler ≠ consulter ≠ alerter ≠ sanctionner. Être un acteur de la gouvernance ne donne pas automatiquement un pouvoir de décision ni une responsabilité.</p></div>
+  </article>
+
+  <article class="card">
+    <header><h3>L'intérêt social</h3><span class="core">Par cœur</span></header>
+    <p class="q">Que change l'article 1833 du Code civil pour la gestion d'une société ?</p>
+    <div class="syl">
+      <div class="zone maj hideable"><h4><b>Règle</b> le principe</h4><div class="zbody"><p><b>Art. 1833 C. civ.</b> : la société est <b>gérée dans son intérêt social</b>, en <b>prenant en considération les enjeux sociaux et environnementaux</b> de son activité (loi PACTE 2019).</p><p><b>Intérêt social</b> : intérêt propre de la personne morale, distinct de l'intérêt individuel des associés, des dirigeants ou des salariés.</p></div></div>
+      <div class="zone"><h4><b>Dans l'énoncé</b> à vérifier</h4><div class="zbody"><ul class="check"><li>Quelle décision ? Quels enjeux sociaux ou environnementaux étaient pertinents ?</li><li>Les risques ont-ils été identifiés, les informations examinées, l'arbitrage motivé ?</li></ul></div></div>
+      <div class="zone hideable"><h4><b>Conclusion</b> à rédiger</h4><div class="zbody"><p>Obligation de <b>prise en considération</b>, pas de résultat : l'environnement ne prime pas automatiquement sur l'intérêt économique. D'où l'intérêt de <b>documenter</b> la décision.</p></div></div>
+    </div>
+    <div class="foot"><p class="ex"><span class="tag">Fil rouge</span>VERDANE SA, fabricant d'emballages, choisit un fournisseur de résine plus cher mais moins émetteur. Le procès-verbal du conseil retrace les risques examinés et les motifs du choix : la décision est rattachée à l'intérêt social.</p><p class="trap"><span class="tag">Piège</span>L'<b>intérêt commun des associés</b> (même article) concerne la <b>constitution</b> de la société ; l'<b>intérêt social</b> guide sa <b>gestion</b>.</p></div>
+  </article>
+
+  <div class="tw"><table>
+    <caption>Raison d'être et société à mission</caption>
+    <thead><tr><th>Notion</th><th>Contenu</th><th>Texte</th></tr></thead>
+    <tbody>
+      <tr><th>Raison d'être</th><td>Principes dont la société se dote et pour le respect desquels elle entend <b>affecter des moyens</b> dans son activité. <b>Facultative</b> ; inscrite dans les statuts, elle devient un référentiel de gouvernance.</td><td>Art. 1835 C. civ.</td></tr>
+      <tr><th>Société à mission</th><td>Raison d'être statutaire + <b>objectifs sociaux et environnementaux</b> + <b>comité de mission</b> (ou référent de mission dans les petites entreprises) + vérification par un <b>organisme tiers indépendant</b> + déclaration au greffe.</td><td>Art. L. 210-10 s. C. com.</td></tr>
+      <tr><th>Comité de mission</th><td>Suit l'exécution des objectifs et présente un <b>rapport joint au rapport de gestion</b>. Ne remplace pas les organes de direction.</td><td>Art. L. 210-10 s. C. com.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot"><p class="trap"><span class="tag">Piège</span>La raison d'être n'est pas l'<b>objet social</b> : l'objet social délimite les activités exercées, la raison d'être exprime des principes.</p><p class="memo"><span class="tag">Mémo</span>La qualité de société à mission peut être <b>retirée</b> si les conditions légales ne sont plus remplies ou si le contrôle conclut au non-respect des objectifs.</p></div></div>
+</section>
+
+<section class="stage t2" id="organes">
+  <h2><span class="n">2</span>Dirigeants, conseils, comités, censeurs</h2>
+  <div class="tw"><table>
+    <caption>Qui dirige ? D'abord qualifier la forme sociale</caption>
+    <thead><tr><th>Forme sociale</th><th>Dirigeant</th></tr></thead>
+    <tbody>
+      <tr><th>SNC, SCS, sociétés civiles, SARL</th><td>Un ou plusieurs <b>gérants</b></td></tr>
+      <tr><th>SAS</th><td>Le <b>président</b> (les statuts peuvent créer d'autres organes de direction)</td></tr>
+      <tr><th>SA à conseil d'administration (moniste)</th><td>Le <b>directeur général</b>, éventuellement assisté de directeurs généraux délégués</td></tr>
+      <tr><th>SA à directoire et conseil de surveillance (dualiste)</th><td>Le <b>directoire</b></td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot"><p class="memo"><span class="tag">Sur la copie</span>Toujours qualifier la forme sociale avant d'identifier l'organe compétent : une même décision éthique ne se traite pas de la même façon dans une SAS, une SA moniste ou une SA dualiste.</p></div></div>
+
+  <article class="card box">
+    <header><h3>Le pouvoir des dirigeants et ses limites</h3></header>
+    <p class="q">Le dirigeant est-il garant de la durabilité de la société ?</p>
+    <div class="bbody"><p>Les dirigeants ont les pouvoirs de <b>gestion et de représentation</b>, dans les limites de la forme sociale, des statuts et des compétences des autres organes.</p><p>L'éthique devient un <b>critère de décision</b> : solution moins chère ou plus durable, fournisseur compétitif mais exposé à des risques sociaux, croissance ou prévention des risques futurs.</p><p>Leur <b>responsabilité</b> peut être engagée pour une <b>infraction</b>, une <b>violation des statuts</b> ou une <b>faute de gestion</b>, selon le régime invoqué.</p><p>Le dirigeant n'est pas un « garant absolu » : il doit <b>intégrer les risques pertinents</b> dans sa décision.</p></div>
+    
+  </article>
+
+  <figure class="compare">
+    <figcaption>Conseil d'administration ou conseil de surveillance</figcaption>
+    <div class="cgrid">
+      <div class="ccorner"></div><div class="ctop">SA moniste : conseil d'administration</div><div class="ctop">SA dualiste : conseil de surveillance</div>
+      <div class="crow">Mission</div><div class="ccell"><p class="ccol">SA moniste : conseil d'administration</p><p class="chead"><b>Détermine les orientations</b> de l'activité et <b>veille à leur mise en œuvre</b></p></div><div class="ccell"><p class="ccol">SA dualiste : conseil de surveillance</p><p class="chead"><b>Contrôle permanent</b> de la gestion du directoire</p></div>
+      <div class="crow">Texte</div><div class="ccell"><p class="ccol">SA moniste : conseil d'administration</p><p class="chead">Art. L. 225-35 C. com.</p></div><div class="ccell"><p class="ccol">SA dualiste : conseil de surveillance</p><p class="chead">Art. L. 225-68 C. com.</p></div>
+      <div class="crow">Enjeux sociaux et environnementaux</div><div class="ccell"><p class="ccol">SA moniste : conseil d'administration</p><p class="chead">Agit conformément à l'intérêt social en les considérant</p><ul class="cchecks"><li>prend en compte la raison d'être s'il y a lieu</li></ul></div><div class="ccell"><p class="ccol">SA dualiste : conseil de surveillance</p><p class="chead">Le <b>directoire</b> gère et détermine les orientations en les considérant (art. L. 225-64)</p></div>
+      <div class="crow">Rôle en matière de durabilité</div><div class="ccell"><p class="ccol">SA moniste : conseil d'administration</p><p class="chead">Intègre les risques climatiques, sociaux, réglementaires dans la stratégie</p><ul class="cchecks"><li>demande des indicateurs à la direction</li></ul></div><div class="ccell"><p class="ccol">SA dualiste : conseil de surveillance</p><p class="chead">Vérifie la cohérence de la stratégie avec les engagements éthiques et la maîtrise des risques</p></div>
+    </div>
+  </figure>
+  <div class="card"><div class="foot"><p class="trap"><span class="tag">Piège</span>Le conseil de surveillance n'est <b>pas un second directoire</b> : il surveille la gestion, il ne gère pas.</p><p class="memo"><span class="tag">Mémo</span>La qualité de la décision du conseil dépend de la <b>qualité de l'information</b> qu'il reçoit.</p></div></div>
+
+  <div class="tiles two">
+    <div class="tile"><h3>Comité d'audit</h3><p>Suit l'élaboration de l'information <b>comptable, financière et de durabilité</b>, et l'efficacité du contrôle interne et de la gestion des risques (art. L. 821-67 C. com., entités concernées). Prévient le <b>greenwashing</b> et la manipulation de l'information.</p></div>
+    <div class="tile"><h3>Rémunérations</h3><p>Examine la politique de rémunération des dirigeants ; peut y intégrer des <b>critères de performance durable</b> pour éviter les incitations de court terme.</p></div>
+    <div class="tile"><h3>Nominations</h3><p>Composition des organes, <b>diversité des compétences</b> (financières, juridiques, sociales, environnementales), préparation des successions.</p></div>
+    <div class="tile"><h3>Risques, RSE, stratégie, conformité</h3><p>Cartographie des risques, enjeux sociaux et environnementaux, grandes orientations, respect des normes.</p></div>
+  </div>
+  <div class="card"><div class="foot"><p class="trap"><span class="tag">Piège</span>Un comité <b>prépare, analyse et recommande</b> ; il <b>ne décide pas</b> à la place du conseil. Chaque comité doit avoir une mission claire, sans chevauchement (point souligné par l'AMF).</p></div></div>
+
+  <article class="card box">
+    <header><h3>Les censeurs</h3></header>
+    <p class="q">Quels pouvoirs a un censeur ?</p>
+    <div class="bbody"><p><b>Censeur</b> : personne investie <b>par les statuts</b> d'une mission d'observation, de surveillance ou de conseil auprès des organes sociaux, <b>sans pouvoir de gestion</b>.</p><p>Organe <b>facultatif</b> de la SA : il peut assister aux réunions du conseil, demander des éclaircissements dans le périmètre de sa mission, présenter des observations aux actionnaires si les statuts le prévoient.</p></div>
+    <div class="foot"><p class="trap"><span class="tag">Piège</span>Ne jamais prêter au censeur des pouvoirs que les <b>statuts</b> ne lui donnent pas.</p></div>
+  </article>
+</section>
+
+<section class="stage t3" id="cse">
+  <h2><span class="n">3</span>Le CSE et les salariés</h2>
+  <div class="tw"><table>
+    <caption>Le comité social et économique</caption>
+    <thead><tr><th>Question</th><th>Règle</th><th>Texte</th></tr></thead>
+    <tbody>
+      <tr><th>Mise en place</th><td>Au moins <b>11 salariés</b> pendant <b>12 mois consécutifs</b></td><td>Art. L. 2311-2 C. trav.</td></tr>
+      <tr><th>Durée du mandat</th><td><b>4 ans</b> ; un accord collectif peut la réduire, sans descendre sous <b>2 ans</b></td><td>C. trav.</td></tr>
+      <tr><th>Attributions élargies</th><td>Entreprises d'au moins <b>50 salariés</b> : information et consultation sur l'organisation, la gestion et la marche générale de l'entreprise</td><td>Art. L. 2312-8 C. trav.</td></tr>
+      <tr><th>Consultations récurrentes</th><td>Orientations stratégiques ; situation économique et financière ; politique sociale, conditions de travail et emploi</td><td>Art. L. 2312-17 C. trav.</td></tr>
+      <tr><th>Volet environnemental</th><td>Informé des <b>conséquences environnementales</b> de l'activité lors de ces consultations ; consulté sur les <b>informations de durabilité</b> dans les entreprises soumises au reporting</td><td>Art. L. 2312-17 C. trav.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot"><p class="trap"><span class="tag">Piège</span>Le CSE <b>ne dirige pas</b> l'entreprise et n'a <b>pas de droit de veto</b> : il informe, est consulté, représente les salariés et peut alerter.</p></div></div>
+
+  <article class="card">
+    <header><h3>Les droits d'alerte du CSE</h3></header>
+    <p class="q">Sur quel fondement le CSE peut-il déclencher une alerte ?</p>
+    <div class="syl">
+      <div class="zone maj hideable"><h4><b>Règle</b> le principe</h4><div class="zbody"><p>Le CSE dispose de droits d'alerte <b>propres</b>, liés à sa qualité d'instance représentative du personnel.</p></div></div>
+      <div class="zone"><h4><b>Dans l'énoncé</b> à vérifier</h4><div class="zbody"><ul class="check"><li>Atteinte aux <b>droits des personnes</b>, à leur santé physique ou mentale, aux libertés individuelles : art. L. 2312-59 C. trav.</li><li>Faits affectant de manière <b>préoccupante</b> la situation économique : alerte économique, art. L. 2312-60 C. trav.</li><li><b>Danger grave et imminent</b> : alerte prévue par le Code du travail</li></ul></div></div>
+      <div class="zone hideable"><h4><b>Conclusion</b> à rédiger</h4><div class="zbody"><p>Citer le texte de l'alerte exercée. Ce régime est <b>distinct</b> du statut de lanceur d'alerte de la loi Sapin II.</p></div></div>
+    </div>
+    <div class="foot"><p class="ex"><span class="tag">Fil rouge</span>Le CSE de VERDANE apprend que des opérateurs manipulent un solvant sans protection : il exerce l'alerte pour atteinte à la santé des personnes (L. 2312-59), pas le régime des lanceurs d'alerte.</p></div>
+  </article>
+
+  <article class="card box">
+    <header><h3>Les salariés, partie prenante</h3></header>
+    <p class="q">Pourquoi une politique éthique ne peut-elle pas reposer sur les seuls organes sociaux ?</p>
+    <div class="bbody"><p>Les salariés appliquent les règles internes, participent aux dispositifs de <b>conformité</b>, peuvent <b>signaler</b> des faits et mettent en œuvre la politique RSE.</p><p>Ils sont concernés par la santé et la sécurité, l'égalité professionnelle, la non-discrimination, la prévention du harcèlement et la protection des lanceurs d'alerte.</p><p>Sans <b>procédures concrètes, formation et dispositif d'alerte</b>, une politique éthique reste purement déclarative.</p></div>
+    
+  </article>
+
+  <figure class="flow">
+    <figcaption>La chaîne interne de responsabilité</figcaption>
+    <div class="frow">
+      <div class="fstep"><p class="fn">1</p><p class="fq">Direction</p><p class="fsrc">prend et met en œuvre les décisions</p></div>
+      <div class="fouts"></div>
+    </div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">2</p><p class="fq">Conseil</p><p class="fsrc">fixe les orientations ou contrôle la gestion, selon la forme sociale</p></div>
+      <div class="fouts"></div>
+    </div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">3</p><p class="fq">Comités</p><p class="fsrc">approfondissent les sujets techniques</p></div>
+      <div class="fouts"></div>
+    </div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">4</p><p class="fq">CSE</p><p class="fsrc">représente les salariés</p></div>
+      <div class="fouts"></div>
+    </div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">5</p><p class="fq">Salariés</p><p class="fsrc">participent à la mise en œuvre et signalent les difficultés</p></div>
+      <div class="fouts"></div>
+    </div>
+    
+  </figure>
+  <div class="card"><div class="foot"><p class="memo"><span class="tag">Sur la copie</span>Qui décide ? Qui contrôle ? Qui est consulté ? Qui reçoit l'information ? Qui peut alerter ? Qui rend compte ?</p></div></div>
+</section>
+
+<section class="stage t4" id="externes">
+  <h2><span class="n">4</span>Acteurs externes : juges, AMF, associations</h2>
+  <figure class="compare">
+    <figcaption>Siège ou parquet</figcaption>
+    <div class="cgrid">
+      <div class="ccorner"></div><div class="ctop">Magistrats du siège</div><div class="ctop">Magistrats du parquet</div>
+      <div class="crow">Rôle</div><div class="ccell"><p class="ccol">Magistrats du siège</p><p class="chead"><b>Rendent les décisions</b> de justice dans les litiges qui leur sont soumis</p></div><div class="ccell"><p class="ccol">Magistrats du parquet</p><p class="chead"><b>Représentent les intérêts de la société</b> et exercent l'action publique en matière pénale</p></div>
+      <div class="crow">Face à un manquement éthique</div><div class="ccell"><p class="ccol">Magistrats du siège</p><p class="chead">Statuent sur la responsabilité : faute, préjudice, causalité, proportionnalité</p></div><div class="ccell"><p class="ccol">Magistrats du parquet</p><p class="chead">Décident des <b>suites à donner</b> aux faits portés à leur connaissance</p></div>
+    </div>
+  </figure>
+  <div class="card"><div class="foot"><p class="trap"><span class="tag">Piège</span>Ne pas présenter les magistrats comme un bloc : siège et parquet n'ont pas les mêmes fonctions.</p></div></div>
+
+  <article class="card box">
+    <header><h3>Le juge rend l'éthique effective</h3></header>
+    <p class="q">Comment transformer un problème éthique en question juridique ?</p>
+    <div class="bbody"><p>Un principe éthique ne produit d'effet juridique que s'il se rattache à une <b>obligation, une interdiction ou un droit</b> invocable.</p><p>Fondements possibles : droit des sociétés, du travail, de l'environnement, pénal, de la consommation, responsabilité civile.</p><p>La qualification : quel comportement ? quelle norme ? quelle obligation ? quelle faute ? quel préjudice ? quelle sanction ?</p></div>
+    
+  </article>
+
+  <article class="card box">
+    <header><h3>L'Autorité des marchés financiers</h3><span class="core">Par cœur</span></header>
+    <p class="q">L'AMF est-elle un juge ?</p>
+    <div class="bbody"><p><b>AMF</b> : <b>autorité publique indépendante</b> chargée de protéger l'épargne investie dans les instruments financiers, de veiller à l'<b>information des investisseurs</b> et au bon fonctionnement des marchés.</p><p>Elle contrôle l'information publiée par les sociétés cotées, publie des recommandations sur la gouvernance et suit les <b>informations de durabilité</b> des émetteurs (avec les travaux européens de l'ESMA).</p><p>Elle attend une gouvernance claire de l'information de durabilité : partage des rôles entre conseil, direction et comités, collecte des données, contrôle interne, lien avec l'information financière.</p></div>
+    <div class="foot"><p class="trap"><span class="tag">Piège</span>L'AMF n'est <b>pas un tribunal</b> : missions administratives de régulation, avec des pouvoirs de <b>contrôle et de sanction</b> dans son domaine.</p><p class="memo"><span class="tag">Mémo</span>Plus une information est stratégique et réglementée, plus la gouvernance doit en démontrer la <b>fiabilité, la traçabilité et la responsabilité</b>.</p></div>
+  </article>
+
+  <article class="card box">
+    <header><h3>Associations et ONG : des contre-pouvoirs</h3></header>
+    <p class="q">Quels moyens d'action ont les associations et ONG ?</p>
+    <div class="bbody"><p>Elles <b>enquêtent</b>, produisent des rapports, <b>alertent l'opinion</b>, dialoguent avec les entreprises, interpellent les pouvoirs publics et, si les conditions de recevabilité sont réunies, <b>agissent en justice</b>.</p><p>Sans pouvoir administratif ni juridictionnel, elles exercent un <b>contrôle sociétal</b> : elles révèlent l'écart entre engagements publics et pratiques, avec un effet sur la réputation et le risque juridique.</p></div>
+    <div class="foot"><p class="ex"><span class="tag">Fil rouge</span>Une ONG publie un rapport montrant que les emballages « 100 % recyclables » de VERDANE ne le sont pas dans la plupart des filières : risque de greenwashing, donc de contentieux et d'atteinte à la réputation.</p></div>
+  </article>
+</section>
+
+<section class="stage t5" id="alerte">
+  <h2><span class="n">5</span>Le lanceur d'alerte</h2>
+  <article class="card">
+    <header><h3>La qualification de lanceur d'alerte</h3><span class="core">Par cœur</span></header>
+    <p class="q">Qui peut bénéficier de la protection du lanceur d'alerte ?</p>
+    <div class="syl">
+      <div class="zone maj hideable"><h4><b>Règle</b> le principe</h4><div class="zbody"><p><b>Art. 6 loi Sapin II</b> (9 décembre 2016), modifié par la <b>loi Waserman du 21 mars 2022</b> : une <b>personne physique</b> qui signale ou divulgue, <b>sans contrepartie financière directe</b> et <b>de bonne foi</b>, des informations sur un crime, un délit, une menace ou un préjudice pour l'intérêt général, ou une violation (ou tentative de dissimulation d'une violation) du droit.</p></div></div>
+      <div class="zone"><h4><b>Dans l'énoncé</b> à vérifier</h4><div class="zbody"><ul class="check"><li>Une personne physique, pas une société ni une association ?</li><li>Aucune rémunération directe en échange du signalement ?</li><li>Bonne foi ; informations du champ de l'article 6, non couvertes par un secret légal exclu ?</li></ul></div></div>
+      <div class="zone hideable"><h4><b>Conclusion</b> à rédiger</h4><div class="zbody"><p>Toutes les conditions réunies : statut de lanceur d'alerte, puis régime de protection. Sinon, pas de protection légale.</p></div></div>
+    </div>
+    <div class="foot"><p class="trap"><span class="tag">Piège</span>Tout dénonciateur n'est pas lanceur d'alerte : <b>vérifier la qualification avant d'appliquer la protection</b>.</p></div>
+  </article>
+
+  <figure class="flow">
+    <figcaption>Les canaux de signalement depuis 2022</figcaption>
+    <div class="frow">
+      <div class="fstep"><p class="fn">1</p><p class="fq">Signalement interne</p><p class="fsrc">par les canaux de l'entité, qui doit les avoir organisés si elle y est soumise</p></div>
+      <div class="fouts"></div>
+    </div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">2</p><p class="fq">Signalement externe</p><p class="fsrc">auprès d'une autorité compétente, <b>directement</b> ou après un signalement interne</p></div>
+      <div class="fouts"></div>
+    </div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">3</p><p class="fq">Divulgation publique</p><ul class="ffacts"><li>absence de traitement approprié après un signalement externe</li><li>danger grave et imminent</li><li>risque de représailles ou de dissimulation</li></ul><p class="fsrc">seulement dans les cas de l'article 8 de la loi Sapin II</p></div>
+      <div class="fouts"></div>
+    </div>
+    
+  </figure>
+  <div class="card"><div class="foot"><p class="trap"><span class="tag">Piège</span>Depuis 2022, il n'y a <b>plus d'obligation générale de signalement interne préalable</b>.</p><p class="memo"><span class="tag">Méthode</span>Trois questions distinctes : la <b>recevabilité</b> de l'alerte, la <b>procédure</b> de traitement, la <b>protection</b> de l'auteur.</p></div></div>
+
+  <div class="tw"><table>
+    <caption>La protection du lanceur d'alerte</caption>
+    <thead><tr><th>Protection</th><th>Contenu</th><th>Texte (loi Sapin II)</th></tr></thead>
+    <tbody>
+      <tr><th>Confidentialité</th><td>Identité de l'auteur, des personnes visées et informations recueillies</td><td>Art. 9</td></tr>
+      <tr><th>Interdiction des représailles</th><td>Licenciement, rétrogradation, sanction, intimidation, discrimination… interdits si les conditions sont réunies ; <b>irresponsabilité civile et pénale</b> sous conditions</td><td>Art. 10-1</td></tr>
+      <tr><th>Recours prud'homal</th><td>Rupture du contrat de travail consécutive à une alerte : saisine du conseil de prud'hommes</td><td>Art. 12</td></tr>
+      <tr><th>Extension</th><td>Facilitateurs, personnes physiques liées au lanceur d'alerte, certaines entités qu'il contrôle</td><td>Loi Sapin II</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot"><p class="trap"><span class="tag">Attention</span>La fiche d'articles du professeur rattache les procédures internes de recueil des signalements à l'article 7-1 ; ce point est à vérifier sur Légifrance (l'organisation des canaux de signalement figure à l'article 8).</p></div></div>
+
+  <div class="tw"><table>
+    <caption>Jurisprudence</caption>
+    <thead><tr><th>Décision</th><th>Apport</th></tr></thead>
+    <tbody>
+      <tr><th>CEDH, gde ch., 12 février 2008, <b>Guja c. Moldova</b></th><td>Arrêt fondateur : critères de protection de celui qui divulgue des informations obtenues dans le cadre professionnel.</td></tr>
+      <tr><th>CEDH, gde ch., 14 février 2023, <b>Halet c. Luxembourg</b> (LuxLeaks)</th><td>Condamnation pénale d'un salarié ayant transmis des documents fiscaux à la presse : <b>violation de l'article 10 CEDH</b> (liberté d'expression), sanction disproportionnée. Critères appréciés globalement : canaux utilisés, intérêt public, authenticité, préjudice pour l'employeur, bonne foi, sévérité de la sanction.</td></tr>
+      <tr><th>Cons. const., 17 mars 2022</th><td>Contrôle de la loi Waserman : <b>censure ciblée de l'article 11</b> pour un motif de procédure législative, sans remise en cause du dispositif de protection.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot"><p class="memo"><span class="tag">Sur la copie</span>Une divulgation d'informations confidentielles n'est pas automatiquement une faute : mettre en balance liberté d'expression, intérêt général, loyauté et intérêts légitimes de l'entreprise.</p></div></div>
+
+  <article class="card box">
+    <header><h3>Prévenir, détecter, contrôler, sanctionner</h3></header>
+    <p class="q">Comment les acteurs du chapitre se complètent-ils ?</p>
+    <div class="bbody"><p><b>Prévenir</b> : dirigeants, conseils, comités, procédures internes, formation.</p><p><b>Détecter</b> : salariés, CSE, dispositifs d'alerte, organes de contrôle.</p><p><b>Contrôler</b> : en interne, conseils et comités ; en externe, autorités comme l'AMF.</p><p><b>Sanctionner</b> : autorités administratives et juridictions, dans les conditions des textes.</p><p>La responsabilité n'est <b>pas automatiquement collective</b> : chaque acteur répond dans son cadre juridique. La qualification des compétences précède toujours l'analyse de la responsabilité.</p></div>
+    
+  </article>
+</section>
+
+<section class="stage t0" id="reciter">
+  <h2><span class="n">6</span>À réciter</h2>
+  <div class="tw"><table>
+    
+    <thead><tr><th>Question</th><th>Réponse</th></tr></thead>
+    <tbody>
+      <tr><th>Définition de la gouvernance</th><td>Mécanismes par lesquels la société est dirigée, contrôlée et rend compte.</td></tr>
+      <tr><th>Art. 1833 C. civ.</th><td>Gestion dans l'intérêt social, en considérant les enjeux sociaux et environnementaux (loi PACTE, 22 mai 2019).</td></tr>
+      <tr><th>Art. 1835 C. civ.</th><td>Raison d'être statutaire, facultative.</td></tr>
+      <tr><th>Société à mission</th><td>Raison d'être + objectifs + comité de mission + OTI + greffe (L. 210-10 s.).</td></tr>
+      <tr><th>Conseil d'administration</th><td>Orientations et surveillance de leur mise en œuvre (L. 225-35).</td></tr>
+      <tr><th>Conseil de surveillance</th><td>Contrôle permanent de la gestion du directoire (L. 225-68).</td></tr>
+      <tr><th>Comité d'audit</th><td>Information comptable, financière et de durabilité, contrôle interne (L. 821-67).</td></tr>
+      <tr><th>Comités</th><td>Préparent et recommandent, ne décident pas.</td></tr>
+      <tr><th>Censeur</th><td>Facultatif, pouvoirs fixés par les statuts, aucun pouvoir de gestion.</td></tr>
+      <tr><th>CSE</th><td>11 salariés pendant 12 mois ; mandat de 4 ans (2 ans minimum par accord) ; ni direction ni veto.</td></tr>
+      <tr><th>CSE et environnement</th><td>Informé des conséquences environnementales (L. 2312-17).</td></tr>
+      <tr><th>Alertes du CSE</th><td>Droits des personnes (L. 2312-59), économique (L. 2312-60), danger grave et imminent.</td></tr>
+      <tr><th>Siège / parquet</th><td>Juger / exercer l'action publique.</td></tr>
+      <tr><th>AMF</th><td>Autorité publique indépendante, régulation, contrôle et sanction, pas un tribunal.</td></tr>
+      <tr><th>Lanceur d'alerte</th><td>Personne physique, sans contrepartie financière directe, de bonne foi (art. 6 Sapin II).</td></tr>
+      <tr><th>Canaux</th><td>Interne ou externe au choix ; divulgation publique encadrée (art. 8).</td></tr>
+      <tr><th>Protection</th><td>Confidentialité (art. 9), représailles interdites (art. 10-1), prud'hommes (art. 12).</td></tr>
+      <tr><th>Arrêts</th><td>Guja (2008), Halet (2023), Cons. const. 17 mars 2022.</td></tr>
+    </tbody>
+  </table></div>
+
+  <figure class="flow">
+    <figcaption>Le schéma de raisonnement du cours</figcaption>
+    <div class="frow">
+      <div class="fstep"><p class="fn">1</p><p class="fq">Identifier l'information et son origine</p></div>
+      <div class="fouts"></div>
+    </div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">2</p><p class="fq">Identifier l'acteur interne compétent</p><p class="fsrc">direction, conseil, comité, CSE ou salarié</p></div>
+      <div class="fouts"></div>
+    </div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">3</p><p class="fq">Vérifier les obligations</p><p class="fsrc">prévention, consultation, contrôle, signalement</p></div>
+      <div class="fouts"></div>
+    </div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">4</p><p class="fq">Risque externe ou réglementaire : l'autorité compétente</p><p class="fsrc">juge, parquet, AMF</p></div>
+      <div class="fouts"></div>
+    </div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">5</p><p class="fq">Alerte ou action associative ?</p></div>
+      <div class="fouts"></div>
+    </div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">6</p><p class="fq">Qualifier juridiquement le comportement</p></div>
+      <div class="fouts"></div>
+    </div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">7</p><p class="fq">Conséquences</p><p class="fsrc">mise en conformité, responsabilité, sanction, protection, réparation</p></div>
+      <div class="fouts"></div>
+    </div>
+    
+  </figure>
+
+  <div class="tw"><table>
+    <caption>Les erreurs à éviter</caption>
+    <thead><tr><th>À éviter</th><th>À retenir</th></tr></thead>
+    <tbody>
+      <tr><th>Confondre CA et conseil de surveillance</th><td>Le CA fixe les orientations ; le CS contrôle la gestion du directoire.</td></tr>
+      <tr><th>Faire du CSE un organe de direction</th><td>Information, consultation, alerte.</td></tr>
+      <tr><th>Présenter l'AMF comme un tribunal</th><td>Régulateur : contrôle et sanction dans son domaine.</td></tr>
+      <tr><th>Qualifier tout dénonciateur de lanceur d'alerte</th><td>Conditions légales précises.</td></tr>
+      <tr><th>Prêter des pouvoirs implicites au censeur</th><td>Seulement ceux des statuts.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<footer>
+  <p>Fiche bâtie sur le cours du professeur (chapitre 5) et ses fiches d'articles, de définitions et de jurisprudence. Fil rouge VERDANE inventé, sans lien avec les exercices du professeur. Programme 2027 (arrêté du 4 août 2025) : le détail de l'annexe pour ce chapitre n'a pas été vérifié.</p>
+</footer>
+
+</div>
+
+<button id="toggle" type="button" aria-pressed="false">Me tester</button>
+<p class="teststate" aria-live="polite">Récite la règle et la sanction, puis touche la zone pour vérifier.</p>
+
+<script>
+(function(){
+  var btn=document.getElementById('toggle');
+  function reveal(el){ el.classList.add('shown'); }
+  btn.addEventListener('click',function(){
+    var on=!document.body.classList.contains('test');
+    document.body.classList.toggle('test',on);
+    btn.setAttribute('aria-pressed',on?'true':'false');
+    btn.textContent=on?'Tout afficher':'Me tester';
+    document.querySelectorAll('.shown').forEach(function(e){e.classList.remove('shown')});
+    document.querySelectorAll('.hideable, tbody tr').forEach(function(e){
+      if(on){e.setAttribute('tabindex','0')}else{e.removeAttribute('tabindex')}
+    });
+  });
+  document.addEventListener('click',function(ev){
+    if(!document.body.classList.contains('test'))return;
+    var t=ev.target.closest('.hideable, tbody tr');
+    if(t)reveal(t);
+  });
+  document.addEventListener('keydown',function(ev){
+    if(!document.body.classList.contains('test'))return;
+    if(ev.key!=='Enter'&&ev.key!==' ')return;
+    var t=ev.target.closest&&ev.target.closest('.hideable, tbody tr');
+    if(t&&t===ev.target){ev.preventDefault();reveal(t)}
+  });
+})();
+</script>

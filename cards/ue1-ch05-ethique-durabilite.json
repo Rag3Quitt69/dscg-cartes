@@ -1,0 +1,541 @@
+{
+  "schema": 1,
+  "deck": {
+    "id": "ue1-ch05",
+    "ue": "UE1",
+    "ueTitre": "Gestion juridique, fiscale et sociale",
+    "chapitre": 5,
+    "titre": "Les acteurs de l'éthique et de la durabilité",
+    "themes": [
+      {
+        "id": "cadre",
+        "titre": "Gouvernance, intérêt social, raison d'être",
+        "couleur": "sarcelle",
+        "ordre": 1
+      },
+      {
+        "id": "organes",
+        "titre": "Dirigeants, conseils, comités, censeurs",
+        "couleur": "bleu",
+        "ordre": 2
+      },
+      {
+        "id": "cse",
+        "titre": "Le CSE et les salariés",
+        "couleur": "violet",
+        "ordre": 3
+      },
+      {
+        "id": "externes",
+        "titre": "Acteurs externes : juges, AMF, associations",
+        "couleur": "vert",
+        "ordre": 4
+      },
+      {
+        "id": "alerte",
+        "titre": "Le lanceur d'alerte",
+        "couleur": "rouge",
+        "ordre": 5
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "ue1-ch05-001",
+      "theme": "cadre",
+      "type": "regle",
+      "question": "Qu'est-ce que la gouvernance d'entreprise ?",
+      "reponse": "L'ensemble des mécanismes par lesquels une société est **dirigée, contrôlée et rend compte** de son activité.",
+      "source": "Cours"
+    },
+    {
+      "id": "ue1-ch05-002",
+      "theme": "cadre",
+      "type": "regle",
+      "question": "Que prévoit l'article 1833 du Code civil depuis la loi PACTE ?",
+      "reponse": "La société est **gérée dans son intérêt social**, en **prenant en considération les enjeux sociaux et environnementaux** de son activité.",
+      "source": "Art. 1833 C. civ. ; loi PACTE du 22 mai 2019"
+    },
+    {
+      "id": "ue1-ch05-003",
+      "theme": "cadre",
+      "type": "regle",
+      "question": "Qu'est-ce que l'intérêt social ?",
+      "reponse": "L'intérêt **propre de la société**, personne morale, qui guide les décisions prises en son nom. Il ne se confond ni avec l'intérêt d'un associé, ni avec celui d'un dirigeant ou des salariés.",
+      "source": "Art. 1833 C. civ."
+    },
+    {
+      "id": "ue1-ch05-004",
+      "theme": "cadre",
+      "type": "qcm",
+      "question": "L'article 1833 du Code civil impose-t-il de faire primer l'environnement sur l'intérêt économique de la société ?",
+      "reponse": "Non : c'est une obligation de **prise en considération** des enjeux pertinents, ni une obligation de résultat environnemental, ni une primauté automatique.",
+      "source": "Art. 1833 C. civ.",
+      "choix": [
+        "Oui, toujours",
+        "Non, il impose seulement de prendre en considération les enjeux pertinents",
+        "Oui, pour les seules sociétés cotées",
+        "Non, il ne concerne que les associés"
+      ],
+      "bonne": 1
+    },
+    {
+      "id": "ue1-ch05-005",
+      "theme": "cadre",
+      "type": "regle",
+      "question": "Comment un dirigeant se prémunit-il en pratique au regard de l'article 1833 du Code civil ?",
+      "reponse": "En **documentant** sa décision : risques identifiés, informations examinées, arbitrages et motifs.",
+      "source": "Art. 1833 C. civ."
+    },
+    {
+      "id": "ue1-ch05-006",
+      "theme": "cadre",
+      "type": "regle",
+      "question": "Intérêt commun des associés et intérêt social : quelle différence ?",
+      "reponse": "L'**intérêt commun des associés** concerne la **constitution** de la société ; l'**intérêt social** guide sa **gestion**.",
+      "source": "Art. 1833 C. civ."
+    },
+    {
+      "id": "ue1-ch05-007",
+      "theme": "cadre",
+      "type": "regle",
+      "question": "Qu'est-ce que la raison d'être d'une société ?",
+      "reponse": "Les **principes** dont la société se dote et pour le respect desquels elle entend **affecter des moyens** dans la réalisation de son activité. Elle est **facultative** et peut figurer dans les statuts.",
+      "source": "Art. 1835 C. civ."
+    },
+    {
+      "id": "ue1-ch05-008",
+      "theme": "cadre",
+      "type": "qcm",
+      "question": "Qu'est-ce qui distingue la raison d'être de l'objet social ?",
+      "reponse": "L'objet social **délimite les activités** exercées ; la raison d'être exprime des **principes** auxquels la société affecte des moyens.",
+      "source": "Art. 1835 C. civ.",
+      "choix": [
+        "Rien, ce sont des synonymes",
+        "L'objet social délimite les activités, la raison d'être exprime des principes",
+        "La raison d'être est obligatoire, l'objet social facultatif",
+        "L'objet social ne concerne que les SA"
+      ],
+      "bonne": 1
+    },
+    {
+      "id": "ue1-ch05-009",
+      "theme": "cadre",
+      "type": "regle",
+      "question": "Quelles conditions pour être une société à mission ?",
+      "reponse": "- raison d'être **statutaire**\n- **objectifs sociaux et environnementaux** dans les statuts\n- **comité de mission** (ou référent dans les petites entreprises)\n- vérification par un **organisme tiers indépendant**, et déclaration au greffe",
+      "source": "Art. L. 210-10 s. C. com."
+    },
+    {
+      "id": "ue1-ch05-010",
+      "theme": "cadre",
+      "type": "regle",
+      "question": "Quel est le rôle du comité de mission ?",
+      "reponse": "Il **suit l'exécution des objectifs** et présente un **rapport joint au rapport de gestion**. Il ne se substitue pas aux organes de direction.",
+      "source": "Art. L. 210-10 s. C. com."
+    },
+    {
+      "id": "ue1-ch05-011",
+      "theme": "cadre",
+      "type": "regle",
+      "question": "Qu'est-ce que la gouvernance partenariale ?",
+      "reponse": "Une gouvernance qui prend en compte la **pluralité des parties prenantes** (salariés, clients, investisseurs, autorités, ONG…) **sans leur donner des pouvoirs identiques**.",
+      "source": "Cours"
+    },
+    {
+      "id": "ue1-ch05-012",
+      "theme": "organes",
+      "type": "regle",
+      "question": "Quel est le premier réflexe pour identifier l'organe compétent dans un cas pratique ?",
+      "reponse": "**Qualifier la forme sociale** : le dirigeant et les organes de contrôle ne sont pas les mêmes dans une SARL, une SAS, une SA moniste ou une SA dualiste.",
+      "source": "Cours"
+    },
+    {
+      "id": "ue1-ch05-013",
+      "theme": "organes",
+      "type": "qcm",
+      "question": "Qui dirige une SA à directoire et conseil de surveillance ?",
+      "reponse": "Le **directoire** assure la direction ; le conseil de surveillance contrôle sa gestion.",
+      "source": "Art. L. 225-64 et L. 225-68 C. com.",
+      "choix": [
+        "Le directeur général",
+        "Le conseil de surveillance",
+        "Le directoire",
+        "Le président du conseil de surveillance"
+      ],
+      "bonne": 2
+    },
+    {
+      "id": "ue1-ch05-014",
+      "theme": "organes",
+      "type": "regle",
+      "question": "Qui est le dirigeant légal d'une SAS ? Et d'une SARL ?",
+      "reponse": "SAS : le **président** (les statuts peuvent créer d'autres organes de direction).\nSARL : un ou plusieurs **gérants**.",
+      "source": "Cours"
+    },
+    {
+      "id": "ue1-ch05-015",
+      "theme": "organes",
+      "type": "regle",
+      "question": "Pour quelles fautes la responsabilité d'un dirigeant peut-elle être engagée ?",
+      "reponse": "Une **infraction**, une **violation des statuts** ou une **faute de gestion**, selon le régime invoqué. Il n'est pas garant absolu de la durabilité, mais doit intégrer les risques pertinents.",
+      "source": "Cours"
+    },
+    {
+      "id": "ue1-ch05-016",
+      "theme": "organes",
+      "type": "regle",
+      "question": "Quelle est la mission du conseil d'administration ?",
+      "reponse": "Il **détermine les orientations** de l'activité et **veille à leur mise en œuvre**, conformément à l'intérêt social, en considérant les enjeux sociaux et environnementaux, et la raison d'être s'il y a lieu.",
+      "source": "Art. L. 225-35 C. com."
+    },
+    {
+      "id": "ue1-ch05-017",
+      "theme": "organes",
+      "type": "regle",
+      "question": "Quelle est la mission du conseil de surveillance ?",
+      "reponse": "Le **contrôle permanent de la gestion du directoire**. Il ne gère pas la société au quotidien.",
+      "source": "Art. L. 225-68 C. com."
+    },
+    {
+      "id": "ue1-ch05-018",
+      "theme": "organes",
+      "type": "qcm",
+      "question": "Un énoncé présente le conseil de surveillance comme l'organe qui arrête la politique d'achats de la SA dualiste. Que faut-il corriger ?",
+      "reponse": "Le conseil de surveillance **contrôle** la gestion ; la gestion, y compris les achats, relève du **directoire**.",
+      "source": "Art. L. 225-64 et L. 225-68 C. com.",
+      "choix": [
+        "Rien, c'est exact",
+        "C'est le directoire qui gère ; le conseil de surveillance contrôle",
+        "C'est l'assemblée générale qui décide des achats",
+        "C'est le comité d'audit qui décide"
+      ],
+      "bonne": 1
+    },
+    {
+      "id": "ue1-ch05-019",
+      "theme": "organes",
+      "type": "regle",
+      "question": "Que suit le comité d'audit, selon l'article L. 821-67 du Code de commerce ?",
+      "reponse": "L'élaboration et le contrôle de l'information **comptable, financière et de durabilité**, et l'efficacité du **contrôle interne** et de la **gestion des risques**.",
+      "source": "Art. L. 821-67 C. com."
+    },
+    {
+      "id": "ue1-ch05-020",
+      "theme": "organes",
+      "type": "regle",
+      "question": "Un comité spécialisé du conseil peut-il décider à la place du conseil ?",
+      "reponse": "Non. Il **prépare, analyse et recommande** ; la décision reste à l'organe compétent selon la loi ou les statuts.",
+      "source": "Cours"
+    },
+    {
+      "id": "ue1-ch05-021",
+      "theme": "organes",
+      "type": "regle",
+      "question": "Comment le comité des rémunérations peut-il servir la durabilité ?",
+      "reponse": "En intégrant des **critères de performance durable** (sociaux, environnementaux, conformité) dans la rémunération des dirigeants, pour limiter les incitations de **court terme**.",
+      "source": "Cours"
+    },
+    {
+      "id": "ue1-ch05-022",
+      "theme": "organes",
+      "type": "regle",
+      "question": "Quel est le rôle du comité des nominations ?",
+      "reponse": "La composition des organes, la **diversité des compétences** (financières, juridiques, sociales, environnementales, risques) et la préparation des **successions**.",
+      "source": "Cours"
+    },
+    {
+      "id": "ue1-ch05-023",
+      "theme": "organes",
+      "type": "regle",
+      "question": "Qu'est-ce qu'un censeur ?",
+      "reponse": "Une personne investie **par les statuts** d'une mission d'observation, de surveillance ou de conseil auprès des organes sociaux, **sans pouvoir de gestion**. Organe facultatif.",
+      "source": "Cours"
+    },
+    {
+      "id": "ue1-ch05-024",
+      "theme": "organes",
+      "type": "cas",
+      "question": "Un censeur de SA veut bloquer une décision du conseil qu'il juge contraire à la charte éthique. Le peut-il ?",
+      "reponse": "Non, sauf si les **statuts** lui donnent ce pouvoir : il n'a que les attributions statutaires (observation, conseil, observations aux actionnaires), jamais de pouvoir de gestion.",
+      "source": "Cours"
+    },
+    {
+      "id": "ue1-ch05-025",
+      "theme": "cse",
+      "type": "regle",
+      "question": "Quand le CSE doit-il être mis en place ?",
+      "reponse": "Lorsque l'entreprise atteint **au moins 11 salariés pendant 12 mois consécutifs**.",
+      "source": "Art. L. 2311-2 C. trav."
+    },
+    {
+      "id": "ue1-ch05-026",
+      "theme": "cse",
+      "type": "regle",
+      "question": "Pour quelle durée les membres du CSE sont-ils élus ?",
+      "reponse": "**4 ans** ; un accord collectif peut réduire cette durée, sans descendre sous **2 ans**.",
+      "source": "C. trav."
+    },
+    {
+      "id": "ue1-ch05-027",
+      "theme": "cse",
+      "type": "regle",
+      "question": "Sur quoi portent les consultations récurrentes du CSE ?",
+      "reponse": "- les **orientations stratégiques**\n- la **situation économique et financière**\n- la **politique sociale**, les conditions de travail et l'emploi",
+      "source": "Art. L. 2312-17 C. trav."
+    },
+    {
+      "id": "ue1-ch05-028",
+      "theme": "cse",
+      "type": "regle",
+      "question": "Quel est le volet environnemental des consultations récurrentes du CSE ?",
+      "reponse": "Il y est **informé des conséquences environnementales** de l'activité ; dans les entreprises soumises au reporting de durabilité, il est aussi consulté sur les **informations de durabilité**.",
+      "source": "Art. L. 2312-17 C. trav."
+    },
+    {
+      "id": "ue1-ch05-029",
+      "theme": "cse",
+      "type": "qcm",
+      "question": "Le CSE rend un avis défavorable sur un projet de réorganisation. Quelle conséquence ?",
+      "reponse": "Le CSE est consulté mais n'a **pas de droit de veto** : l'avis ne bloque pas la décision.",
+      "source": "Cours ; C. trav.",
+      "choix": [
+        "Le projet est annulé",
+        "Le projet est suspendu jusqu'à un nouvel avis",
+        "Le projet peut être mené, l'avis ne lie pas la direction",
+        "Le projet doit être soumis à l'AMF"
+      ],
+      "bonne": 2
+    },
+    {
+      "id": "ue1-ch05-030",
+      "theme": "cse",
+      "type": "regle",
+      "question": "Quels droits d'alerte le CSE peut-il exercer ?",
+      "reponse": "- atteinte aux **droits des personnes**, à leur santé ou aux libertés individuelles (L. 2312-59)\n- **alerte économique** (L. 2312-60)\n- **danger grave et imminent**",
+      "source": "C. trav."
+    },
+    {
+      "id": "ue1-ch05-031",
+      "theme": "cse",
+      "type": "cas",
+      "question": "Le CSE constate que des salariés travaillent exposés à un produit toxique sans protection. Quel fondement invoquer ?",
+      "reponse": "Le **droit d'alerte du CSE** pour atteinte à la santé des personnes (L. 2312-59 C. trav.), voire l'alerte pour danger grave et imminent. Pas le régime du lanceur d'alerte de la loi Sapin II, qui est distinct.",
+      "source": "Art. L. 2312-59 C. trav."
+    },
+    {
+      "id": "ue1-ch05-032",
+      "theme": "cse",
+      "type": "regle",
+      "question": "Sur quel fait repose l'alerte économique du CSE ?",
+      "reponse": "Des faits de nature à affecter **de manière préoccupante la situation économique** de l'entreprise.",
+      "source": "Art. L. 2312-60 C. trav."
+    },
+    {
+      "id": "ue1-ch05-033",
+      "theme": "cse",
+      "type": "memo",
+      "question": "Grille de lecture de la chaîne interne de responsabilité : quelles six questions ?",
+      "reponse": "Qui **décide** ? Qui **contrôle** ? Qui est **consulté** ? Qui reçoit l'**information** ? Qui peut **alerter** ? Qui **rend compte** ?",
+      "source": "Cours"
+    },
+    {
+      "id": "ue1-ch05-034",
+      "theme": "externes",
+      "type": "regle",
+      "question": "Magistrats du siège et du parquet : quelle différence ?",
+      "reponse": "**Siège** : rendent les décisions dans les litiges. **Parquet** : représentent les intérêts de la société, exercent l'action publique et décident des suites à donner aux faits.",
+      "source": "Cours"
+    },
+    {
+      "id": "ue1-ch05-035",
+      "theme": "externes",
+      "type": "regle",
+      "question": "À quelle condition un principe éthique produit-il un effet juridique devant le juge ?",
+      "reponse": "S'il se rattache à une **obligation, une interdiction ou un droit** invocable (droit des sociétés, du travail, de l'environnement, pénal, de la consommation, responsabilité civile).",
+      "source": "Cours"
+    },
+    {
+      "id": "ue1-ch05-036",
+      "theme": "externes",
+      "type": "regle",
+      "question": "Qu'est-ce que l'AMF ?",
+      "reponse": "Une **autorité publique indépendante** qui protège l'épargne investie dans les instruments financiers, veille à l'**information des investisseurs** et au bon fonctionnement des marchés.",
+      "source": "Cours"
+    },
+    {
+      "id": "ue1-ch05-037",
+      "theme": "externes",
+      "type": "qcm",
+      "question": "Quelle qualification donner à l'AMF ?",
+      "reponse": "Un **régulateur** : missions administratives, avec des pouvoirs de contrôle et de sanction dans son domaine. Ce n'est pas un tribunal.",
+      "source": "Cours",
+      "choix": [
+        "Une juridiction",
+        "Une autorité publique indépendante de régulation",
+        "Une association de défense des épargnants",
+        "Un service du parquet"
+      ],
+      "bonne": 1
+    },
+    {
+      "id": "ue1-ch05-038",
+      "theme": "externes",
+      "type": "regle",
+      "question": "Qu'attend l'AMF de la gouvernance de l'information de durabilité ?",
+      "reponse": "Une répartition claire des rôles entre **conseil, direction et comités**, un processus de collecte des données, des **contrôles internes** et une articulation avec l'information financière.",
+      "source": "Cours"
+    },
+    {
+      "id": "ue1-ch05-039",
+      "theme": "externes",
+      "type": "regle",
+      "question": "Quels moyens d'action ont les associations et ONG face à une entreprise ?",
+      "reponse": "Enquêtes et rapports, **alerte de l'opinion**, dialogue, interpellation des pouvoirs publics et, si les conditions de recevabilité sont réunies, **action en justice**.",
+      "source": "Cours"
+    },
+    {
+      "id": "ue1-ch05-040",
+      "theme": "externes",
+      "type": "regle",
+      "question": "Qu'est-ce que le greenwashing (écoblanchiment) ?",
+      "reponse": "Présenter de manière **trompeuse ou exagérée** les performances ou engagements environnementaux d'une entreprise, d'un produit ou d'un service.",
+      "source": "Cours"
+    },
+    {
+      "id": "ue1-ch05-041",
+      "theme": "alerte",
+      "type": "regle",
+      "question": "Quelle est la définition légale du lanceur d'alerte ?",
+      "reponse": "Une **personne physique** qui signale ou divulgue, **sans contrepartie financière directe** et **de bonne foi**, des informations sur un crime, un délit, une menace ou un préjudice pour l'intérêt général, ou une violation du droit.",
+      "source": "Art. 6 loi Sapin II du 9 décembre 2016, mod. loi du 21 mars 2022"
+    },
+    {
+      "id": "ue1-ch05-042",
+      "theme": "alerte",
+      "type": "qcm",
+      "question": "Une association signale à une autorité des pratiques illégales d'une entreprise. Est-elle lanceur d'alerte au sens de la loi Sapin II ?",
+      "reponse": "Non : le lanceur d'alerte est une **personne physique**.",
+      "source": "Art. 6 loi Sapin II",
+      "choix": [
+        "Oui, si elle est de bonne foi",
+        "Non, seule une personne physique peut l'être",
+        "Oui, si elle n'est pas rémunérée",
+        "Oui, depuis la loi de 2022"
+      ],
+      "bonne": 1
+    },
+    {
+      "id": "ue1-ch05-043",
+      "theme": "alerte",
+      "type": "regle",
+      "question": "Qu'a changé la loi du 21 mars 2022 sur les canaux de signalement ?",
+      "reponse": "Elle a supprimé l'**obligation générale de signalement interne préalable** : le signalement externe peut être fait directement, ou après un signalement interne.",
+      "source": "Loi n° 2022-401 du 21 mars 2022"
+    },
+    {
+      "id": "ue1-ch05-044",
+      "theme": "alerte",
+      "type": "regle",
+      "question": "Quand la divulgation publique est-elle protégée ?",
+      "reponse": "Seulement dans les cas de l'**article 8** de la loi Sapin II, notamment : absence de traitement approprié après un signalement externe, **danger grave et imminent**, risque de représailles ou de dissimulation.",
+      "source": "Art. 8 loi Sapin II"
+    },
+    {
+      "id": "ue1-ch05-045",
+      "theme": "alerte",
+      "type": "regle",
+      "question": "Que couvre l'obligation de confidentialité de l'alerte ?",
+      "reponse": "L'**identité du lanceur d'alerte**, celle des **personnes visées** et les **informations recueillies**.",
+      "source": "Art. 9 loi Sapin II"
+    },
+    {
+      "id": "ue1-ch05-046",
+      "theme": "alerte",
+      "type": "regle",
+      "question": "Quelle protection l'article 10-1 de la loi Sapin II accorde-t-il ?",
+      "reponse": "L'**interdiction des représailles** (licenciement, rétrogradation, sanction, intimidation, discrimination…) et une **irresponsabilité civile et pénale**, sous les conditions légales.",
+      "source": "Art. 10-1 loi Sapin II"
+    },
+    {
+      "id": "ue1-ch05-047",
+      "theme": "alerte",
+      "type": "regle",
+      "question": "Quel recours pour un salarié licencié à la suite d'une alerte ?",
+      "reponse": "La saisine du **conseil de prud'hommes**, dans les conditions de l'article 12 de la loi Sapin II.",
+      "source": "Art. 12 loi Sapin II"
+    },
+    {
+      "id": "ue1-ch05-048",
+      "theme": "alerte",
+      "type": "regle",
+      "question": "Qui, outre le lanceur d'alerte, peut bénéficier de la protection ?",
+      "reponse": "Les **facilitateurs**, des **personnes physiques liées** au lanceur d'alerte et certaines **entités juridiques** qu'il contrôle, sous conditions.",
+      "source": "Loi Sapin II"
+    },
+    {
+      "id": "ue1-ch05-049",
+      "theme": "alerte",
+      "type": "memo",
+      "question": "Face à une alerte, quelles trois questions distinguer ?",
+      "reponse": "1. La **recevabilité** de l'alerte (qualification)\n2. La **procédure** de traitement\n3. La **protection** de l'auteur",
+      "source": "Cours"
+    },
+    {
+      "id": "ue1-ch05-050",
+      "theme": "alerte",
+      "type": "regle",
+      "question": "Qu'a jugé la CEDH dans l'arrêt Halet c. Luxembourg (LuxLeaks) ?",
+      "reponse": "La condamnation pénale d'un salarié ayant transmis à la presse des documents fiscaux confidentiels **viole l'article 10** (liberté d'expression) : sanction disproportionnée au regard de l'intérêt public des informations.",
+      "source": "CEDH, gde ch., 14 février 2023, Halet c. Luxembourg"
+    },
+    {
+      "id": "ue1-ch05-051",
+      "theme": "alerte",
+      "type": "regle",
+      "question": "Quels critères la CEDH apprécie-t-elle pour protéger celui qui divulgue ?",
+      "reponse": "Canaux utilisés, **intérêt public**, authenticité, préjudice pour l'employeur, **bonne foi**, sévérité de la sanction : appréciation globale, sans hiérarchie rigide.",
+      "source": "CEDH, 12 février 2008, Guja c. Moldova ; CEDH, 14 février 2023, Halet"
+    },
+    {
+      "id": "ue1-ch05-052",
+      "theme": "alerte",
+      "type": "regle",
+      "question": "Quelle a été la décision du Conseil constitutionnel du 17 mars 2022 sur la loi Waserman ?",
+      "reponse": "Une **censure ciblée de l'article 11** pour un motif de procédure législative, sans remise en cause de l'ensemble du dispositif de protection.",
+      "source": "Cons. const., 17 mars 2022"
+    },
+    {
+      "id": "ue1-ch05-053",
+      "theme": "alerte",
+      "type": "cas",
+      "question": "Un comptable salarié transmet directement à l'autorité compétente des preuves de fraude, sans passer par le canal interne, sans rémunération et de bonne foi. Est-il protégé ?",
+      "reponse": "Oui, si les informations entrent dans le champ de l'article 6 : depuis 2022, le **signalement externe direct** est possible. Il bénéficie de la confidentialité et de l'interdiction des représailles.",
+      "source": "Art. 6, 8, 9 et 10-1 loi Sapin II"
+    },
+    {
+      "id": "ue1-ch05-054",
+      "theme": "alerte",
+      "type": "cas",
+      "question": "Un salarié remet des documents internes à un journaliste contre 5 000 €. Peut-il invoquer le statut de lanceur d'alerte ?",
+      "reponse": "Non : le signalement doit être fait **sans contrepartie financière directe**. De plus, la divulgation publique n'est protégée que dans les cas de l'article 8.",
+      "source": "Art. 6 et 8 loi Sapin II"
+    },
+    {
+      "id": "ue1-ch05-055",
+      "theme": "organes",
+      "type": "cas",
+      "question": "Dans une SA à directoire et conseil de surveillance, qui adopte un plan de réduction des émissions et quel rôle joue le conseil de surveillance ?",
+      "reponse": "Le **directoire** gère et décide, en considérant les enjeux environnementaux (L. 225-64). Le **conseil de surveillance** contrôle cette gestion (L. 225-68). Un comité RSE peut préparer le dossier, sans décider.",
+      "source": "Art. L. 225-64 et L. 225-68 C. com."
+    },
+    {
+      "id": "ue1-ch05-056",
+      "theme": "externes",
+      "type": "cas",
+      "question": "Une société cotée publie des indicateurs de durabilité non vérifiés et flatteurs. Quels acteurs peuvent intervenir ?",
+      "reponse": "En interne, le **comité d'audit** qui suit l'information de durabilité (L. 821-67). En externe, l'**AMF** qui contrôle l'information publiée, et des **ONG** qui peuvent dénoncer un greenwashing.",
+      "source": "Art. L. 821-67 C. com. ; cours"
+    }
+  ]
+}

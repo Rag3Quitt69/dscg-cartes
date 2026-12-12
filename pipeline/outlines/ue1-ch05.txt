@@ -1,0 +1,178 @@
+@eyebrow DSCG · UE 1 · Gestion juridique, fiscale et sociale · Chapitre 5
+@title Les acteurs de l'éthique et de la durabilité
+@lede Qui décide, qui contrôle, qui est consulté, qui alerte, qui sanctionne ? Depuis la loi PACTE, l'éthique et la durabilité sont des sujets de gouvernance : la fiche passe en revue les acteurs internes (dirigeants, conseils, comités, censeurs, CSE, salariés), puis externes (juges, AMF, associations, lanceurs d'alerte), avec le texte qui fonde le pouvoir de chacun.
+@zones Règle|le principe;Dans l'énoncé|à vérifier;Conclusion|à rédiger
+@footer Fiche bâtie sur le cours du professeur (chapitre 5) et ses fiches d'articles, de définitions et de jurisprudence. Fil rouge VERDANE inventé, sans lien avec les exercices du professeur. Programme 2027 (arrêté du 4 août 2025) : le détail de l'annexe pour ce chapitre n'a pas été vérifié.
+
+== 1 | t1 | cadre | Gouvernance, intérêt social, raison d'être
+-- box | La gouvernance d'entreprise | Pourquoi l'éthique et la durabilité sont-elles devenues des sujets de gouvernance ? | *
+txt: **Gouvernance** : ensemble des mécanismes par lesquels une société est **dirigée, contrôlée et rend compte** de son activité. Elle répartit les pouvoirs, organise l'information et permet la surveillance des décisions.
+txt: La **loi PACTE du 22 mai 2019** a fait entrer les enjeux sociaux et environnementaux dans le droit des sociétés (art. 1833 et 1835 C. civ.).
+txt: L'éthique et la durabilité ne sont plus de simples valeurs affichées dans une charte RSE : elles deviennent des sujets de **décision, de contrôle, d'information, de dialogue social** et, en cas de manquement, de **responsabilité**.
+txt: **Gouvernance partenariale** : elle prend en compte la pluralité des parties prenantes (salariés, clients, fournisseurs, investisseurs, autorités, ONG), **sans leur donner des pouvoirs identiques**.
+memo[Distinction essentielle]: Décider ≠ contrôler ≠ consulter ≠ alerter ≠ sanctionner. Être un acteur de la gouvernance ne donne pas automatiquement un pouvoir de décision ni une responsabilité.
+-- card | L'intérêt social | Que change l'article 1833 du Code civil pour la gestion d'une société ? | *
+1: **Art. 1833 C. civ.** : la société est **gérée dans son intérêt social**, en **prenant en considération les enjeux sociaux et environnementaux** de son activité (loi PACTE 2019).
+1: **Intérêt social** : intérêt propre de la personne morale, distinct de l'intérêt individuel des associés, des dirigeants ou des salariés.
+2: Quelle décision ? Quels enjeux sociaux ou environnementaux étaient pertinents ?
+2: Les risques ont-ils été identifiés, les informations examinées, l'arbitrage motivé ?
+3: Obligation de **prise en considération**, pas de résultat : l'environnement ne prime pas automatiquement sur l'intérêt économique. D'où l'intérêt de **documenter** la décision.
+fil: VERDANE SA, fabricant d'emballages, choisit un fournisseur de résine plus cher mais moins émetteur. Le procès-verbal du conseil retrace les risques examinés et les motifs du choix : la décision est rattachée à l'intérêt social.
+trap: L'**intérêt commun des associés** (même article) concerne la **constitution** de la société ; l'**intérêt social** guide sa **gestion**.
+-- table | Raison d'être et société à mission | Notion | Contenu | Texte
+| Raison d'être | Principes dont la société se dote et pour le respect desquels elle entend **affecter des moyens** dans son activité. **Facultative** ; inscrite dans les statuts, elle devient un référentiel de gouvernance. | Art. 1835 C. civ.
+| Société à mission | Raison d'être statutaire + **objectifs sociaux et environnementaux** + **comité de mission** (ou référent de mission dans les petites entreprises) + vérification par un **organisme tiers indépendant** + déclaration au greffe. | Art. L. 210-10 s. C. com.
+| Comité de mission | Suit l'exécution des objectifs et présente un **rapport joint au rapport de gestion**. Ne remplace pas les organes de direction. | Art. L. 210-10 s. C. com.
+trap: La raison d'être n'est pas l'**objet social** : l'objet social délimite les activités exercées, la raison d'être exprime des principes.
+memo: La qualité de société à mission peut être **retirée** si les conditions légales ne sont plus remplies ou si le contrôle conclut au non-respect des objectifs.
+
+== 2 | t2 | organes | Dirigeants, conseils, comités, censeurs
+-- table | Qui dirige ? D'abord qualifier la forme sociale | Forme sociale | Dirigeant
+| SNC, SCS, sociétés civiles, SARL | Un ou plusieurs **gérants**
+| SAS | Le **président** (les statuts peuvent créer d'autres organes de direction)
+| SA à conseil d'administration (moniste) | Le **directeur général**, éventuellement assisté de directeurs généraux délégués
+| SA à directoire et conseil de surveillance (dualiste) | Le **directoire**
+memo[Sur la copie]: Toujours qualifier la forme sociale avant d'identifier l'organe compétent : une même décision éthique ne se traite pas de la même façon dans une SAS, une SA moniste ou une SA dualiste.
+-- box | Le pouvoir des dirigeants et ses limites | Le dirigeant est-il garant de la durabilité de la société ?
+txt: Les dirigeants ont les pouvoirs de **gestion et de représentation**, dans les limites de la forme sociale, des statuts et des compétences des autres organes.
+txt: L'éthique devient un **critère de décision** : solution moins chère ou plus durable, fournisseur compétitif mais exposé à des risques sociaux, croissance ou prévention des risques futurs.
+txt: Leur **responsabilité** peut être engagée pour une **infraction**, une **violation des statuts** ou une **faute de gestion**, selon le régime invoqué.
+txt: Le dirigeant n'est pas un « garant absolu » : il doit **intégrer les risques pertinents** dans sa décision.
+-- compare | Conseil d'administration ou conseil de surveillance | SA moniste : conseil d'administration | SA dualiste : conseil de surveillance
+row: Mission | **Détermine les orientations** de l'activité et **veille à leur mise en œuvre** | **Contrôle permanent** de la gestion du directoire
+row: Texte | Art. L. 225-35 C. com. | Art. L. 225-68 C. com.
+row: Enjeux sociaux et environnementaux | Agit conformément à l'intérêt social en les considérant ;; prend en compte la raison d'être s'il y a lieu | Le **directoire** gère et détermine les orientations en les considérant (art. L. 225-64)
+row: Rôle en matière de durabilité | Intègre les risques climatiques, sociaux, réglementaires dans la stratégie ;; demande des indicateurs à la direction | Vérifie la cohérence de la stratégie avec les engagements éthiques et la maîtrise des risques
+trap: Le conseil de surveillance n'est **pas un second directoire** : il surveille la gestion, il ne gère pas.
+memo: La qualité de la décision du conseil dépend de la **qualité de l'information** qu'il reçoit.
+-- tiles
+tile: Comité d'audit
+Suit l'élaboration de l'information **comptable, financière et de durabilité**, et l'efficacité du contrôle interne et de la gestion des risques (art. L. 821-67 C. com., entités concernées). Prévient le **greenwashing** et la manipulation de l'information.
+tile: Rémunérations
+Examine la politique de rémunération des dirigeants ; peut y intégrer des **critères de performance durable** pour éviter les incitations de court terme.
+tile: Nominations
+Composition des organes, **diversité des compétences** (financières, juridiques, sociales, environnementales), préparation des successions.
+tile: Risques, RSE, stratégie, conformité
+Cartographie des risques, enjeux sociaux et environnementaux, grandes orientations, respect des normes.
+trap: Un comité **prépare, analyse et recommande** ; il **ne décide pas** à la place du conseil. Chaque comité doit avoir une mission claire, sans chevauchement (point souligné par l'AMF).
+-- box | Les censeurs | Quels pouvoirs a un censeur ?
+txt: **Censeur** : personne investie **par les statuts** d'une mission d'observation, de surveillance ou de conseil auprès des organes sociaux, **sans pouvoir de gestion**.
+txt: Organe **facultatif** de la SA : il peut assister aux réunions du conseil, demander des éclaircissements dans le périmètre de sa mission, présenter des observations aux actionnaires si les statuts le prévoient.
+trap: Ne jamais prêter au censeur des pouvoirs que les **statuts** ne lui donnent pas.
+
+== 3 | t3 | cse | Le CSE et les salariés
+-- table | Le comité social et économique | Question | Règle | Texte
+| Mise en place | Au moins **11 salariés** pendant **12 mois consécutifs** | Art. L. 2311-2 C. trav.
+| Durée du mandat | **4 ans** ; un accord collectif peut la réduire, sans descendre sous **2 ans** | C. trav.
+| Attributions élargies | Entreprises d'au moins **50 salariés** : information et consultation sur l'organisation, la gestion et la marche générale de l'entreprise | Art. L. 2312-8 C. trav.
+| Consultations récurrentes | Orientations stratégiques ; situation économique et financière ; politique sociale, conditions de travail et emploi | Art. L. 2312-17 C. trav.
+| Volet environnemental | Informé des **conséquences environnementales** de l'activité lors de ces consultations ; consulté sur les **informations de durabilité** dans les entreprises soumises au reporting | Art. L. 2312-17 C. trav.
+trap: Le CSE **ne dirige pas** l'entreprise et n'a **pas de droit de veto** : il informe, est consulté, représente les salariés et peut alerter.
+-- card | Les droits d'alerte du CSE | Sur quel fondement le CSE peut-il déclencher une alerte ?
+1: Le CSE dispose de droits d'alerte **propres**, liés à sa qualité d'instance représentative du personnel.
+2: Atteinte aux **droits des personnes**, à leur santé physique ou mentale, aux libertés individuelles : art. L. 2312-59 C. trav.
+2: Faits affectant de manière **préoccupante** la situation économique : alerte économique, art. L. 2312-60 C. trav.
+2: **Danger grave et imminent** : alerte prévue par le Code du travail
+3: Citer le texte de l'alerte exercée. Ce régime est **distinct** du statut de lanceur d'alerte de la loi Sapin II.
+fil: Le CSE de VERDANE apprend que des opérateurs manipulent un solvant sans protection : il exerce l'alerte pour atteinte à la santé des personnes (L. 2312-59), pas le régime des lanceurs d'alerte.
+-- box | Les salariés, partie prenante | Pourquoi une politique éthique ne peut-elle pas reposer sur les seuls organes sociaux ?
+txt: Les salariés appliquent les règles internes, participent aux dispositifs de **conformité**, peuvent **signaler** des faits et mettent en œuvre la politique RSE.
+txt: Ils sont concernés par la santé et la sécurité, l'égalité professionnelle, la non-discrimination, la prévention du harcèlement et la protection des lanceurs d'alerte.
+txt: Sans **procédures concrètes, formation et dispositif d'alerte**, une politique éthique reste purement déclarative.
+-- flow | La chaîne interne de responsabilité
+step: 1 | Direction | prend et met en œuvre les décisions
+step: 2 | Conseil | fixe les orientations ou contrôle la gestion, selon la forme sociale
+step: 3 | Comités | approfondissent les sujets techniques
+step: 4 | CSE | représente les salariés
+step: 5 | Salariés | participent à la mise en œuvre et signalent les difficultés
+memo[Sur la copie]: Qui décide ? Qui contrôle ? Qui est consulté ? Qui reçoit l'information ? Qui peut alerter ? Qui rend compte ?
+
+== 4 | t4 | externes | Acteurs externes : juges, AMF, associations
+-- compare | Siège ou parquet | Magistrats du siège | Magistrats du parquet
+row: Rôle | **Rendent les décisions** de justice dans les litiges qui leur sont soumis | **Représentent les intérêts de la société** et exercent l'action publique en matière pénale
+row: Face à un manquement éthique | Statuent sur la responsabilité : faute, préjudice, causalité, proportionnalité | Décident des **suites à donner** aux faits portés à leur connaissance
+trap: Ne pas présenter les magistrats comme un bloc : siège et parquet n'ont pas les mêmes fonctions.
+-- box | Le juge rend l'éthique effective | Comment transformer un problème éthique en question juridique ?
+txt: Un principe éthique ne produit d'effet juridique que s'il se rattache à une **obligation, une interdiction ou un droit** invocable.
+txt: Fondements possibles : droit des sociétés, du travail, de l'environnement, pénal, de la consommation, responsabilité civile.
+txt: La qualification : quel comportement ? quelle norme ? quelle obligation ? quelle faute ? quel préjudice ? quelle sanction ?
+-- box | L'Autorité des marchés financiers | L'AMF est-elle un juge ? | *
+txt: **AMF** : **autorité publique indépendante** chargée de protéger l'épargne investie dans les instruments financiers, de veiller à l'**information des investisseurs** et au bon fonctionnement des marchés.
+txt: Elle contrôle l'information publiée par les sociétés cotées, publie des recommandations sur la gouvernance et suit les **informations de durabilité** des émetteurs (avec les travaux européens de l'ESMA).
+txt: Elle attend une gouvernance claire de l'information de durabilité : partage des rôles entre conseil, direction et comités, collecte des données, contrôle interne, lien avec l'information financière.
+trap: L'AMF n'est **pas un tribunal** : missions administratives de régulation, avec des pouvoirs de **contrôle et de sanction** dans son domaine.
+memo: Plus une information est stratégique et réglementée, plus la gouvernance doit en démontrer la **fiabilité, la traçabilité et la responsabilité**.
+-- box | Associations et ONG : des contre-pouvoirs | Quels moyens d'action ont les associations et ONG ?
+txt: Elles **enquêtent**, produisent des rapports, **alertent l'opinion**, dialoguent avec les entreprises, interpellent les pouvoirs publics et, si les conditions de recevabilité sont réunies, **agissent en justice**.
+txt: Sans pouvoir administratif ni juridictionnel, elles exercent un **contrôle sociétal** : elles révèlent l'écart entre engagements publics et pratiques, avec un effet sur la réputation et le risque juridique.
+fil: Une ONG publie un rapport montrant que les emballages « 100 % recyclables » de VERDANE ne le sont pas dans la plupart des filières : risque de greenwashing, donc de contentieux et d'atteinte à la réputation.
+
+== 5 | t5 | alerte | Le lanceur d'alerte
+-- card | La qualification de lanceur d'alerte | Qui peut bénéficier de la protection du lanceur d'alerte ? | *
+1: **Art. 6 loi Sapin II** (9 décembre 2016), modifié par la **loi Waserman du 21 mars 2022** : une **personne physique** qui signale ou divulgue, **sans contrepartie financière directe** et **de bonne foi**, des informations sur un crime, un délit, une menace ou un préjudice pour l'intérêt général, ou une violation (ou tentative de dissimulation d'une violation) du droit.
+2: Une personne physique, pas une société ni une association ?
+2: Aucune rémunération directe en échange du signalement ?
+2: Bonne foi ; informations du champ de l'article 6, non couvertes par un secret légal exclu ?
+3: Toutes les conditions réunies : statut de lanceur d'alerte, puis régime de protection. Sinon, pas de protection légale.
+trap: Tout dénonciateur n'est pas lanceur d'alerte : **vérifier la qualification avant d'appliquer la protection**.
+-- flow | Les canaux de signalement depuis 2022
+step: 1 | Signalement interne | par les canaux de l'entité, qui doit les avoir organisés si elle y est soumise
+step: 2 | Signalement externe | auprès d'une autorité compétente, **directement** ou après un signalement interne
+step: 3 | Divulgation publique | seulement dans les cas de l'article 8 de la loi Sapin II
+fact: absence de traitement approprié après un signalement externe
+fact: danger grave et imminent
+fact: risque de représailles ou de dissimulation
+trap: Depuis 2022, il n'y a **plus d'obligation générale de signalement interne préalable**.
+memo[Méthode]: Trois questions distinctes : la **recevabilité** de l'alerte, la **procédure** de traitement, la **protection** de l'auteur.
+-- table | La protection du lanceur d'alerte | Protection | Contenu | Texte (loi Sapin II)
+| Confidentialité | Identité de l'auteur, des personnes visées et informations recueillies | Art. 9
+| Interdiction des représailles | Licenciement, rétrogradation, sanction, intimidation, discrimination… interdits si les conditions sont réunies ; **irresponsabilité civile et pénale** sous conditions | Art. 10-1
+| Recours prud'homal | Rupture du contrat de travail consécutive à une alerte : saisine du conseil de prud'hommes | Art. 12
+| Extension | Facilitateurs, personnes physiques liées au lanceur d'alerte, certaines entités qu'il contrôle | Loi Sapin II
+trap[Attention]: La fiche d'articles du professeur rattache les procédures internes de recueil des signalements à l'article 7-1 ; ce point est à vérifier sur Légifrance (l'organisation des canaux de signalement figure à l'article 8).
+-- table | Jurisprudence | Décision | Apport
+| CEDH, gde ch., 12 février 2008, **Guja c. Moldova** | Arrêt fondateur : critères de protection de celui qui divulgue des informations obtenues dans le cadre professionnel.
+| CEDH, gde ch., 14 février 2023, **Halet c. Luxembourg** (LuxLeaks) | Condamnation pénale d'un salarié ayant transmis des documents fiscaux à la presse : **violation de l'article 10 CEDH** (liberté d'expression), sanction disproportionnée. Critères appréciés globalement : canaux utilisés, intérêt public, authenticité, préjudice pour l'employeur, bonne foi, sévérité de la sanction.
+| Cons. const., 17 mars 2022 | Contrôle de la loi Waserman : **censure ciblée de l'article 11** pour un motif de procédure législative, sans remise en cause du dispositif de protection.
+memo[Sur la copie]: Une divulgation d'informations confidentielles n'est pas automatiquement une faute : mettre en balance liberté d'expression, intérêt général, loyauté et intérêts légitimes de l'entreprise.
+-- box | Prévenir, détecter, contrôler, sanctionner | Comment les acteurs du chapitre se complètent-ils ?
+txt: **Prévenir** : dirigeants, conseils, comités, procédures internes, formation.
+txt: **Détecter** : salariés, CSE, dispositifs d'alerte, organes de contrôle.
+txt: **Contrôler** : en interne, conseils et comités ; en externe, autorités comme l'AMF.
+txt: **Sanctionner** : autorités administratives et juridictions, dans les conditions des textes.
+txt: La responsabilité n'est **pas automatiquement collective** : chaque acteur répond dans son cadre juridique. La qualification des compétences précède toujours l'analyse de la responsabilité.
+
+== 6 | t0 | reciter | À réciter
+-- table | | Question | Réponse
+| Définition de la gouvernance | Mécanismes par lesquels la société est dirigée, contrôlée et rend compte.
+| Art. 1833 C. civ. | Gestion dans l'intérêt social, en considérant les enjeux sociaux et environnementaux (loi PACTE, 22 mai 2019).
+| Art. 1835 C. civ. | Raison d'être statutaire, facultative.
+| Société à mission | Raison d'être + objectifs + comité de mission + OTI + greffe (L. 210-10 s.).
+| Conseil d'administration | Orientations et surveillance de leur mise en œuvre (L. 225-35).
+| Conseil de surveillance | Contrôle permanent de la gestion du directoire (L. 225-68).
+| Comité d'audit | Information comptable, financière et de durabilité, contrôle interne (L. 821-67).
+| Comités | Préparent et recommandent, ne décident pas.
+| Censeur | Facultatif, pouvoirs fixés par les statuts, aucun pouvoir de gestion.
+| CSE | 11 salariés pendant 12 mois ; mandat de 4 ans (2 ans minimum par accord) ; ni direction ni veto.
+| CSE et environnement | Informé des conséquences environnementales (L. 2312-17).
+| Alertes du CSE | Droits des personnes (L. 2312-59), économique (L. 2312-60), danger grave et imminent.
+| Siège / parquet | Juger / exercer l'action publique.
+| AMF | Autorité publique indépendante, régulation, contrôle et sanction, pas un tribunal.
+| Lanceur d'alerte | Personne physique, sans contrepartie financière directe, de bonne foi (art. 6 Sapin II).
+| Canaux | Interne ou externe au choix ; divulgation publique encadrée (art. 8).
+| Protection | Confidentialité (art. 9), représailles interdites (art. 10-1), prud'hommes (art. 12).
+| Arrêts | Guja (2008), Halet (2023), Cons. const. 17 mars 2022.
+-- flow | Le schéma de raisonnement du cours
+step: 1 | Identifier l'information et son origine |
+step: 2 | Identifier l'acteur interne compétent | direction, conseil, comité, CSE ou salarié
+step: 3 | Vérifier les obligations | prévention, consultation, contrôle, signalement
+step: 4 | Risque externe ou réglementaire : l'autorité compétente | juge, parquet, AMF
+step: 5 | Alerte ou action associative ? |
+step: 6 | Qualifier juridiquement le comportement |
+step: 7 | Conséquences | mise en conformité, responsabilité, sanction, protection, réparation
+-- table | Les erreurs à éviter | À éviter | À retenir
+| Confondre CA et conseil de surveillance | Le CA fixe les orientations ; le CS contrôle la gestion du directoire.
+| Faire du CSE un organe de direction | Information, consultation, alerte.
+| Présenter l'AMF comme un tribunal | Régulateur : contrôle et sanction dans son domaine.
+| Qualifier tout dénonciateur de lanceur d'alerte | Conditions légales précises.
+| Prêter des pouvoirs implicites au censeur | Seulement ceux des statuts.
