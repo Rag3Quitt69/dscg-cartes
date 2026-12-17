@@ -2220,5 +2220,20 @@
     "doublonDe": null,
     "date": "2026-12-17",
     "note": "Version Google Docs de la fiche d articles du chapitre 5 (deja source de ue1-ch05) ; ajoute l arret du 6 mai 2025 sur la mauvaise foi du lanceur d alerte, signale par e-mail"
+  },
+  {
+    "driveId": "1BK6Jn0TCeyH0LY6uy1lmeB7q1GpZh0UaqjOz2-_Ozug",
+    "titre": "Chapitre 6 - Cours",
+    "ue": "UE1",
+    "md5": null,
+    "taille": "278607",
+    "modifiedTime": "2026-12-17T10:49:51.366Z",
+    "categorie": "cours",
+    "statut": "deja-couvert",
+    "deckId": "ue1-ch06",
+    "exerciceId": null,
+    "doublonDe": "1QM9ur6LaOqVYInLyFkxjRUkW36i1qGzx",
+    "date": "2026-12-17",
+    "note": "Version Google Slides du cours ch. 6 enrichie des fiches (ajouts deja dans le paquet ue1-ch06) ; seule notion nouvelle : regime fiscal de la remuneration des administrateurs (RCM)"
   }
 ]
