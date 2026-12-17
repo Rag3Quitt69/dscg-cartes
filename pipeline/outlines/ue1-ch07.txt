@@ -1,0 +1,195 @@
+@eyebrow DSCG · UE 1 · Gestion juridique, fiscale et sociale · Chapitre 7
+@title RSE, éthique et durabilité : obligations et sanctions
+@lede La RSE n'est plus seulement volontaire : le droit en tire des obligations précises. La fiche suit le réflexe du cours : quelle obligation (vigilance, reporting de durabilité, raison d'être, société à mission) ? la société est-elle dans le champ ? quel manquement ? quelle sanction ou quelle réparation, jusqu'au préjudice écologique ?
+@zones Règle|le principe;Dans l'énoncé|à vérifier;Conclusion|à rédiger
+@footer Fiche bâtie sur le cours du professeur (chapitre 7) et ses fiches d'articles, de définitions et de jurisprudence. Fil rouge BOISNOR inventé, sans lien avec les exercices du professeur. La nouvelle numérotation des articles du devoir de vigilance (L. 225-102-1 et L. 225-102-2) et le périmètre Omnibus I (1 000 salariés et 450 M€, transposition française attendue) sont repris du cours : à vérifier sur Légifrance au moment des révisions.
+
+== 1 | t1 | vigilance | Le devoir de vigilance
+-- box | La RSE, de la démarche volontaire à l'obligation | Qu'est-ce que la RSE en droit ? | *
+txt: **RSE** (responsabilité sociétale des entreprises) : responsabilité d'une organisation vis-à-vis des **impacts** de ses décisions et activités sur la société et l'environnement (norme ISO 26000).
+txt: Ce n'est pas un régime unique : le droit en tire trois séries d'obligations. **Prévenir** (devoir de vigilance), **informer** (rapport de durabilité), et, si la société le choisit, **s'engager dans les statuts** (raison d'être, société à mission).
+txt: **Parties prenantes** : salariés, investisseurs, fournisseurs, clients, communautés locales, pouvoirs publics.
+memo[Sur la copie]: Toujours d'abord la **nature de l'obligation** et son **champ d'application**, ensuite seulement la sanction.
+-- card | Le champ du devoir de vigilance | La société doit-elle établir un plan de vigilance ? | *
+1: Le **devoir de vigilance** (loi du 27 mars 2017) s'impose à la société qui emploie, **à la clôture de deux exercices consécutifs**, avec ses filiales directes ou indirectes :
+1: - au moins **5 000 salariés** en France (siège des filiales en France) ;
+1: - ou au moins **10 000 salariés** en France **et** à l'étranger.
+1: Une filiale elle-même au-dessus du seuil est dispensée si sa société mère établit un plan qui couvre son activité.
+2: Additionner les effectifs de la société et de **toutes** ses filiales (directes et indirectes).
+2: Comparer au seuil France (5 000), puis au seuil monde (10 000).
+2: Vérifier **deux clôtures consécutives** au-dessus du seuil.
+3: Seuil franchi deux fois de suite : la société doit **établir, mettre en œuvre et publier** un plan. Une seule clôture au-dessus : pas encore d'obligation.
+fil: BOISNOR SA, fabricant de meubles, compte 4 600 salariés en France avec ses filiales françaises fin 2026, puis 5 200 fin 2027 : elle n'est soumise qu'à partir de la clôture 2028 si elle reste au-dessus de 5 000.
+trap: Le seuil se compte **avec les filiales**, et il faut **deux** exercices de suite : une seule année au-dessus ne suffit pas.
+-- table | Le plan de vigilance : 5 parties | Élément | Rôle
+| 1. Cartographie des risques | Identifier, analyser et **hiérarchiser** les risques d'atteintes graves.
+| 2. Procédures d'évaluation | Évaluer régulièrement filiales, **sous-traitants et fournisseurs** en relation commerciale établie.
+| 3. Actions de prévention | Atténuer les risques, prévenir les atteintes graves.
+| 4. Mécanisme d'alerte | Recueillir les signalements, établi **en concertation avec les syndicats** représentatifs.
+| 5. Suivi de l'efficacité | Contrôler la mise en œuvre et évaluer l'efficacité des mesures.
+memo: **C E P A S** : Cartographie, Évaluation, Prévention, Alerte, Suivi.
+trap: La vigilance n'est pas une garantie d'absence de dommage : c'est une obligation de **mesures raisonnables** (obligation de moyens), dont l'entreprise doit prouver la cohérence et l'effectivité.
+-- box | Ce que couvre la vigilance | Sur quels risques et sur quelles entités ? |
+txt: Risques d'**atteintes graves** aux **droits humains et libertés fondamentales**, à la **santé et la sécurité** des personnes et à l'**environnement**.
+txt: Activités de la société, des sociétés qu'elle **contrôle**, et des **sous-traitants et fournisseurs** avec qui elle a une **relation commerciale établie**.
+txt: Le plan et son **compte rendu de mise en œuvre** sont **publics** et inclus dans le **rapport de gestion**.
+-- card | Faire respecter l'obligation : mise en demeure et injonction | Que peut faire une association face à une société soumise qui n'a pas de plan ? | *
+1: Toute personne justifiant d'un **intérêt à agir** met d'abord la société **en demeure** de respecter ses obligations.
+1: La société a **3 mois** pour se mettre en conformité. À défaut, le juge peut lui **enjoindre** de respecter ses obligations, le cas échéant **sous astreinte** ; le président du tribunal peut être saisi **en référé**.
+2: La société est-elle dans le champ (seuils, deux exercices) ?
+2: Plan absent ou insuffisant ? Mise en demeure préalable ? Délai de 3 mois expiré ?
+2: Le demandeur a-t-il un intérêt à agir (ONG, syndicat) ?
+3: **Injonction** de faire le plan, avec **astreinte** possible. Ce n'est pas une indemnisation.
+fil: Une ONG met BOISNOR (devenue soumise) en demeure le 10 mars 2029 ; sans plan au 10 juin 2029, elle peut demander au juge d'ordonner son établissement sous astreinte.
+-- card | La responsabilité pour manquement à la vigilance | Une victime peut-elle obtenir réparation de la société qui a manqué à son devoir de vigilance ? | *
+1: Le manquement engage la responsabilité de la société dans les conditions du **droit commun** de la responsabilité extracontractuelle (art. 1240 et 1241 C. civ.).
+1: Il faut un **manquement**, un **dommage** et un **lien de causalité** : le défaut de vigilance a **contribué** à un dommage que l'exécution des obligations **aurait permis d'éviter**. La preuve pèse sur le **demandeur**.
+2: Obligation applicable à la date des faits ?
+2: Manquement précis (pas de plan, plan insuffisant, plan non appliqué) ?
+2: Dommage et lien avec le manquement prouvés ?
+3: **Dommages-intérêts** ; le juge peut ordonner la **publication**, la diffusion ou l'affichage de la décision, et l'astreinte.
+trap: Deux actions à ne pas confondre : **l'injonction** fait établir ou corriger le plan ; **la responsabilité** répare un dommage. Elles peuvent se **cumuler**.
+-- compare | Deux actions à distinguer | Faire respecter l'obligation | Obtenir réparation
+row: But | Obtenir un plan conforme | Indemniser un dommage
+row: Préalable | **Mise en demeure**, puis 3 mois | Aucun ; un dommage doit exister
+row: À prouver | Absence ou insuffisance du plan | Manquement, dommage, **causalité**
+row: Issue | **Injonction**, astreinte, référé | **Dommages-intérêts**, publication de la décision
+row: Texte | L. 225-102-4 (devenu L. 225-102-1) C. com. | L. 225-102-5 (devenu L. 225-102-2) C. com. ; art. 1240 et 1241 C. civ.
+
+== 2 | t2 | durabilite | Résolutions climatiques et rapport de durabilité
+-- box | Les résolutions climatiques | Les actionnaires peuvent-ils imposer un sujet climatique à l'assemblée ? |
+txt: **Résolution climatique** : question soumise à l'assemblée générale sur la **politique environnementale** de la société, à l'initiative de la direction ou d'actionnaires.
+txt: Deux formes : **consultative** (avis sur la stratégie) ou **avec objectifs** (objectifs chiffrés et suivi périodique par les dirigeants).
+txt: Elle ne modifie pas les statuts : sa portée dépend de sa **nature** et de son contenu.
+memo[Sur la copie]: Type de résolution, auteur, objet, portée : puis seulement les obligations du conseil.
+-- table | Du reporting non financier à la durabilité | Texte | Apport
+| NFRD (2014) | Premières obligations européennes d'information non financière.
+| CSRD (2022) | Reporting de durabilité renforcé et harmonisé, normes **ESRS**.
+| Ordonnance du 6 décembre 2023 | Transpose la CSRD ; informations de durabilité dans le rapport de gestion (L. 232-6-3 C. com.).
+| Omnibus I (2026) | Réduit le champ : entreprises et groupes de plus de **1 000 salariés** et **450 M€** de CA net (transposition française attendue).
+trap: Ne pas confondre l'**exercice** sur lequel porte le rapport et l'**année** où il est publié.
+-- card | Le rapport de durabilité | Le rapport établi par la société répond-il aux exigences légales ? | *
+1: Le rapport de durabilité est une **section distincte du rapport de gestion**, établie selon les normes **ESRS** et la **double matérialité**.
+1: Il est établi par l'organe de direction compétent (gérant, président, conseil d'administration ou directoire), suivi par le **comité d'audit** s'il existe, **certifié** par un **CAC** ou un **organisme tiers indépendant**, puis présenté à l'**AGO d'approbation des comptes**.
+2: Section distincte du rapport de gestion, ou simple annexe ?
+2: Double matérialité appliquée ? Trois dimensions ESG couvertes ?
+2: Certification par un CAC ou un OTI ?
+3: Il manque un élément : le rapport n'est **pas conforme**, quel que soit le volume du document volontaire.
+fil: BOISNOR publie une « charte RSE » de 10 pages en annexe, sans analyse de double matérialité ni certification : ce n'est pas un rapport de durabilité.
+-- compare | La double matérialité | Matérialité d'impact (inside-out) | Matérialité financière (outside-in)
+row: Question | Quelles **incidences** l'entreprise a-t-elle sur les personnes et l'environnement ? | Quels **risques et opportunités** de durabilité pèsent sur sa performance ?
+row: Exemples | Émissions de GES, eau, biodiversité, conditions de travail | Risques climatiques physiques, risques de transition, coût des ressources, accès au financement
+-- tiles
+tile: E – Environnement
+Climat, énergie, eau, biodiversité, pollution, économie circulaire.
+tile: S – Social
+Conditions de travail, santé-sécurité, égalité, droits humains, chaîne d'approvisionnement.
+tile: G – Gouvernance
+Éthique des affaires, anticorruption, contrôle interne, gestion des risques.
+-- box | L'exception des informations sensibles | Une société peut-elle taire une négociation en cours ? |
+txt: Elle peut, **exceptionnellement**, omettre une information sur une évolution imminente ou une négociation en cours, si sa publication **nuirait gravement** à sa position commerciale.
+txt: L'omission est **motivée** par l'organe compétent et ne doit pas empêcher une **compréhension juste et équilibrée** de la situation.
+-- table | Vigilance ou durabilité ? | Critère | Devoir de vigilance | Rapport de durabilité
+| Objectif | **Prévenir** les atteintes graves | **Informer** sur les enjeux de durabilité
+| Seuils | 5 000 (France) ou 10 000 (monde), 2 exercices | Omnibus I : 1 000 salariés et 450 M€ de CA net
+| Document | Plan en 5 parties, publié | Section du rapport de gestion, ESRS
+| Contrôle | Mise en demeure puis juge | Certification CAC ou OTI
+trap: Une société peut être soumise à l'un, aux deux ou à aucun : **vérifier chaque seuil séparément**.
+
+== 3 | t3 | mission | Raison d'être et société à mission
+-- card | Les cinq conditions de la société à mission | Une société peut-elle se dire « société à mission » ? | *
+1: Cinq conditions **cumulatives** : 1. une **raison d'être** dans les statuts ; 2. un ou plusieurs **objectifs sociaux et environnementaux** statutaires ; 3. un **comité de mission** (au moins un salarié) ou un référent ; 4. la vérification par un **OTI** ; 5. la **déclaration au greffe** et la publicité au RCS.
+2: Raison d'être réellement inscrite dans les statuts ?
+2: Objectifs identifiables et cohérents ? Comité ou référent ?
+2: OTI désigné ? Qualité déclarée au greffe ?
+3: Une condition manque : la société **n'est pas** une société à mission et ne peut pas s'en prévaloir.
+fil: BOISNOR inscrit une raison d'être (« forêts durables ») mais aucun objectif ni comité : elle a une raison d'être, pas la qualité de société à mission.
+trap: La **raison d'être seule** ne fait pas une société à mission.
+-- tiles
+tile: Comité de mission
+- Distinct des organes sociaux, **au moins un salarié**
+- Suit **exclusivement** l'exécution de la mission
+- Rapport annuel joint au rapport de gestion
+- Ne remplace pas la direction
+tile: Référent de mission
+Société de **moins de 50 salariés** permanents : les statuts peuvent remplacer le comité par un référent (qui peut être un salarié).
+tile: Organisme tiers indépendant
+Organisme **accrédité** : vérifie l'exécution des objectifs et rend un **avis motivé**, publié sur le site au moins **5 ans**. Il ne **confère** pas la qualité.
+tile: Perte de la qualité
+Condition manquante ou avis négatif de l'OTI : le **ministère public** ou tout intéressé saisit le **président du tribunal en référé**, qui peut ordonner de **retirer la mention** des actes et documents.
+-- compare | Raison d'être ou société à mission | Raison d'être | Société à mission
+row: Texte | Art. 1835 C. civ. | Art. L. 210-10 à L. 210-12 C. com.
+row: Statuts | Les principes dont la société se dote | Raison d'être **et** objectifs sociaux et environnementaux
+row: Suivi | Aucun organe imposé | Comité de mission ou référent
+row: Vérification | Aucune | Avis de l'OTI
+row: Sanction | Aucune spécifique | Retrait judiciaire de la mention
+memo: Toute société est gérée dans son **intérêt social** en prenant en considération les enjeux sociaux et environnementaux (art. 1833) ; la raison d'être est **facultative** ; la mission ajoute un **contrôle**.
+
+== 4 | t4 | sanctions | Les sanctions de la RSE
+-- table | Trois familles de sanctions, cumulables | Type | Exemples de manquements | Conséquences
+| Civiles | Défaut de vigilance, information obligatoire manquante, engagements de mission non tenus | Injonction, astreinte, dommages-intérêts, publication de la décision
+| Pénales | Infractions environnementales, informations inexactes si l'infraction est constituée | Amendes et autres peines du Code pénal ou du Code de l'environnement
+| Administratives | Obligations contrôlées par une autorité ou un régulateur | Amendes administratives, injonctions, mise en conformité
+memo[Raisonnement]: Obligation → manquement → régime de sanction → autorité compétente → réparation ou mise en conformité.
+-- tiles
+tile: AMF
+Information des **émetteurs** et fonctionnement des marchés.
+tile: DGCCRF
+**Pratiques commerciales trompeuses**, dont l'**écoblanchiment** (image environnementale trompeuse).
+tile: CNIL
+Données personnelles : la RSE n'efface pas le **RGPD**.
+tile: Autres
+Environnement, travail, concurrence : l'autorité dépend de **l'obligation violée**.
+-- table | Le rapport de durabilité défaillant | Situation | Réflexe
+| Information inexacte ou incomplète | Chercher le texte qui impose l'information ; responsabilité, voire présentation trompeuse
+| Défaut de publication ou de format | Sanction prévue par le droit des sociétés, pas de sanction « automatique »
+| Défaut de certification | Processus irrégulier ; vérifier les diligences du CAC ou de l'OTI
+trap: Ne jamais appliquer une sanction sans avoir trouvé le **texte** qui la prévoit.
+
+== 5 | t5 | ecologique | Le préjudice écologique
+-- card | La réparation du préjudice écologique | Une association peut-elle obtenir réparation d'une pollution qui ne touche aucun bien privé ? | *
+1: Toute personne responsable d'un **préjudice écologique** doit le réparer (loi du 8 août 2016, art. 1246 C. civ.).
+1: **Préjudice écologique** : **atteinte non négligeable** aux éléments ou fonctions des **écosystèmes** ou aux **bénéfices collectifs** tirés de l'environnement. Il faut aussi un **fait générateur** et un **lien de causalité**.
+1: L'action est ouverte à toute personne ayant **qualité et intérêt à agir** : État, **OFB**, collectivités concernées, établissements publics, associations **agréées ou créées depuis au moins 5 ans** pour protéger la nature.
+2: Atteinte non négligeable, éléments ou fonctions identifiés ?
+2: Fait générateur imputable, causalité ?
+2: Demandeur : qualité et intérêt à agir (association de plus de 5 ans ou agréée) ?
+3: Réparation **en nature par priorité** ; à défaut (impossible ou insuffisante), **dommages-intérêts affectés** à la réparation de l'environnement.
+fil: Une scierie de BOISNOR rejette des solvants dans une rivière. Une association de protection des rivières créée en 2015 peut agir : le juge ordonne d'abord la dépollution et la restauration du milieu.
+trap: Ce n'est pas un dommage financier individuel : la finalité est de **restaurer l'environnement**.
+-- flow | Traiter un préjudice écologique
+step: 1 | Atteinte non négligeable aux écosystèmes ou aux bénéfices collectifs | art. 1247 C. civ.
+step: 2 | Responsable : fait générateur et causalité | art. 1246 C. civ.
+step: 3 | Demandeur : qualité et intérêt à agir | art. 1248 C. civ.
+step: 4 | Réparation en nature d'abord, sinon dommages-intérêts affectés | art. 1249 C. civ.
+-- tiles
+tile: Dépenses de prévention
+Les dépenses exposées pour **prévenir** un dommage imminent, éviter son **aggravation** ou en réduire les conséquences sont un **préjudice réparable** (art. 1251).
+tile: Mesures du juge
+Indépendamment de la réparation, le juge peut prescrire les **mesures raisonnables** propres à **prévenir ou faire cesser** le dommage (art. 1252).
+-- table | Arrêts à connaître | Décision | Apport
+| Cass. crim., 25 septembre 2012, Erika | Reconnaît un **dommage à l'environnement** distinct des pertes économiques ou morales des personnes.
+| Cass. crim., 22 mars 2016, raffinerie de Donges | Confirme le préjudice écologique avant le Code civil ; les juges doivent le **chiffrer**, au besoin avec un expert.
+
+== 6 | t0 | reciter | À réciter
+-- table | | Question | Réponse
+| Vigilance : seuils | 5 000 salariés en France ou 10 000 au total, avec les filiales, 2 exercices consécutifs.
+| Plan de vigilance | Cartographie, évaluation, prévention, alerte, suivi ; publié dans le rapport de gestion.
+| Injonction | Mise en demeure, 3 mois, puis injonction sous astreinte (référé possible).
+| Responsabilité vigilance | Art. 1240 et 1241 C. civ. : manquement, dommage, causalité.
+| Résolution climatique | Consultative ou avec objectifs ; ne modifie pas les statuts.
+| Rapport de durabilité | Section du rapport de gestion, ESRS, double matérialité, certifié par CAC ou OTI.
+| Omnibus I | Plus de 1 000 salariés et 450 M€ de CA net.
+| Société à mission | 5 conditions cumulatives ; comité avec au moins 1 salarié ; référent si moins de 50 salariés.
+| Préjudice écologique | Atteinte non négligeable ; réparation en nature d'abord.
+| Associations | Agréées ou créées depuis au moins 5 ans.
+-- flow | La méthode du cours pour un cas pratique
+step: 1 | Quelle obligation RSE ? | vigilance, reporting, mission, environnement
+step: 2 | La société est-elle dans le champ ? | seuils, forme, deux exercices
+step: 3 | Quel manquement précis ? | absence, insuffisance, information inexacte
+step: 4 | Quel dommage ou quel risque ? |
+step: 5 | Quelle sanction ou réparation ? | injonction, responsabilité, sanction administrative ou pénale
+-- table | Ce qui change par rapport au cours | Point | Dans la fiche
+| Numérotation des articles de vigilance | Le cours indique L. 225-102-4 devenu L. 225-102-1 et L. 225-102-5 devenu L. 225-102-2 ; beaucoup de décisions citent encore les anciens numéros : connaître les deux.
+| Omnibus I | Seuils de 1 000 salariés et 450 M€ repris du cours ; la transposition française reste attendue : vérifier la date d'application avant l'examen.
+| Tribunal compétent (hors cours) | Les actions fondées sur le devoir de vigilance relèvent du tribunal judiciaire de Paris.

@@ -1,0 +1,556 @@
+{
+ "schema": 1,
+ "deck": {
+  "id": "ue1-ch07",
+  "ue": "UE1",
+  "ueTitre": "Gestion juridique, fiscale et sociale",
+  "chapitre": 7,
+  "titre": "RSE, éthique et durabilité : obligations et sanctions",
+  "themes": [
+   {
+    "id": "vigilance",
+    "titre": "Le devoir de vigilance",
+    "couleur": "sarcelle",
+    "ordre": 1
+   },
+   {
+    "id": "durabilite",
+    "titre": "Résolutions climatiques et rapport de durabilité",
+    "couleur": "bleu",
+    "ordre": 2
+   },
+   {
+    "id": "mission",
+    "titre": "Raison d'être et société à mission",
+    "couleur": "violet",
+    "ordre": 3
+   },
+   {
+    "id": "sanctions",
+    "titre": "Les sanctions de la RSE",
+    "couleur": "vert",
+    "ordre": 4
+   },
+   {
+    "id": "ecologique",
+    "titre": "Le préjudice écologique",
+    "couleur": "rouge",
+    "ordre": 5
+   }
+  ]
+ },
+ "cards": [
+  {
+   "id": "ue1-ch07-001",
+   "theme": "vigilance",
+   "type": "regle",
+   "question": "Comment le droit français définit-il la RSE, selon la norme ISO 26000 ?",
+   "reponse": "La responsabilité d'une organisation vis-à-vis des **impacts de ses décisions et activités** sur la société et l'environnement, par un comportement **transparent et éthique** contribuant au développement durable.",
+   "source": "Norme ISO 26000"
+  },
+  {
+   "id": "ue1-ch07-002",
+   "theme": "vigilance",
+   "type": "regle",
+   "question": "Quelles sont les trois séries d'obligations que le droit tire de la RSE ?",
+   "reponse": "**Prévenir** (devoir de vigilance), **informer** (rapport de durabilité, gouvernance climatique) et, si la société le choisit, **s'engager dans les statuts** (raison d'être, société à mission).",
+   "source": "Cours"
+  },
+  {
+   "id": "ue1-ch07-003",
+   "theme": "vigilance",
+   "type": "regle",
+   "question": "Quelle loi a créé le devoir de vigilance ?",
+   "reponse": "La **loi du 27 mars 2017** relative au devoir de vigilance des sociétés mères et des entreprises donneuses d'ordre.",
+   "source": "Loi n° 2017-399 du 27 mars 2017"
+  },
+  {
+   "id": "ue1-ch07-004",
+   "theme": "vigilance",
+   "type": "regle",
+   "question": "Quels seuils d'effectif soumettent une société au devoir de vigilance ?",
+   "reponse": "Avec ses filiales directes ou indirectes : au moins **5 000 salariés en France**, ou au moins **10 000 salariés en France et à l'étranger**.",
+   "source": "Art. L. 225-102-4 (devenu L. 225-102-1) C. com."
+  },
+  {
+   "id": "ue1-ch07-005",
+   "theme": "vigilance",
+   "type": "regle",
+   "question": "Sur combien d'exercices les seuils du devoir de vigilance s'apprécient-ils ?",
+   "reponse": "À la **clôture de deux exercices consécutifs**. Une seule clôture au-dessus du seuil ne suffit pas.",
+   "source": "Art. L. 225-102-4 (devenu L. 225-102-1) C. com."
+  },
+  {
+   "id": "ue1-ch07-006",
+   "theme": "vigilance",
+   "type": "regle",
+   "question": "Une filiale qui dépasse elle-même les seuils de vigilance doit-elle établir son propre plan ?",
+   "reponse": "Non, si sa **société mère** établit et met en œuvre un plan couvrant **son activité et celle des entités contrôlées**.",
+   "source": "Art. L. 225-102-4 (devenu L. 225-102-1) C. com."
+  },
+  {
+   "id": "ue1-ch07-007",
+   "theme": "vigilance",
+   "type": "regle",
+   "question": "Contre quels risques le devoir de vigilance protège-t-il ?",
+   "reponse": "Les **atteintes graves** aux **droits humains et libertés fondamentales**, à la **santé et la sécurité** des personnes, et à l'**environnement**.",
+   "source": "Art. L. 225-102-4 (devenu L. 225-102-1) C. com."
+  },
+  {
+   "id": "ue1-ch07-008",
+   "theme": "vigilance",
+   "type": "regle",
+   "question": "Quelles entités le plan de vigilance doit-il couvrir ?",
+   "reponse": "La société, les sociétés qu'elle **contrôle**, et les **sous-traitants et fournisseurs** avec lesquels existe une **relation commerciale établie**.",
+   "source": "Art. L. 225-102-4 (devenu L. 225-102-1) C. com."
+  },
+  {
+   "id": "ue1-ch07-009",
+   "theme": "vigilance",
+   "type": "memo",
+   "question": "Quelles sont les cinq parties du plan de vigilance ?",
+   "reponse": "**C E P A S** :\n- **C**artographie des risques\n- **É**valuation des filiales, sous-traitants et fournisseurs\n- **P**révention et atténuation\n- **A**lerte (mécanisme de signalement)\n- **S**uivi de l'efficacité",
+   "source": "Art. L. 225-102-4 (devenu L. 225-102-1) C. com."
+  },
+  {
+   "id": "ue1-ch07-010",
+   "theme": "vigilance",
+   "type": "regle",
+   "question": "Qu'est-ce que la cartographie des risques du plan de vigilance ?",
+   "reponse": "L'outil qui **identifie, analyse et hiérarchise** les risques d'atteintes graves auxquels l'entreprise et sa chaîne économique sont exposées.",
+   "source": "Art. L. 225-102-4 (devenu L. 225-102-1) C. com."
+  },
+  {
+   "id": "ue1-ch07-011",
+   "theme": "vigilance",
+   "type": "regle",
+   "question": "Avec qui le mécanisme d'alerte du plan de vigilance doit-il être établi ?",
+   "reponse": "En **concertation avec les organisations syndicales représentatives** de la société.",
+   "source": "Art. L. 225-102-4 (devenu L. 225-102-1) C. com."
+  },
+  {
+   "id": "ue1-ch07-012",
+   "theme": "vigilance",
+   "type": "regle",
+   "question": "Où le plan de vigilance est-il publié ?",
+   "reponse": "Le plan et le **compte rendu de sa mise en œuvre** sont **rendus publics** et inclus dans le **rapport de gestion**.",
+   "source": "Art. L. 225-102-4 (devenu L. 225-102-1) C. com."
+  },
+  {
+   "id": "ue1-ch07-013",
+   "theme": "vigilance",
+   "type": "regle",
+   "question": "Le devoir de vigilance oblige-t-il la société à garantir qu'aucun dommage ne surviendra ?",
+   "reponse": "Non : il impose des **mesures raisonnables** d'identification, d'évaluation, de prévention et de suivi. La société doit pouvoir prouver la **cohérence et l'effectivité** de son dispositif.",
+   "source": "Art. L. 225-102-4 (devenu L. 225-102-1) C. com."
+  },
+  {
+   "id": "ue1-ch07-014",
+   "theme": "vigilance",
+   "type": "regle",
+   "question": "Quel préalable avant de demander au juge d'ordonner l'établissement d'un plan de vigilance ?",
+   "reponse": "Une **mise en demeure** de la société par une personne ayant **intérêt à agir**, puis un délai de **3 mois** pour se mettre en conformité.",
+   "source": "Art. L. 225-102-4 (devenu L. 225-102-1) C. com."
+  },
+  {
+   "id": "ue1-ch07-015",
+   "theme": "vigilance",
+   "type": "regle",
+   "question": "Que peut ordonner le juge à une société qui reste sans plan de vigilance 3 mois après la mise en demeure ?",
+   "reponse": "Lui **enjoindre** de respecter ses obligations, le cas échéant **sous astreinte**. Le président du tribunal peut aussi être saisi **en référé**.",
+   "source": "Art. L. 225-102-4 (devenu L. 225-102-1) C. com."
+  },
+  {
+   "id": "ue1-ch07-016",
+   "theme": "vigilance",
+   "type": "regle",
+   "question": "Sur quel fondement une victime agit-elle en réparation contre une société qui a manqué à son devoir de vigilance ?",
+   "reponse": "La **responsabilité extracontractuelle de droit commun** (art. 1240 et 1241 C. civ.), à laquelle renvoie le texte sur la vigilance.",
+   "source": "Art. L. 225-102-5 (devenu L. 225-102-2) C. com."
+  },
+  {
+   "id": "ue1-ch07-017",
+   "theme": "vigilance",
+   "type": "regle",
+   "question": "Que doit prouver la victime d'un défaut de vigilance pour obtenir réparation ?",
+   "reponse": "Un **manquement**, un **dommage** et un **lien de causalité** : le défaut de vigilance a **contribué** à un dommage que l'exécution des obligations **aurait permis d'éviter**. La preuve pèse sur elle.",
+   "source": "Art. L. 225-102-5 (devenu L. 225-102-2) C. com."
+  },
+  {
+   "id": "ue1-ch07-018",
+   "theme": "vigilance",
+   "type": "regle",
+   "question": "Quelles mesures le juge peut-il ajouter à une condamnation pour manquement au devoir de vigilance ?",
+   "reponse": "La **publication**, la diffusion ou l'affichage de sa décision, et l'**astreinte**.",
+   "source": "Art. L. 225-102-5 (devenu L. 225-102-2) C. com."
+  },
+  {
+   "id": "ue1-ch07-019",
+   "theme": "vigilance",
+   "type": "regle",
+   "question": "Injonction et action en responsabilité en matière de vigilance : quelle différence ?",
+   "reponse": "L'**injonction** fait **établir ou corriger le plan** (mise en demeure, 3 mois) ; la **responsabilité** **répare un dommage** (manquement, dommage, causalité). Elles peuvent se **cumuler**.",
+   "source": "Art. L. 225-102-4 (devenu L. 225-102-1) C. com. ; Art. L. 225-102-5 (devenu L. 225-102-2) C. com."
+  },
+  {
+   "id": "ue1-ch07-020",
+   "theme": "vigilance",
+   "type": "cas",
+   "question": "La SA Ferlane emploie, avec ses filiales françaises, 4 700 salariés en France à la clôture 2026 et 5 300 à la clôture 2027 ; avec ses filiales étrangères, 8 900 salariés au total fin 2027. En janvier 2028, l'association Humanis lui reproche de ne pas avoir de plan de vigilance.\n\n**Ferlane est-elle tenue d'établir un plan de vigilance ?**",
+   "reponse": "**Problème** : une société qui ne dépasse le seuil d'effectif de la vigilance qu'à une seule clôture est-elle soumise au devoir de vigilance ?\n**Règle** : plan obligatoire si la société et ses filiales emploient au moins 5 000 salariés en France ou 10 000 en France et à l'étranger, à la clôture de deux exercices consécutifs (L. 225-102-4, devenu L. 225-102-1 C. com.).\n**Application** : seuil France franchi fin 2027 seulement (4 700 fin 2026) ; seuil mondial non atteint (8 900 < 10 000).\n**Conclusion** : Ferlane **n'est pas encore soumise** ; elle le sera à la clôture 2028 si elle reste au-dessus de 5 000 salariés en France. Lui conseiller d'anticiper le plan.",
+   "source": "Art. L. 225-102-4 (devenu L. 225-102-1) C. com."
+  },
+  {
+   "id": "ue1-ch07-021",
+   "theme": "vigilance",
+   "type": "cas",
+   "question": "La SA Orvane, soumise au devoir de vigilance, n'a publié aucun plan. Le 2 février 2028, le syndicat Solidaires-Orvane la met en demeure. Le 15 mai 2028, rien n'a changé.\n\n**Le syndicat peut-il obtenir du juge qu'Orvane établisse un plan ?**",
+   "reponse": "**Problème** : une partie intéressée peut-elle faire ordonner l'établissement d'un plan de vigilance ?\n**Règle** : après mise en demeure restée sans effet pendant 3 mois, toute personne ayant intérêt à agir peut demander au juge d'enjoindre à la société de respecter ses obligations, le cas échéant sous astreinte ; référé possible (L. 225-102-4, devenu L. 225-102-1 C. com.).\n**Application** : société soumise, mise en demeure le 2 février, délai expiré le 2 mai, aucun plan au 15 mai ; un syndicat a intérêt à agir.\n**Conclusion** : **oui**, le syndicat peut obtenir une **injonction sous astreinte**. Pour des dommages-intérêts, il faudrait un dommage causé par le manquement.",
+   "source": "Art. L. 225-102-4 (devenu L. 225-102-1) C. com."
+  },
+  {
+   "id": "ue1-ch07-022",
+   "theme": "vigilance",
+   "type": "cas",
+   "question": "La SA Calvéo, soumise au devoir de vigilance, a un plan de vigilance réduit à une déclaration de principes, sans évaluation de ses fournisseurs. Chez un fournisseur avec qui elle travaille depuis six ans, un effondrement de bâtiment blesse 40 ouvriers. Une inspection préalable aurait révélé des fissures connues de tous.\n\n**Les victimes peuvent-elles obtenir réparation de Calvéo ?**",
+   "reponse": "**Problème** : une société dont le plan de vigilance est insuffisant répond-elle du dommage survenu chez un fournisseur ?\n**Règle** : le manquement au devoir de vigilance engage la responsabilité de la société (art. 1240 et 1241 C. civ.) si le défaut de vigilance a contribué à un dommage que l'exécution des obligations aurait permis d'éviter (L. 225-102-5, devenu L. 225-102-2 C. com.).\n**Application** : société soumise ; plan sans procédure d'évaluation = manquement ; relation commerciale établie de six ans ; une évaluation aurait révélé les fissures : causalité plausible, à prouver par les victimes.\n**Conclusion** : action en responsabilité **sérieuse** ; dommages-intérêts possibles, avec publication de la décision.",
+   "source": "Art. L. 225-102-5 (devenu L. 225-102-2) C. com."
+  },
+  {
+   "id": "ue1-ch07-023",
+   "theme": "durabilite",
+   "type": "regle",
+   "question": "Qu'est-ce qu'une résolution climatique ?",
+   "reponse": "Une résolution soumise à l'**assemblée générale** sur la **politique environnementale** ou la stratégie climatique de la société, à l'initiative de la **direction** ou d'**actionnaires**.",
+   "source": "Cours"
+  },
+  {
+   "id": "ue1-ch07-024",
+   "theme": "durabilite",
+   "type": "regle",
+   "question": "Quelles sont les deux formes de résolution climatique ?",
+   "reponse": "**Consultative** : avis des actionnaires sur la stratégie environnementale.\n**Avec objectifs** : objectifs environnementaux précis et suivi périodique par les dirigeants.",
+   "source": "Cours"
+  },
+  {
+   "id": "ue1-ch07-025",
+   "theme": "durabilite",
+   "type": "regle",
+   "question": "Une résolution climatique adoptée modifie-t-elle les statuts ?",
+   "reponse": "Non : elle ne se confond pas avec une modification statutaire. Sa **portée** dépend de sa **nature** et de son **contenu**.",
+   "source": "Cours"
+  },
+  {
+   "id": "ue1-ch07-026",
+   "theme": "durabilite",
+   "type": "regle",
+   "question": "Quelle directive de 2014 a posé les premières obligations européennes d'information non financière ?",
+   "reponse": "La **NFRD** (Non-Financial Reporting Directive), remplacée par la CSRD.",
+   "source": "Directive 2014/95/UE"
+  },
+  {
+   "id": "ue1-ch07-027",
+   "theme": "durabilite",
+   "type": "regle",
+   "question": "Quel texte a transposé la CSRD en droit français ?",
+   "reponse": "L'**ordonnance n° 2023-1142 du 6 décembre 2023**.",
+   "source": "Ord. n° 2023-1142 du 6 décembre 2023"
+  },
+  {
+   "id": "ue1-ch07-028",
+   "theme": "durabilite",
+   "type": "regle",
+   "question": "Où figure le rapport de durabilité d'une société soumise ?",
+   "reponse": "Dans une **section distincte du rapport de gestion**.",
+   "source": "Art. L. 232-6-3 C. com."
+  },
+  {
+   "id": "ue1-ch07-029",
+   "theme": "durabilite",
+   "type": "regle",
+   "question": "Quel périmètre la réforme Omnibus I retient-elle pour le reporting de durabilité obligatoire ?",
+   "reponse": "Les entreprises et groupes de plus de **1 000 salariés** en moyenne **et** plus de **450 M€** de chiffre d'affaires net (transposition française attendue).",
+   "source": "Directive (UE) 2026/470 (Omnibus I)"
+  },
+  {
+   "id": "ue1-ch07-030",
+   "theme": "durabilite",
+   "type": "regle",
+   "question": "Qui est responsable de l'élaboration du rapport de durabilité ?",
+   "reponse": "L'**organe de direction** compétent selon la forme : gérant, président, conseil d'administration ou directoire. Le **comité d'audit**, s'il existe, suit le processus.",
+   "source": "Cours"
+  },
+  {
+   "id": "ue1-ch07-031",
+   "theme": "durabilite",
+   "type": "regle",
+   "question": "À quelle assemblée le rapport de durabilité est-il présenté ?",
+   "reponse": "À l'**assemblée générale ordinaire d'approbation des comptes**, avec le rapport de gestion.",
+   "source": "Cours"
+  },
+  {
+   "id": "ue1-ch07-032",
+   "theme": "durabilite",
+   "type": "regle",
+   "question": "Matérialité d'impact (inside-out) : quels exemples ?",
+   "reponse": "Les incidences de l'entreprise sur les personnes et l'environnement : **émissions de GES**, consommation de ressources, **conditions de travail**, **biodiversité**, pollution.",
+   "source": "Cours"
+  },
+  {
+   "id": "ue1-ch07-033",
+   "theme": "durabilite",
+   "type": "regle",
+   "question": "Matérialité financière (outside-in) : quels exemples ?",
+   "reponse": "Les risques et opportunités qui pèsent sur l'entreprise : **risques physiques climatiques**, **risques de transition**, coût des ressources, **accès au financement**.",
+   "source": "Cours"
+  },
+  {
+   "id": "ue1-ch07-034",
+   "theme": "durabilite",
+   "type": "regle",
+   "question": "Que recouvre chacune des trois lettres ESG ?",
+   "reponse": "**E** : climat, énergie, eau, biodiversité, pollution.\n**S** : conditions de travail, santé-sécurité, égalité, droits humains.\n**G** : éthique des affaires, anticorruption, contrôle interne, gestion des risques.",
+   "source": "Cours"
+  },
+  {
+   "id": "ue1-ch07-035",
+   "theme": "durabilite",
+   "type": "regle",
+   "question": "À quelles conditions une société peut-elle omettre une information sensible de son rapport de durabilité ?",
+   "reponse": "Cas **exceptionnel** (évolution imminente, négociation en cours) dont la publication **nuirait gravement** à sa position commerciale ; omission **motivée** par l'organe compétent, sans empêcher une **compréhension juste et équilibrée** de la situation.",
+   "source": "Cours"
+  },
+  {
+   "id": "ue1-ch07-036",
+   "theme": "durabilite",
+   "type": "regle",
+   "question": "Quels objectifs poursuit le rapport de durabilité ?",
+   "reponse": "**Transparence et comparabilité** pour les parties prenantes, réduction du risque d'**écoblanchiment**, et **outil de pilotage** de la stratégie et des risques.",
+   "source": "Cours"
+  },
+  {
+   "id": "ue1-ch07-037",
+   "theme": "durabilite",
+   "type": "regle",
+   "question": "Devoir de vigilance et rapport de durabilité : quelle différence d'objectif ?",
+   "reponse": "La vigilance **prévient** des atteintes graves ; le rapport de durabilité **informe** sur les enjeux de durabilité. Une société peut être soumise à l'un, aux deux ou à aucun.",
+   "source": "Cours"
+  },
+  {
+   "id": "ue1-ch07-038",
+   "theme": "durabilite",
+   "type": "cas",
+   "question": "La SA Nérys, soumise au reporting de durabilité, joint à son rapport de gestion une « charte RSE » de 12 pages rédigée par le conseil d'administration. Le document liste des engagements, sans analyse de double matérialité ni intervention d'un commissaire aux comptes ou d'un organisme tiers indépendant.\n\n**Ce document répond-il aux exigences légales ?**",
+   "reponse": "**Problème** : un document RSE volontaire annexé au rapport de gestion vaut-il rapport de durabilité ?\n**Règle** : le rapport de durabilité est une section distincte du rapport de gestion, établie selon les ESRS et la double matérialité, et certifiée par un CAC ou un OTI (L. 232-6-3 C. com.).\n**Application** : simple annexe ; pas de double matérialité ; aucune certification ; l'organe (CA) est bien compétent, mais cela ne suffit pas.\n**Conclusion** : **non conforme**. Nérys doit établir un vrai rapport selon les ESRS et le faire certifier.",
+   "source": "Art. L. 232-6-3 C. com."
+  },
+  {
+   "id": "ue1-ch07-039",
+   "theme": "mission",
+   "type": "regle",
+   "question": "Une société qui a une raison d'être statutaire est-elle une société à mission ?",
+   "reponse": "Non : la société à mission exige en plus des **objectifs sociaux et environnementaux**, un **comité de mission**, la vérification par un **OTI** et la **déclaration au greffe**.",
+   "source": "Art. L. 210-10 C. com."
+  },
+  {
+   "id": "ue1-ch07-040",
+   "theme": "mission",
+   "type": "regle",
+   "question": "Quelle est la composition minimale du comité de mission ?",
+   "reponse": "Il est **distinct des organes sociaux** et comporte **au moins un salarié**.",
+   "source": "Art. L. 210-10 C. com."
+  },
+  {
+   "id": "ue1-ch07-041",
+   "theme": "mission",
+   "type": "regle",
+   "question": "Quels pouvoirs le comité de mission a-t-il pour suivre la mission ?",
+   "reponse": "Il procède aux **vérifications qu'il juge opportunes** et se fait **communiquer tout document** utile au suivi.",
+   "source": "Art. L. 210-10 C. com."
+  },
+  {
+   "id": "ue1-ch07-042",
+   "theme": "mission",
+   "type": "regle",
+   "question": "Quand un référent de mission peut-il remplacer le comité de mission ?",
+   "reponse": "Dans une société de **moins de 50 salariés permanents**, si les **statuts** le prévoient.",
+   "source": "Art. L. 210-12 C. com."
+  },
+  {
+   "id": "ue1-ch07-043",
+   "theme": "mission",
+   "type": "regle",
+   "question": "Quel est le rôle de l'organisme tiers indépendant d'une société à mission ?",
+   "reponse": "Organisme **accrédité**, il **vérifie l'exécution** des objectifs sociaux et environnementaux et rend un **avis motivé**. Il ne **confère** pas la qualité de société à mission.",
+   "source": "Art. L. 210-10 C. com."
+  },
+  {
+   "id": "ue1-ch07-044",
+   "theme": "mission",
+   "type": "regle",
+   "question": "Combien de temps l'avis de l'OTI d'une société à mission reste-t-il publié ?",
+   "reponse": "L'avis le plus récent est joint au rapport du comité de mission et publié sur le **site de la société** pendant **au moins 5 ans**.",
+   "source": "Cours"
+  },
+  {
+   "id": "ue1-ch07-045",
+   "theme": "mission",
+   "type": "regle",
+   "question": "Qui peut faire retirer la mention « société à mission », et devant qui ?",
+   "reponse": "Le **ministère public** ou **toute personne intéressée**, devant le **président du tribunal statuant en référé**.",
+   "source": "Art. L. 210-11 C. com."
+  },
+  {
+   "id": "ue1-ch07-046",
+   "theme": "mission",
+   "type": "regle",
+   "question": "Dans quels cas le juge peut-il ordonner le retrait de la mention « société à mission » ?",
+   "reponse": "Si une **condition légale** n'est pas respectée, ou si l'**avis de l'OTI** conclut que la société ne respecte pas un ou plusieurs de ses objectifs. Le juge ordonne de supprimer la mention des **actes, documents et supports électroniques**.",
+   "source": "Art. L. 210-11 C. com."
+  },
+  {
+   "id": "ue1-ch07-047",
+   "theme": "mission",
+   "type": "cas",
+   "question": "La SAS Verdalis (120 salariés) a inscrit dans ses statuts une raison d'être et deux objectifs environnementaux. Elle a créé un comité de mission composé de trois personnalités extérieures, a désigné un OTI et s'est déclarée société à mission au greffe. Un concurrent conteste cette qualité.\n\n**Verdalis peut-elle se prévaloir de la qualité de société à mission ?**",
+   "reponse": "**Problème** : une société dont le comité de mission ne comprend aucun salarié remplit-elle les conditions de la société à mission ?\n**Règle** : cinq conditions cumulatives, dont un comité de mission distinct des organes sociaux comportant au moins un salarié ; référent possible seulement sous 50 salariés (L. 210-10 et L. 210-12 C. com.).\n**Application** : raison d'être, objectifs, OTI et déclaration : réunis ; comité sans salarié ; 120 salariés, donc pas de référent possible.\n**Conclusion** : condition manquante ; le concurrent, personne intéressée, peut saisir le président du tribunal en référé pour faire **retirer la mention**. Conseil : nommer un salarié au comité.",
+   "source": "Art. L. 210-10 à L. 210-12 C. com."
+  },
+  {
+   "id": "ue1-ch07-048",
+   "theme": "sanctions",
+   "type": "regle",
+   "question": "Quelles sont les trois familles de sanctions d'un manquement en matière de RSE ?",
+   "reponse": "**Civiles** (injonction, astreinte, dommages-intérêts, publication), **pénales** (amendes et autres peines) et **administratives** (amendes, injonctions d'une autorité). Elles peuvent se **cumuler**.",
+   "source": "Cours"
+  },
+  {
+   "id": "ue1-ch07-049",
+   "theme": "sanctions",
+   "type": "memo",
+   "question": "Quel enchaînement suivre pour traiter un manquement RSE en cas pratique ?",
+   "reponse": "**Obligation → manquement → régime de sanction → autorité compétente → réparation ou mise en conformité.**",
+   "source": "Cours"
+  },
+  {
+   "id": "ue1-ch07-050",
+   "theme": "sanctions",
+   "type": "regle",
+   "question": "Quelle autorité est compétente face à un écoblanchiment dans une publicité ?",
+   "reponse": "La **DGCCRF**, au titre des **pratiques commerciales trompeuses**.",
+   "source": "Cours"
+  },
+  {
+   "id": "ue1-ch07-051",
+   "theme": "sanctions",
+   "type": "regle",
+   "question": "Qu'est-ce que l'écoblanchiment ?",
+   "reponse": "Une communication qui donne une image environnementale **trompeuse ou exagérément favorable** des activités, produits ou performances de l'entreprise.",
+   "source": "Cours"
+  },
+  {
+   "id": "ue1-ch07-052",
+   "theme": "sanctions",
+   "type": "regle",
+   "question": "Un défaut de publication du rapport de durabilité entraîne-t-il une sanction automatique ?",
+   "reponse": "Non : il faut trouver le **texte** qui prévoit la sanction (droit des sociétés, autorité compétente) ; pas de sanction « automatique ».",
+   "source": "Cours"
+  },
+  {
+   "id": "ue1-ch07-053",
+   "theme": "ecologique",
+   "type": "regle",
+   "question": "Quelle loi a consacré le préjudice écologique dans le Code civil ?",
+   "reponse": "La **loi du 8 août 2016** pour la reconquête de la biodiversité.",
+   "source": "Loi n° 2016-1087 du 8 août 2016"
+  },
+  {
+   "id": "ue1-ch07-054",
+   "theme": "ecologique",
+   "type": "regle",
+   "question": "Qu'est-ce que le préjudice écologique réparable ?",
+   "reponse": "Une **atteinte non négligeable** aux **éléments ou fonctions des écosystèmes** ou aux **bénéfices collectifs** tirés de l'environnement.",
+   "source": "Art. 1247 C. civ."
+  },
+  {
+   "id": "ue1-ch07-055",
+   "theme": "ecologique",
+   "type": "regle",
+   "question": "Quelles sont les conditions de l'action en réparation du préjudice écologique ?",
+   "reponse": "Une **atteinte non négligeable**, un **fait générateur** imputable au responsable, un **lien de causalité**, et un demandeur ayant **qualité et intérêt à agir**.",
+   "source": "Art. 1246 à 1248 C. civ."
+  },
+  {
+   "id": "ue1-ch07-056",
+   "theme": "ecologique",
+   "type": "regle",
+   "question": "Qui a qualité pour agir en réparation du préjudice écologique ?",
+   "reponse": "Toute personne ayant **qualité et intérêt à agir**, notamment l'**État**, l'**OFB**, les **collectivités** concernées, certains **établissements publics** et les **associations** de protection de la nature.",
+   "source": "Art. 1248 C. civ."
+  },
+  {
+   "id": "ue1-ch07-057",
+   "theme": "ecologique",
+   "type": "regle",
+   "question": "À quelle condition une association peut-elle agir en réparation du préjudice écologique ?",
+   "reponse": "Être **agréée** ou **créée depuis au moins 5 ans** à la date de l'action, avec pour objet la **protection de la nature** et la défense de l'environnement.",
+   "source": "Art. 1248 C. civ."
+  },
+  {
+   "id": "ue1-ch07-058",
+   "theme": "ecologique",
+   "type": "regle",
+   "question": "Comment se répare en priorité le préjudice écologique ?",
+   "reponse": "**En nature** : restaurer les éléments ou fonctions de l'environnement atteints.",
+   "source": "Art. 1249 C. civ."
+  },
+  {
+   "id": "ue1-ch07-059",
+   "theme": "ecologique",
+   "type": "regle",
+   "question": "Quand le juge alloue-t-il des dommages-intérêts pour un préjudice écologique, et à quoi servent-ils ?",
+   "reponse": "Si la réparation en nature est **impossible ou insuffisante** ; ils sont **affectés à la réparation de l'environnement**.",
+   "source": "Art. 1249 C. civ."
+  },
+  {
+   "id": "ue1-ch07-060",
+   "theme": "ecologique",
+   "type": "regle",
+   "question": "Les dépenses engagées pour éviter un dommage environnemental sont-elles réparables ?",
+   "reponse": "Oui : les dépenses exposées pour **prévenir** un dommage imminent, éviter son **aggravation** ou en **réduire** les conséquences sont un préjudice réparable.",
+   "source": "Art. 1251 C. civ."
+  },
+  {
+   "id": "ue1-ch07-061",
+   "theme": "ecologique",
+   "type": "regle",
+   "question": "Le juge peut-il agir avant même la réparation d'un préjudice écologique ?",
+   "reponse": "Oui : indépendamment de la réparation, il peut prescrire les **mesures raisonnables** propres à **prévenir ou faire cesser** le dommage.",
+   "source": "Art. 1252 C. civ."
+  },
+  {
+   "id": "ue1-ch07-062",
+   "theme": "ecologique",
+   "type": "regle",
+   "question": "Qu'a jugé la Cour de cassation dans l'affaire Erika (Cass. crim., 25 septembre 2012) ?",
+   "reponse": "Elle reconnaît un **dommage à l'environnement** distinct des pertes économiques ou morales des personnes, ouvrant la voie à sa réparation.",
+   "source": "Cass. crim., 25 septembre 2012, n° 10-82.938"
+  },
+  {
+   "id": "ue1-ch07-063",
+   "theme": "ecologique",
+   "type": "regle",
+   "question": "Qu'apporte l'arrêt de la raffinerie de Donges (Cass. crim., 22 mars 2016) ?",
+   "reponse": "Il confirme le **préjudice écologique** avant sa consécration par le Code civil : les juges doivent le **chiffrer**, au besoin avec un **expert**.",
+   "source": "Cass. crim., 22 mars 2016, n° 13-87.650"
+  },
+  {
+   "id": "ue1-ch07-064",
+   "theme": "ecologique",
+   "type": "cas",
+   "question": "En avril 2027, une cuve de la SA Tanerie du Lot fuit et pollue un étang, tuant poissons et oiseaux. Aucun propriétaire privé n'est touché. L'association Étangs vivants, créée en 2023 et non agréée, et la commune où se trouve l'étang agissent en réparation en juin 2027.\n\n**Leurs actions sont-elles recevables et quelle réparation peuvent-elles obtenir ?**",
+   "reponse": "**Problème** : qui peut agir en réparation d'un préjudice écologique et sous quelle forme est-il réparé ?\n**Règle** : action ouverte à toute personne ayant qualité et intérêt à agir, dont les collectivités concernées et les associations agréées ou créées depuis au moins 5 ans (art. 1248 C. civ.) ; réparation en nature par priorité, sinon dommages-intérêts affectés à l'environnement (art. 1249 C. civ.).\n**Application** : atteinte non négligeable à l'écosystème et fuite imputable à la Tanerie ; l'association a moins de 5 ans et n'est pas agréée ; la commune est concernée par son territoire.\n**Conclusion** : action de l'association **irrecevable**, celle de la commune **recevable**. Le juge ordonnera d'abord la **dépollution et la restauration** de l'étang.",
+   "source": "Art. 1246 à 1249 C. civ."
+  }
+ ]
+}

@@ -92,6 +92,21 @@
    "statutCorrige": "a-valider"
   },
   {
+   "id": "ue1-ch07-ex01",
+   "ue": "UE1",
+   "chapitre": 7,
+   "titre": "Fiche d’exercices",
+   "enonce": {
+    "nom": "Fiche exercices - Chapitre 7.pdf",
+    "url": "https://drive.google.com/file/d/1ZZvnK_abi03BugigqHnFSzytsjYn4NGc/view?usp=drivesdk"
+   },
+   "corrige": {
+    "nom": "Corrigé – UE1 Ch07 – TEXTILE SA, vigilance et durabilité",
+    "url": "https://docs.google.com/document/d/1w3-lyhvol6qSOPnPoN1llZWXPQoC5iBAjuKFk5kAWYc/edit?usp=drivesdk"
+   },
+   "statutCorrige": "a-valider"
+  },
+  {
    "id": "ue1-divers-ex01",
    "ue": "UE1",
    "chapitre": null,

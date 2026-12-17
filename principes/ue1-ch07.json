@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "deck": "ue1-ch07",
+  "principes": [
+    {
+      "id": "ue1-ch07-p001",
+      "titre": "Champ du devoir de vigilance",
+      "regle": "La société est soumise si, avec ses filiales directes ou indirectes, elle emploie à la clôture de **deux exercices consécutifs** :\n- au moins **5 000 salariés** en France\n- ou au moins **10 000 salariés** en France et à l’étranger",
+      "source": "art. L. 225-102-4 (devenu L. 225-102-1) C. com."
+    },
+    {
+      "id": "ue1-ch07-p002",
+      "titre": "Contenu du plan de vigilance",
+      "regle": "Le plan, publié dans le rapport de gestion, comporte cinq parties :\n- cartographie des risques\n- évaluation des filiales, sous-traitants et fournisseurs\n- actions de prévention et d’atténuation\n- mécanisme d’alerte établi avec les syndicats\n- suivi de l’efficacité des mesures",
+      "source": "art. L. 225-102-4 (devenu L. 225-102-1) C. com."
+    },
+    {
+      "id": "ue1-ch07-p003",
+      "titre": "Injonction de respecter la vigilance",
+      "regle": "Toute personne ayant intérêt à agir met la société en demeure ; après **3 mois** sans mise en conformité, le juge peut lui enjoindre de respecter ses obligations, **sous astreinte**, y compris en référé.",
+      "source": "art. L. 225-102-4 (devenu L. 225-102-1) C. com."
+    },
+    {
+      "id": "ue1-ch07-p004",
+      "titre": "Responsabilité pour défaut de vigilance",
+      "regle": "Le manquement engage la responsabilité de la société (art. 1240 et 1241 C. civ.) si le défaut de vigilance a **contribué** à un dommage que l’exécution des obligations aurait permis d’éviter ; la victime prouve manquement, dommage et **causalité**.",
+      "source": "art. L. 225-102-5 (devenu L. 225-102-2) C. com."
+    },
+    {
+      "id": "ue1-ch07-p005",
+      "titre": "Résolutions climatiques",
+      "regle": "Résolution soumise à l’assemblée sur la politique environnementale, **consultative** ou **avec objectifs** ; elle ne modifie pas les statuts et sa portée dépend de son contenu.",
+      "source": "cours"
+    },
+    {
+      "id": "ue1-ch07-p006",
+      "titre": "Rapport de durabilité",
+      "regle": "Section distincte du rapport de gestion, établie par l’organe de direction selon les **ESRS** et la **double matérialité** (impact et financière), certifiée par un **CAC ou un OTI** ; Omnibus I la réserve aux entreprises de plus de **1 000 salariés et 450 M€** de CA net.",
+      "source": "art. L. 232-6-3 C. com. ; ord. n° 2023-1142 du 6 déc. 2023"
+    },
+    {
+      "id": "ue1-ch07-p007",
+      "titre": "Conditions de la société à mission",
+      "regle": "Cinq conditions **cumulatives** :\n- raison d’être statutaire\n- objectifs sociaux et environnementaux statutaires\n- comité de mission avec au moins un salarié (référent sous 50 salariés)\n- vérification par un **OTI** accrédité\n- déclaration au greffe",
+      "source": "art. 1835 C. civ. ; art. L. 210-10 et L. 210-12 C. com."
+    },
+    {
+      "id": "ue1-ch07-p008",
+      "titre": "Perte de la qualité de société à mission",
+      "regle": "Condition manquante ou avis négatif de l’OTI : le ministère public ou tout intéressé saisit le **président du tribunal en référé**, qui peut ordonner de retirer la mention des actes et documents.",
+      "source": "art. L. 210-11 C. com."
+    },
+    {
+      "id": "ue1-ch07-p009",
+      "titre": "Trois familles de sanctions RSE",
+      "regle": "Les manquements RSE exposent à des sanctions **civiles**, **pénales** et **administratives** (AMF, DGCCRF, CNIL…), cumulables ; chaque sanction suppose un **texte** qui la prévoit.",
+      "source": "cours"
+    },
+    {
+      "id": "ue1-ch07-p010",
+      "titre": "Préjudice écologique",
+      "regle": "Atteinte **non négligeable** aux éléments ou fonctions des écosystèmes ou aux bénéfices collectifs tirés de l’environnement, causée par un fait générateur ; réparation **en nature par priorité**, sinon dommages-intérêts affectés à l’environnement.",
+      "source": "art. 1246, 1247 et 1249 C. civ. ; loi du 8 août 2016"
+    },
+    {
+      "id": "ue1-ch07-p011",
+      "titre": "Qui agit pour l’environnement",
+      "regle": "Toute personne ayant qualité et intérêt à agir : État, OFB, collectivités concernées, établissements publics, associations **agréées ou créées depuis au moins 5 ans**.",
+      "source": "art. 1248 C. civ."
+    },
+    {
+      "id": "ue1-ch07-p012",
+      "titre": "Prévenir le dommage écologique",
+      "regle": "Les **dépenses de prévention** d’un dommage imminent sont réparables, et le juge peut prescrire des mesures raisonnables pour **prévenir ou faire cesser** le dommage.",
+      "source": "art. 1251 et 1252 C. civ."
+    },
+    {
+      "id": "ue1-ch07-p013",
+      "titre": "Reconnaissance jurisprudentielle",
+      "regle": "L’affaire **Erika** reconnaît un dommage propre à l’environnement ; l’arrêt de **Donges** impose aux juges de chiffrer le préjudice écologique.",
+      "source": "Cass. crim., 25 septembre 2012 ; Cass. crim., 22 mars 2016"
+    }
+  ]
+}

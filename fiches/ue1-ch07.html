@@ -1,0 +1,662 @@
+<title>RSE, éthique et durabilité : obligations et sanctions</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout : chaque notion est une bande à trois colonnes fixes, Majeure | Mineure | Conclusion.
+   La position ne change jamais, pour que la mémoire spatiale aide. Une teinte par étape de la vie du contrat. */
+:root{
+  --bg:#f4f6fa; --surface:#ffffff; --ink:#172033; --muted:#566178; --line:#dce1ea; --wash:#eef1f6;
+  --s0:#44506a; --s0s:#e9ecf2;
+  --s1:#0b7a75; --s1s:#dff3f1;
+  --s2:#2a5bd7; --s2s:#e3ebfd;
+  --s3:#7440c4; --s3s:#efe6fb;
+  --s4:#33793a; --s4s:#e3f2e4;
+  --s5:#bf3350; --s5s:#fbe5ea;
+  --nul:#b3261e; --nuls:#fde7e5; --di:#8a5a00; --dis:#fdf0d0; --exe:#1f6f43; --exes:#def3e6; --cl:#5b3fb5; --cls:#ebe6fb;
+  --display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --body:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#10141c; --surface:#181d28; --ink:#e9edf5; --muted:#9ba6bb; --line:#2b3344; --wash:#1f2532;
+  --s0:#aab4c8; --s0s:#232a38;
+  --s1:#4fd0c8; --s1s:#12302f;
+  --s2:#86a8ff; --s2s:#1a2747;
+  --s3:#c19bff; --s3s:#2a1f45;
+  --s4:#7fd088; --s4s:#182f1c;
+  --s5:#ff8fa5; --s5s:#3d1a24;
+  --nul:#ff9a92; --nuls:#3f1b19; --di:#f2c261; --dis:#3a2c0c; --exe:#7fd9a4; --exes:#143021; --cl:#bfaaff; --cls:#2a2148;
+  color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#10141c; --surface:#181d28; --ink:#e9edf5; --muted:#9ba6bb; --line:#2b3344; --wash:#1f2532;
+  --s0:#aab4c8; --s0s:#232a38;
+  --s1:#4fd0c8; --s1s:#12302f;
+  --s2:#86a8ff; --s2s:#1a2747;
+  --s3:#c19bff; --s3s:#2a1f45;
+  --s4:#7fd088; --s4s:#182f1c;
+  --s5:#ff8fa5; --s5s:#3d1a24;
+  --nul:#ff9a92; --nuls:#3f1b19; --di:#f2c261; --dis:#3a2c0c; --exe:#7fd9a4; --exes:#143021; --cl:#bfaaff; --cls:#2a2148;
+  color-scheme:dark }
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5}
+.wrap{max-width:1060px;margin:0 auto;padding-block:28px 96px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:36px}
+h1,h2,h3,h4,p,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--s2);outline-offset:2px;border-radius:4px}
+
+/* En-tête */
+.top{display:flex;flex-direction:column;gap:14px}
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(34px,6vw,54px);line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
+.lede{max-width:62ch;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:14px;color:var(--muted)}
+
+/* Pastilles de sanction : la couleur dit la famille */
+.chip{display:inline-block;font-weight:700;font-size:13.5px;line-height:1.25;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.chip.nul{background:var(--nuls);color:var(--nul)}
+.chip.di{background:var(--dis);color:var(--di)}
+.chip.exe{background:var(--exes);color:var(--exe)}
+.chip.cl{background:var(--cls);color:var(--cl)}
+.art{font-family:var(--mono);font-size:12.5px;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:1px 6px;white-space:nowrap}
+.stage:not(#arrets) .art{display:none}
+.core{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--h);border:1.5px solid var(--h);border-radius:4px;padding:1px 6px;white-space:nowrap}
+
+/* Parcours : les 4 questions */
+.path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.path a{display:flex;flex-direction:column;gap:6px;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;border-top:5px solid var(--h)}
+.path b{font-family:var(--display);font-weight:600;font-size:17px;line-height:1.2}
+.path span{font-size:13.5px;color:var(--muted)}
+.path .no{color:var(--h);font-weight:700}
+
+/* Méthode */
+.method{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface)}
+.method li{padding:12px 14px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:4px;min-width:0}
+.method li:first-child{border-left:0}
+.method b{font-family:var(--display);font-weight:600;font-size:16px}
+.method span{font-size:13.5px;color:var(--muted)}
+.method i{font-style:normal;font-family:var(--mono);font-size:12px;color:var(--muted)}
+
+/* Étapes */
+.stage{display:flex;flex-direction:column;gap:16px;--h:var(--s0);--hs:var(--s0s)}
+.t0{--h:var(--s0);--hs:var(--s0s)} .t1{--h:var(--s1);--hs:var(--s1s)} .t2{--h:var(--s2);--hs:var(--s2s)}
+.t3{--h:var(--s3);--hs:var(--s3s)} .t4{--h:var(--s4);--hs:var(--s4s)} .t5{--h:var(--s5);--hs:var(--s5s)}
+.stage>h2{display:flex;align-items:center;gap:12px;font-family:var(--display);font-weight:800;font-size:clamp(24px,3.6vw,32px);letter-spacing:-.01em;line-height:1.1}
+.stage>h2 .n{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--h);color:var(--surface);font-size:20px}
+.stage>h2 small{font-family:var(--body);font-weight:400;font-size:14px;color:var(--muted);letter-spacing:0}
+
+/* Carte syllogisme */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.card>header{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:14px 18px 0}
+.card h3{font-family:var(--display);font-weight:600;font-size:21px;line-height:1.2;margin-right:auto}
+.q{padding:6px 18px 14px;font-size:17px;color:var(--h);font-weight:700}
+.syl{display:grid;grid-template-columns:1.25fr 1fr 1fr;border-top:1px solid var(--line)}
+.zone{padding:14px 18px 16px;min-width:0;border-left:1px solid var(--line);position:relative}
+.zone:first-child{border-left:0}
+.zone h4{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.zone h4 b{color:var(--h);font-weight:500}
+.maj{background:var(--hs)}
+.zbody{display:flex;flex-direction:column;gap:8px}
+.zbody ul{display:flex;flex-direction:column;gap:6px}
+.check li{padding-left:26px;position:relative}
+.check li::before{content:"";position:absolute;left:0;top:.28em;width:15px;height:15px;border:2px solid var(--h);border-radius:3px}
+.dots li{padding-left:16px;position:relative}
+.dots li::before{content:"";position:absolute;left:2px;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--h)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.never{color:var(--muted);font-size:15px}
+.foot{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
+.ex,.trap,.memo{padding:10px 18px;font-size:15.5px}
+.ex+.trap,.ex+.memo,.trap+.memo,.memo+.ex,.memo+.trap,.trap+.ex{border-top:1px dashed var(--line)}
+.tag{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;margin-right:8px;padding:1px 6px;border-radius:4px;background:var(--wash);color:var(--muted)}
+.trap .tag{background:var(--nuls);color:var(--nul)}
+.memo .tag{background:var(--hs);color:var(--h)}
+.memo b{font-family:var(--display);font-weight:800;letter-spacing:.04em;color:var(--h)}
+
+/* Tuiles */
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tiles.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.tile h3{font-family:var(--display);font-weight:600;font-size:19px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.tile p{font-size:15.5px}
+
+/* Tableaux de comparaison */
+.tw{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+caption{caption-side:top;text-align:left;padding:12px 16px 10px;font-family:var(--display);font-weight:600;font-size:19px}
+th,td{text-align:left;vertical-align:top;padding:9px 14px;border-top:1px solid var(--line)}
+thead th{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);background:var(--hs)}
+tbody th{font-weight:700;min-width:8.5em;color:var(--h)}
+td .chip{margin:1px 0}
+td .art{margin-left:2px}
+
+.eg{font-size:14.5px;color:var(--muted)}
+.eg b{color:var(--h)}
+td.eg{font-size:14.5px;color:var(--muted);min-width:11em}
+.note{font-size:15.5px;color:var(--muted);max-width:75ch}
+.note b{color:var(--ink)}
+footer{border-top:1px solid var(--line);padding-top:18px;display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--muted)}
+footer a{text-decoration:underline;text-underline-offset:2px}
+
+/* Mode test : on cache la règle et la sanction, on récite, on touche pour vérifier */
+#toggle{position:fixed;z-index:20;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));font:700 16px var(--body);color:var(--surface);background:var(--ink);border:0;border-radius:999px;padding:12px 20px;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+#toggle[aria-pressed="true"]{background:var(--s5);color:var(--surface)}
+body.test .hideable{cursor:pointer}
+body.test .hideable:not(.shown)>.zbody{visibility:hidden}
+body.test .zone.hideable:not(.shown)::after{content:"Récite, puis touche pour vérifier";position:absolute;inset:38px 18px auto 18px;font-size:14.5px;color:var(--muted);border:1.5px dashed var(--h);border-radius:8px;padding:10px 12px;background:var(--surface)}
+body.test tbody tr{cursor:pointer}
+body.test tbody tr:not(.shown) td{color:transparent}
+body.test tbody tr:not(.shown) td *{visibility:hidden}
+body.test tbody tr:not(.shown) td{background:repeating-linear-gradient(135deg,transparent 0 7px,var(--wash) 7px 9px)}
+body.test .hid:not(.shown){cursor:pointer}
+body.test .hid:not(.shown) .v{visibility:hidden}
+.teststate{display:none}
+body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-size:14px;color:var(--muted)}
+
+@media (max-width:820px){
+  .path{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .method{grid-template-columns:1fr}
+  .method li{border-left:0;border-top:1px solid var(--line);flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+  .method li:first-child{border-top:0}
+  .syl{grid-template-columns:1fr}
+  .zone{border-left:0;border-top:1px solid var(--line)}
+  .zone:first-child{border-top:0}
+  .tiles,.tiles.two{grid-template-columns:1fr}
+  .tw table{min-width:620px}
+}
+@media (max-width:460px){ .path{grid-template-columns:1fr} }
+@media print{
+  #toggle,.teststate{display:none!important}
+  body{background:#fff;font-size:11.5pt}
+  .wrap{gap:18px;padding-block:0}
+  .card,.tile,.tw,.path a,.method{break-inside:avoid}
+  .stage>h2{break-after:avoid}
+  body.test .hideable>.zbody,body.test td *{visibility:visible!important}
+}
+</style>
+
+<style>
+.flow{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.flow figcaption{font-family:var(--display);font-weight:600;font-size:19px;margin-bottom:14px}
+.frow,.fnext{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);column-gap:44px}
+.frow{align-items:stretch}
+.fstep{border:2px solid var(--h);border-radius:10px;overflow:hidden;background:var(--surface)}
+.fn{background:var(--h);color:var(--surface);font-family:var(--mono);font-weight:500;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px}
+.fq{padding:10px 12px 4px;font-weight:700}
+.ffacts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:8px 12px 6px}
+.ffacts li{background:var(--hs);border-radius:8px;padding:8px 10px;font-size:14px;line-height:1.3;text-align:center}
+.ffacts li b{display:block;font-size:19px;color:var(--h);font-family:var(--display)}
+.fsrc{padding:0 12px 10px;font-size:13.5px;color:var(--muted);font-style:italic}
+.fouts{display:flex;flex-direction:column;justify-content:center;gap:10px}
+.fout{position:relative;border-radius:10px;padding:10px 12px;display:flex;gap:10px;align-items:baseline;border:1.5px solid currentColor}
+.fout::before{content:"";position:absolute;right:100%;top:50%;width:44px;height:2px;margin-top:-1px;background:currentColor}
+.fout::after{content:"";position:absolute;right:100%;top:50%;margin-top:-6px;border-left:9px solid currentColor;border-block:6px solid transparent}
+.fout p{color:var(--ink);font-size:15.5px}
+.fout.nul{background:var(--nuls);color:var(--nul)} .fout.exe{background:var(--exes);color:var(--exe)} .fout.blue{background:var(--s2s);color:var(--s2)}
+.fchip{font-family:var(--mono);font-weight:500;font-size:12px;border:1.5px solid currentColor;border-radius:6px;padding:1px 6px;white-space:nowrap;background:var(--surface)}
+.fnext>div{display:flex;flex-direction:column;align-items:center;padding-top:14px;color:var(--h);background:linear-gradient(currentColor,currentColor) center top/2px calc(100% - 8px) no-repeat}
+.fnext>div::after{content:"";margin-top:6px;border-top:9px solid currentColor;border-inline:6px solid transparent}
+.fnote{margin-top:16px;background:var(--wash);border-radius:10px;padding:10px 12px;font-size:15px}
+@media (max-width:640px){
+  .frow,.fnext{grid-template-columns:1fr}
+  .fouts{margin-top:20px}
+  .fout::before,.fout::after{display:none}
+  .fout:first-child::before{display:block;right:auto;left:31px;top:auto;bottom:100%;width:2px;height:20px;margin:0 0 1px}
+  .fout:first-child::after{display:block;right:auto;left:26px;top:auto;bottom:100%;margin:0;border:0;border-top:9px solid currentColor;border-inline:6px solid transparent}
+}
+@media print{.flow{break-inside:avoid}}
+</style>
+<style>
+.box .bbody{padding:4px 18px 16px;display:flex;flex-direction:column;gap:8px}
+.box .blist{list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:4px}
+.box .blist li::marker{color:var(--h)}
+.zbody ul:not(.check){list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:4px;margin-top:4px}
+.zbody ul:not(.check) li::marker{color:var(--h)}
+.tile ul{list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:3px;font-size:15px}
+.tile ul li::marker{color:var(--h)}
+.tile ul+p{margin-top:8px}
+@media (max-width:760px){.tw table:not(:has(tr>:nth-child(3))){min-width:0}}
+</style>
+<style>
+.compare{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.compare figcaption{font-family:var(--display);font-weight:600;font-size:19px;margin-bottom:14px}
+.cgrid{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1fr) minmax(0,1fr);gap:10px}
+.ctop{font-family:var(--mono);font-weight:500;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--h);padding:0 4px;align-self:end}
+.crow{font-family:var(--display);font-weight:600;font-size:16px;line-height:1.3;color:var(--h);padding:12px 12px;border-left:4px solid var(--h);background:var(--hs);border-radius:0 10px 10px 0}
+.ccell{border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}
+.ccol{display:none}
+.chead{font-weight:700;font-size:16.5px}
+.cchecks{display:flex;flex-direction:column;gap:4px;font-size:15px}
+.cchecks li{padding-left:24px;position:relative}
+.cchecks li::before{content:"";position:absolute;left:2px;top:.35em;width:13px;height:13px;border:1.5px solid var(--h);border-radius:3px}
+.cchecks li::after{content:"";position:absolute;left:6px;top:calc(.35em + 2px);width:4px;height:7px;border:solid var(--h);border-width:0 2px 2px 0;transform:rotate(45deg)}
+@media (max-width:640px){
+  .cgrid{grid-template-columns:1fr}
+  .ccorner,.ctop{display:none}
+  .crow{margin-top:8px}
+  .ccol{display:block;font-family:var(--mono);font-weight:500;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+}
+@media print{.compare{break-inside:avoid}}
+</style>
+<style id="fiche-refresh">
+:root{
+  --display:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",system-ui,sans-serif;
+  --body:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",system-ui,sans-serif;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --r-sm:10px; --r-md:14px; --r-lg:20px;
+  --sh1:0 1px 2px color-mix(in srgb,var(--ink) 6%,transparent);
+}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.wrap{gap:32px}
+h1{font-weight:700;font-size:clamp(30px,6vw,46px);line-height:1.08;letter-spacing:-.025em}
+.eyebrow{font-family:var(--body);font-weight:600;font-size:12px;letter-spacing:.06em}
+.lede{font-size:17px}
+
+/* Cards and surfaces: rounded, thin border, very light shadow */
+.card,.tile,.tw,.path a,.method,.flow,.jrnl,.compare{border-radius:var(--r-md);box-shadow:var(--sh1)}
+.card h3,.tile h3,caption,.flow figcaption{font-family:var(--body);font-weight:650;letter-spacing:-.01em}
+.card h3{font-size:19px}
+.card>header{padding:16px 18px 0}
+.q{font-weight:600}
+.zone{padding:16px 18px}
+.zone h4,thead th,.fn{font-family:var(--body);font-weight:600;letter-spacing:.05em}
+.path b,.method b{font-family:var(--body);font-weight:650}
+
+/* Section headings with a soft numbered dot, as in the app's principles */
+.stage{gap:16px}
+.stage>h2{font-weight:700;letter-spacing:-.02em}
+.stage>h2 .n{width:36px;height:36px;font-size:17px;font-family:var(--body);font-weight:700;background:var(--hs);color:var(--h)}
+
+/* Tags, chips, article references */
+.tag{font-family:var(--body);font-weight:600;letter-spacing:.05em;border-radius:999px;padding:2px 8px}
+.art,.fchip{font-family:var(--body);font-weight:500;border-radius:999px;padding:1px 8px}
+.core{font-family:var(--body);font-weight:600;letter-spacing:.05em;border-radius:999px;padding:1px 8px}
+.chip{font-weight:600}
+.memo b{font-family:var(--body);font-weight:700}
+
+/* Tables: airy cells */
+th,td{padding:10px 14px}
+caption{padding:14px 16px 10px}
+
+/* Test-mode button: an accent pill */
+/* Callouts as soft colored blocks: Attention (red-orange), Mémo (theme color), example and principle boxes */
+.trap,.memo{margin:8px 12px;padding:12px 14px;border-radius:var(--r-sm);border-top:0!important}
+.trap{background:color-mix(in srgb,var(--nuls) 70%,var(--surface))}
+.memo{background:color-mix(in srgb,var(--hs) 80%,var(--surface))}
+.trap+.memo,.memo+.trap,.memo+.ex,.trap+.ex,.ex+.memo,.ex+.trap{margin-top:0}
+.card.box>header{padding-bottom:6px}
+.box .bbody{gap:10px}
+.box .blist li::marker{color:var(--h)}
+
+/* Tables: grey header row, numbers aligned */
+thead th{background:var(--wash)}
+td{font-variant-numeric:tabular-nums}
+.tw,.jrnl{border-radius:var(--r-md)}
+
+/* Article references as soft chips */
+.art{border:0;background:var(--wash);border-radius:999px;padding:2px 9px}
+.fchip{border-width:1px;border-radius:999px;padding:1px 9px}
+
+/* "À réciter": round checkboxes in the section color */
+.check li::before{border-radius:50%;width:16px;height:16px}
+
+#toggle{font-family:var(--body);font-weight:600;padding:12px 20px;min-height:44px;box-shadow:0 4px 14px color-mix(in srgb,var(--ink) 18%,transparent)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+@media print{.card,.tile,.tw,.path a,.method{box-shadow:none}}
+</style>
+<div class="wrap">
+
+<header class="top">
+  <p class="eyebrow">DSCG · UE 1 · Gestion juridique, fiscale et sociale · Chapitre 7</p>
+  <h1>RSE, éthique et durabilité : obligations et sanctions</h1>
+  <p class="lede">La RSE n'est plus seulement volontaire : le droit en tire des obligations précises. La fiche suit le réflexe du cours : quelle obligation (vigilance, reporting de durabilité, raison d'être, société à mission) ? la société est-elle dans le champ ? quel manquement ? quelle sanction ou quelle réparation, jusqu'au préjudice écologique ?</p>
+</header>
+
+<section class="stage t1" id="vigilance">
+  <h2><span class="n">1</span>Le devoir de vigilance</h2>
+  <article class="card box">
+    <header><h3>La RSE, de la démarche volontaire à l'obligation</h3><span class="core">Par cœur</span></header>
+    <p class="q">Qu'est-ce que la RSE en droit ?</p>
+    <div class="bbody"><p><b>RSE</b> (responsabilité sociétale des entreprises) : responsabilité d'une organisation vis-à-vis des <b>impacts</b> de ses décisions et activités sur la société et l'environnement (norme ISO 26000).</p><p>Ce n'est pas un régime unique : le droit en tire trois séries d'obligations. <b>Prévenir</b> (devoir de vigilance), <b>informer</b> (rapport de durabilité), et, si la société le choisit, <b>s'engager dans les statuts</b> (raison d'être, société à mission).</p><p><b>Parties prenantes</b> : salariés, investisseurs, fournisseurs, clients, communautés locales, pouvoirs publics.</p></div>
+    <div class="foot"><p class="memo"><span class="tag">Sur la copie</span>Toujours d'abord la <b>nature de l'obligation</b> et son <b>champ d'application</b>, ensuite seulement la sanction.</p></div>
+  </article>
+
+  <article class="card">
+    <header><h3>Le champ du devoir de vigilance</h3><span class="core">Par cœur</span></header>
+    <p class="q">La société doit-elle établir un plan de vigilance ?</p>
+    <div class="syl">
+      <div class="zone maj hideable"><h4><b>Règle</b> le principe</h4><div class="zbody"><p>Le <b>devoir de vigilance</b> (loi du 27 mars 2017) s'impose à la société qui emploie, <b>à la clôture de deux exercices consécutifs</b>, avec ses filiales directes ou indirectes :</p><ul><li>au moins <b>5 000 salariés</b> en France (siège des filiales en France) ;</li><li>ou au moins <b>10 000 salariés</b> en France <b>et</b> à l'étranger.</li></ul><p>Une filiale elle-même au-dessus du seuil est dispensée si sa société mère établit un plan qui couvre son activité.</p></div></div>
+      <div class="zone"><h4><b>Dans l'énoncé</b> à vérifier</h4><div class="zbody"><ul class="check"><li>Additionner les effectifs de la société et de <b>toutes</b> ses filiales (directes et indirectes).</li><li>Comparer au seuil France (5 000), puis au seuil monde (10 000).</li><li>Vérifier <b>deux clôtures consécutives</b> au-dessus du seuil.</li></ul></div></div>
+      <div class="zone hideable"><h4><b>Conclusion</b> à rédiger</h4><div class="zbody"><p>Seuil franchi deux fois de suite : la société doit <b>établir, mettre en œuvre et publier</b> un plan. Une seule clôture au-dessus : pas encore d'obligation.</p></div></div>
+    </div>
+    <div class="foot"><p class="ex"><span class="tag">Fil rouge</span>BOISNOR SA, fabricant de meubles, compte 4 600 salariés en France avec ses filiales françaises fin 2026, puis 5 200 fin 2027 : elle n'est soumise qu'à partir de la clôture 2028 si elle reste au-dessus de 5 000.</p><p class="trap"><span class="tag">Piège</span>Le seuil se compte <b>avec les filiales</b>, et il faut <b>deux</b> exercices de suite : une seule année au-dessus ne suffit pas.</p></div>
+  </article>
+
+  <div class="tw"><table>
+    <caption>Le plan de vigilance : 5 parties</caption>
+    <thead><tr><th>Élément</th><th>Rôle</th></tr></thead>
+    <tbody>
+      <tr><th>1. Cartographie des risques</th><td>Identifier, analyser et <b>hiérarchiser</b> les risques d'atteintes graves.</td></tr>
+      <tr><th>2. Procédures d'évaluation</th><td>Évaluer régulièrement filiales, <b>sous-traitants et fournisseurs</b> en relation commerciale établie.</td></tr>
+      <tr><th>3. Actions de prévention</th><td>Atténuer les risques, prévenir les atteintes graves.</td></tr>
+      <tr><th>4. Mécanisme d'alerte</th><td>Recueillir les signalements, établi <b>en concertation avec les syndicats</b> représentatifs.</td></tr>
+      <tr><th>5. Suivi de l'efficacité</th><td>Contrôler la mise en œuvre et évaluer l'efficacité des mesures.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot"><p class="memo"><span class="tag">Mémo</span><b>C E P A S</b> : Cartographie, Évaluation, Prévention, Alerte, Suivi.</p><p class="trap"><span class="tag">Piège</span>La vigilance n'est pas une garantie d'absence de dommage : c'est une obligation de <b>mesures raisonnables</b> (obligation de moyens), dont l'entreprise doit prouver la cohérence et l'effectivité.</p></div></div>
+
+  <article class="card box">
+    <header><h3>Ce que couvre la vigilance</h3></header>
+    <p class="q">Sur quels risques et sur quelles entités ?</p>
+    <div class="bbody"><p>Risques d'<b>atteintes graves</b> aux <b>droits humains et libertés fondamentales</b>, à la <b>santé et la sécurité</b> des personnes et à l'<b>environnement</b>.</p><p>Activités de la société, des sociétés qu'elle <b>contrôle</b>, et des <b>sous-traitants et fournisseurs</b> avec qui elle a une <b>relation commerciale établie</b>.</p><p>Le plan et son <b>compte rendu de mise en œuvre</b> sont <b>publics</b> et inclus dans le <b>rapport de gestion</b>.</p></div>
+    
+  </article>
+
+  <article class="card">
+    <header><h3>Faire respecter l'obligation : mise en demeure et injonction</h3><span class="core">Par cœur</span></header>
+    <p class="q">Que peut faire une association face à une société soumise qui n'a pas de plan ?</p>
+    <div class="syl">
+      <div class="zone maj hideable"><h4><b>Règle</b> le principe</h4><div class="zbody"><p>Toute personne justifiant d'un <b>intérêt à agir</b> met d'abord la société <b>en demeure</b> de respecter ses obligations.</p><p>La société a <b>3 mois</b> pour se mettre en conformité. À défaut, le juge peut lui <b>enjoindre</b> de respecter ses obligations, le cas échéant <b>sous astreinte</b> ; le président du tribunal peut être saisi <b>en référé</b>.</p></div></div>
+      <div class="zone"><h4><b>Dans l'énoncé</b> à vérifier</h4><div class="zbody"><ul class="check"><li>La société est-elle dans le champ (seuils, deux exercices) ?</li><li>Plan absent ou insuffisant ? Mise en demeure préalable ? Délai de 3 mois expiré ?</li><li>Le demandeur a-t-il un intérêt à agir (ONG, syndicat) ?</li></ul></div></div>
+      <div class="zone hideable"><h4><b>Conclusion</b> à rédiger</h4><div class="zbody"><p><b>Injonction</b> de faire le plan, avec <b>astreinte</b> possible. Ce n'est pas une indemnisation.</p></div></div>
+    </div>
+    <div class="foot"><p class="ex"><span class="tag">Fil rouge</span>Une ONG met BOISNOR (devenue soumise) en demeure le 10 mars 2029 ; sans plan au 10 juin 2029, elle peut demander au juge d'ordonner son établissement sous astreinte.</p></div>
+  </article>
+
+  <article class="card">
+    <header><h3>La responsabilité pour manquement à la vigilance</h3><span class="core">Par cœur</span></header>
+    <p class="q">Une victime peut-elle obtenir réparation de la société qui a manqué à son devoir de vigilance ?</p>
+    <div class="syl">
+      <div class="zone maj hideable"><h4><b>Règle</b> le principe</h4><div class="zbody"><p>Le manquement engage la responsabilité de la société dans les conditions du <b>droit commun</b> de la responsabilité extracontractuelle (art. 1240 et 1241 C. civ.).</p><p>Il faut un <b>manquement</b>, un <b>dommage</b> et un <b>lien de causalité</b> : le défaut de vigilance a <b>contribué</b> à un dommage que l'exécution des obligations <b>aurait permis d'éviter</b>. La preuve pèse sur le <b>demandeur</b>.</p></div></div>
+      <div class="zone"><h4><b>Dans l'énoncé</b> à vérifier</h4><div class="zbody"><ul class="check"><li>Obligation applicable à la date des faits ?</li><li>Manquement précis (pas de plan, plan insuffisant, plan non appliqué) ?</li><li>Dommage et lien avec le manquement prouvés ?</li></ul></div></div>
+      <div class="zone hideable"><h4><b>Conclusion</b> à rédiger</h4><div class="zbody"><p><b>Dommages-intérêts</b> ; le juge peut ordonner la <b>publication</b>, la diffusion ou l'affichage de la décision, et l'astreinte.</p></div></div>
+    </div>
+    <div class="foot"><p class="trap"><span class="tag">Piège</span>Deux actions à ne pas confondre : <b>l'injonction</b> fait établir ou corriger le plan ; <b>la responsabilité</b> répare un dommage. Elles peuvent se <b>cumuler</b>.</p></div>
+  </article>
+
+  <figure class="compare">
+    <figcaption>Deux actions à distinguer</figcaption>
+    <div class="cgrid">
+      <div class="ccorner"></div><div class="ctop">Faire respecter l'obligation</div><div class="ctop">Obtenir réparation</div>
+      <div class="crow">But</div><div class="ccell"><p class="ccol">Faire respecter l'obligation</p><p class="chead">Obtenir un plan conforme</p></div><div class="ccell"><p class="ccol">Obtenir réparation</p><p class="chead">Indemniser un dommage</p></div>
+      <div class="crow">Préalable</div><div class="ccell"><p class="ccol">Faire respecter l'obligation</p><p class="chead"><b>Mise en demeure</b>, puis 3 mois</p></div><div class="ccell"><p class="ccol">Obtenir réparation</p><p class="chead">Aucun ; un dommage doit exister</p></div>
+      <div class="crow">À prouver</div><div class="ccell"><p class="ccol">Faire respecter l'obligation</p><p class="chead">Absence ou insuffisance du plan</p></div><div class="ccell"><p class="ccol">Obtenir réparation</p><p class="chead">Manquement, dommage, <b>causalité</b></p></div>
+      <div class="crow">Issue</div><div class="ccell"><p class="ccol">Faire respecter l'obligation</p><p class="chead"><b>Injonction</b>, astreinte, référé</p></div><div class="ccell"><p class="ccol">Obtenir réparation</p><p class="chead"><b>Dommages-intérêts</b>, publication de la décision</p></div>
+      <div class="crow">Texte</div><div class="ccell"><p class="ccol">Faire respecter l'obligation</p><p class="chead">L. 225-102-4 (devenu L. 225-102-1) C. com.</p></div><div class="ccell"><p class="ccol">Obtenir réparation</p><p class="chead">L. 225-102-5 (devenu L. 225-102-2) C. com. ; art. 1240 et 1241 C. civ.</p></div>
+    </div>
+  </figure>
+</section>
+
+<section class="stage t2" id="durabilite">
+  <h2><span class="n">2</span>Résolutions climatiques et rapport de durabilité</h2>
+  <article class="card box">
+    <header><h3>Les résolutions climatiques</h3></header>
+    <p class="q">Les actionnaires peuvent-ils imposer un sujet climatique à l'assemblée ?</p>
+    <div class="bbody"><p><b>Résolution climatique</b> : question soumise à l'assemblée générale sur la <b>politique environnementale</b> de la société, à l'initiative de la direction ou d'actionnaires.</p><p>Deux formes : <b>consultative</b> (avis sur la stratégie) ou <b>avec objectifs</b> (objectifs chiffrés et suivi périodique par les dirigeants).</p><p>Elle ne modifie pas les statuts : sa portée dépend de sa <b>nature</b> et de son contenu.</p></div>
+    <div class="foot"><p class="memo"><span class="tag">Sur la copie</span>Type de résolution, auteur, objet, portée : puis seulement les obligations du conseil.</p></div>
+  </article>
+
+  <div class="tw"><table>
+    <caption>Du reporting non financier à la durabilité</caption>
+    <thead><tr><th>Texte</th><th>Apport</th></tr></thead>
+    <tbody>
+      <tr><th>NFRD (2014)</th><td>Premières obligations européennes d'information non financière.</td></tr>
+      <tr><th>CSRD (2022)</th><td>Reporting de durabilité renforcé et harmonisé, normes <b>ESRS</b>.</td></tr>
+      <tr><th>Ordonnance du 6 décembre 2023</th><td>Transpose la CSRD ; informations de durabilité dans le rapport de gestion (L. 232-6-3 C. com.).</td></tr>
+      <tr><th>Omnibus I (2026)</th><td>Réduit le champ : entreprises et groupes de plus de <b>1 000 salariés</b> et <b>450 M€</b> de CA net (transposition française attendue).</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot"><p class="trap"><span class="tag">Piège</span>Ne pas confondre l'<b>exercice</b> sur lequel porte le rapport et l'<b>année</b> où il est publié.</p></div></div>
+
+  <article class="card">
+    <header><h3>Le rapport de durabilité</h3><span class="core">Par cœur</span></header>
+    <p class="q">Le rapport établi par la société répond-il aux exigences légales ?</p>
+    <div class="syl">
+      <div class="zone maj hideable"><h4><b>Règle</b> le principe</h4><div class="zbody"><p>Le rapport de durabilité est une <b>section distincte du rapport de gestion</b>, établie selon les normes <b>ESRS</b> et la <b>double matérialité</b>.</p><p>Il est établi par l'organe de direction compétent (gérant, président, conseil d'administration ou directoire), suivi par le <b>comité d'audit</b> s'il existe, <b>certifié</b> par un <b>CAC</b> ou un <b>organisme tiers indépendant</b>, puis présenté à l'<b>AGO d'approbation des comptes</b>.</p></div></div>
+      <div class="zone"><h4><b>Dans l'énoncé</b> à vérifier</h4><div class="zbody"><ul class="check"><li>Section distincte du rapport de gestion, ou simple annexe ?</li><li>Double matérialité appliquée ? Trois dimensions ESG couvertes ?</li><li>Certification par un CAC ou un OTI ?</li></ul></div></div>
+      <div class="zone hideable"><h4><b>Conclusion</b> à rédiger</h4><div class="zbody"><p>Il manque un élément : le rapport n'est <b>pas conforme</b>, quel que soit le volume du document volontaire.</p></div></div>
+    </div>
+    <div class="foot"><p class="ex"><span class="tag">Fil rouge</span>BOISNOR publie une « charte RSE » de 10 pages en annexe, sans analyse de double matérialité ni certification : ce n'est pas un rapport de durabilité.</p></div>
+  </article>
+
+  <figure class="compare">
+    <figcaption>La double matérialité</figcaption>
+    <div class="cgrid">
+      <div class="ccorner"></div><div class="ctop">Matérialité d'impact (inside-out)</div><div class="ctop">Matérialité financière (outside-in)</div>
+      <div class="crow">Question</div><div class="ccell"><p class="ccol">Matérialité d'impact (inside-out)</p><p class="chead">Quelles <b>incidences</b> l'entreprise a-t-elle sur les personnes et l'environnement ?</p></div><div class="ccell"><p class="ccol">Matérialité financière (outside-in)</p><p class="chead">Quels <b>risques et opportunités</b> de durabilité pèsent sur sa performance ?</p></div>
+      <div class="crow">Exemples</div><div class="ccell"><p class="ccol">Matérialité d'impact (inside-out)</p><p class="chead">Émissions de GES, eau, biodiversité, conditions de travail</p></div><div class="ccell"><p class="ccol">Matérialité financière (outside-in)</p><p class="chead">Risques climatiques physiques, risques de transition, coût des ressources, accès au financement</p></div>
+    </div>
+  </figure>
+
+  <div class="tiles">
+    <div class="tile"><h3>E – Environnement</h3><p>Climat, énergie, eau, biodiversité, pollution, économie circulaire.</p></div>
+    <div class="tile"><h3>S – Social</h3><p>Conditions de travail, santé-sécurité, égalité, droits humains, chaîne d'approvisionnement.</p></div>
+    <div class="tile"><h3>G – Gouvernance</h3><p>Éthique des affaires, anticorruption, contrôle interne, gestion des risques.</p></div>
+  </div>
+
+  <article class="card box">
+    <header><h3>L'exception des informations sensibles</h3></header>
+    <p class="q">Une société peut-elle taire une négociation en cours ?</p>
+    <div class="bbody"><p>Elle peut, <b>exceptionnellement</b>, omettre une information sur une évolution imminente ou une négociation en cours, si sa publication <b>nuirait gravement</b> à sa position commerciale.</p><p>L'omission est <b>motivée</b> par l'organe compétent et ne doit pas empêcher une <b>compréhension juste et équilibrée</b> de la situation.</p></div>
+    
+  </article>
+
+  <div class="tw"><table>
+    <caption>Vigilance ou durabilité ?</caption>
+    <thead><tr><th>Critère</th><th>Devoir de vigilance</th><th>Rapport de durabilité</th></tr></thead>
+    <tbody>
+      <tr><th>Objectif</th><td><b>Prévenir</b> les atteintes graves</td><td><b>Informer</b> sur les enjeux de durabilité</td></tr>
+      <tr><th>Seuils</th><td>5 000 (France) ou 10 000 (monde), 2 exercices</td><td>Omnibus I : 1 000 salariés et 450 M€ de CA net</td></tr>
+      <tr><th>Document</th><td>Plan en 5 parties, publié</td><td>Section du rapport de gestion, ESRS</td></tr>
+      <tr><th>Contrôle</th><td>Mise en demeure puis juge</td><td>Certification CAC ou OTI</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot"><p class="trap"><span class="tag">Piège</span>Une société peut être soumise à l'un, aux deux ou à aucun : <b>vérifier chaque seuil séparément</b>.</p></div></div>
+</section>
+
+<section class="stage t3" id="mission">
+  <h2><span class="n">3</span>Raison d'être et société à mission</h2>
+  <article class="card">
+    <header><h3>Les cinq conditions de la société à mission</h3><span class="core">Par cœur</span></header>
+    <p class="q">Une société peut-elle se dire « société à mission » ?</p>
+    <div class="syl">
+      <div class="zone maj hideable"><h4><b>Règle</b> le principe</h4><div class="zbody"><p>Cinq conditions <b>cumulatives</b> : 1. une <b>raison d'être</b> dans les statuts ; 2. un ou plusieurs <b>objectifs sociaux et environnementaux</b> statutaires ; 3. un <b>comité de mission</b> (au moins un salarié) ou un référent ; 4. la vérification par un <b>OTI</b> ; 5. la <b>déclaration au greffe</b> et la publicité au RCS.</p></div></div>
+      <div class="zone"><h4><b>Dans l'énoncé</b> à vérifier</h4><div class="zbody"><ul class="check"><li>Raison d'être réellement inscrite dans les statuts ?</li><li>Objectifs identifiables et cohérents ? Comité ou référent ?</li><li>OTI désigné ? Qualité déclarée au greffe ?</li></ul></div></div>
+      <div class="zone hideable"><h4><b>Conclusion</b> à rédiger</h4><div class="zbody"><p>Une condition manque : la société <b>n'est pas</b> une société à mission et ne peut pas s'en prévaloir.</p></div></div>
+    </div>
+    <div class="foot"><p class="ex"><span class="tag">Fil rouge</span>BOISNOR inscrit une raison d'être (« forêts durables ») mais aucun objectif ni comité : elle a une raison d'être, pas la qualité de société à mission.</p><p class="trap"><span class="tag">Piège</span>La <b>raison d'être seule</b> ne fait pas une société à mission.</p></div>
+  </article>
+
+  <div class="tiles two">
+    <div class="tile"><h3>Comité de mission</h3><ul><li>Distinct des organes sociaux, <b>au moins un salarié</b></li><li>Suit <b>exclusivement</b> l'exécution de la mission</li><li>Rapport annuel joint au rapport de gestion</li><li>Ne remplace pas la direction</li></ul></div>
+    <div class="tile"><h3>Référent de mission</h3><p>Société de <b>moins de 50 salariés</b> permanents : les statuts peuvent remplacer le comité par un référent (qui peut être un salarié).</p></div>
+    <div class="tile"><h3>Organisme tiers indépendant</h3><p>Organisme <b>accrédité</b> : vérifie l'exécution des objectifs et rend un <b>avis motivé</b>, publié sur le site au moins <b>5 ans</b>. Il ne <b>confère</b> pas la qualité.</p></div>
+    <div class="tile"><h3>Perte de la qualité</h3><p>Condition manquante ou avis négatif de l'OTI : le <b>ministère public</b> ou tout intéressé saisit le <b>président du tribunal en référé</b>, qui peut ordonner de <b>retirer la mention</b> des actes et documents.</p></div>
+  </div>
+
+  <figure class="compare">
+    <figcaption>Raison d'être ou société à mission</figcaption>
+    <div class="cgrid">
+      <div class="ccorner"></div><div class="ctop">Raison d'être</div><div class="ctop">Société à mission</div>
+      <div class="crow">Texte</div><div class="ccell"><p class="ccol">Raison d'être</p><p class="chead">Art. 1835 C. civ.</p></div><div class="ccell"><p class="ccol">Société à mission</p><p class="chead">Art. L. 210-10 à L. 210-12 C. com.</p></div>
+      <div class="crow">Statuts</div><div class="ccell"><p class="ccol">Raison d'être</p><p class="chead">Les principes dont la société se dote</p></div><div class="ccell"><p class="ccol">Société à mission</p><p class="chead">Raison d'être <b>et</b> objectifs sociaux et environnementaux</p></div>
+      <div class="crow">Suivi</div><div class="ccell"><p class="ccol">Raison d'être</p><p class="chead">Aucun organe imposé</p></div><div class="ccell"><p class="ccol">Société à mission</p><p class="chead">Comité de mission ou référent</p></div>
+      <div class="crow">Vérification</div><div class="ccell"><p class="ccol">Raison d'être</p><p class="chead">Aucune</p></div><div class="ccell"><p class="ccol">Société à mission</p><p class="chead">Avis de l'OTI</p></div>
+      <div class="crow">Sanction</div><div class="ccell"><p class="ccol">Raison d'être</p><p class="chead">Aucune spécifique</p></div><div class="ccell"><p class="ccol">Société à mission</p><p class="chead">Retrait judiciaire de la mention</p></div>
+    </div>
+  </figure>
+  <div class="card"><div class="foot"><p class="memo"><span class="tag">Mémo</span>Toute société est gérée dans son <b>intérêt social</b> en prenant en considération les enjeux sociaux et environnementaux (art. 1833) ; la raison d'être est <b>facultative</b> ; la mission ajoute un <b>contrôle</b>.</p></div></div>
+</section>
+
+<section class="stage t4" id="sanctions">
+  <h2><span class="n">4</span>Les sanctions de la RSE</h2>
+  <div class="tw"><table>
+    <caption>Trois familles de sanctions, cumulables</caption>
+    <thead><tr><th>Type</th><th>Exemples de manquements</th><th>Conséquences</th></tr></thead>
+    <tbody>
+      <tr><th>Civiles</th><td>Défaut de vigilance, information obligatoire manquante, engagements de mission non tenus</td><td>Injonction, astreinte, dommages-intérêts, publication de la décision</td></tr>
+      <tr><th>Pénales</th><td>Infractions environnementales, informations inexactes si l'infraction est constituée</td><td>Amendes et autres peines du Code pénal ou du Code de l'environnement</td></tr>
+      <tr><th>Administratives</th><td>Obligations contrôlées par une autorité ou un régulateur</td><td>Amendes administratives, injonctions, mise en conformité</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot"><p class="memo"><span class="tag">Raisonnement</span>Obligation → manquement → régime de sanction → autorité compétente → réparation ou mise en conformité.</p></div></div>
+
+  <div class="tiles two">
+    <div class="tile"><h3>AMF</h3><p>Information des <b>émetteurs</b> et fonctionnement des marchés.</p></div>
+    <div class="tile"><h3>DGCCRF</h3><p><b>Pratiques commerciales trompeuses</b>, dont l'<b>écoblanchiment</b> (image environnementale trompeuse).</p></div>
+    <div class="tile"><h3>CNIL</h3><p>Données personnelles : la RSE n'efface pas le <b>RGPD</b>.</p></div>
+    <div class="tile"><h3>Autres</h3><p>Environnement, travail, concurrence : l'autorité dépend de <b>l'obligation violée</b>.</p></div>
+  </div>
+
+  <div class="tw"><table>
+    <caption>Le rapport de durabilité défaillant</caption>
+    <thead><tr><th>Situation</th><th>Réflexe</th></tr></thead>
+    <tbody>
+      <tr><th>Information inexacte ou incomplète</th><td>Chercher le texte qui impose l'information ; responsabilité, voire présentation trompeuse</td></tr>
+      <tr><th>Défaut de publication ou de format</th><td>Sanction prévue par le droit des sociétés, pas de sanction « automatique »</td></tr>
+      <tr><th>Défaut de certification</th><td>Processus irrégulier ; vérifier les diligences du CAC ou de l'OTI</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot"><p class="trap"><span class="tag">Piège</span>Ne jamais appliquer une sanction sans avoir trouvé le <b>texte</b> qui la prévoit.</p></div></div>
+</section>
+
+<section class="stage t5" id="ecologique">
+  <h2><span class="n">5</span>Le préjudice écologique</h2>
+  <article class="card">
+    <header><h3>La réparation du préjudice écologique</h3><span class="core">Par cœur</span></header>
+    <p class="q">Une association peut-elle obtenir réparation d'une pollution qui ne touche aucun bien privé ?</p>
+    <div class="syl">
+      <div class="zone maj hideable"><h4><b>Règle</b> le principe</h4><div class="zbody"><p>Toute personne responsable d'un <b>préjudice écologique</b> doit le réparer (loi du 8 août 2016, art. 1246 C. civ.).</p><p><b>Préjudice écologique</b> : <b>atteinte non négligeable</b> aux éléments ou fonctions des <b>écosystèmes</b> ou aux <b>bénéfices collectifs</b> tirés de l'environnement. Il faut aussi un <b>fait générateur</b> et un <b>lien de causalité</b>.</p><p>L'action est ouverte à toute personne ayant <b>qualité et intérêt à agir</b> : État, <b>OFB</b>, collectivités concernées, établissements publics, associations <b>agréées ou créées depuis au moins 5 ans</b> pour protéger la nature.</p></div></div>
+      <div class="zone"><h4><b>Dans l'énoncé</b> à vérifier</h4><div class="zbody"><ul class="check"><li>Atteinte non négligeable, éléments ou fonctions identifiés ?</li><li>Fait générateur imputable, causalité ?</li><li>Demandeur : qualité et intérêt à agir (association de plus de 5 ans ou agréée) ?</li></ul></div></div>
+      <div class="zone hideable"><h4><b>Conclusion</b> à rédiger</h4><div class="zbody"><p>Réparation <b>en nature par priorité</b> ; à défaut (impossible ou insuffisante), <b>dommages-intérêts affectés</b> à la réparation de l'environnement.</p></div></div>
+    </div>
+    <div class="foot"><p class="ex"><span class="tag">Fil rouge</span>Une scierie de BOISNOR rejette des solvants dans une rivière. Une association de protection des rivières créée en 2015 peut agir : le juge ordonne d'abord la dépollution et la restauration du milieu.</p><p class="trap"><span class="tag">Piège</span>Ce n'est pas un dommage financier individuel : la finalité est de <b>restaurer l'environnement</b>.</p></div>
+  </article>
+
+  <figure class="flow">
+    <figcaption>Traiter un préjudice écologique</figcaption>
+    <div class="frow">
+      <div class="fstep"><p class="fn">1</p><p class="fq">Atteinte non négligeable aux écosystèmes ou aux bénéfices collectifs</p><p class="fsrc">art. 1247 C. civ.</p></div>
+      <div class="fouts"></div>
+    </div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">2</p><p class="fq">Responsable : fait générateur et causalité</p><p class="fsrc">art. 1246 C. civ.</p></div>
+      <div class="fouts"></div>
+    </div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">3</p><p class="fq">Demandeur : qualité et intérêt à agir</p><p class="fsrc">art. 1248 C. civ.</p></div>
+      <div class="fouts"></div>
+    </div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">4</p><p class="fq">Réparation en nature d'abord, sinon dommages-intérêts affectés</p><p class="fsrc">art. 1249 C. civ.</p></div>
+      <div class="fouts"></div>
+    </div>
+    
+  </figure>
+
+  <div class="tiles two">
+    <div class="tile"><h3>Dépenses de prévention</h3><p>Les dépenses exposées pour <b>prévenir</b> un dommage imminent, éviter son <b>aggravation</b> ou en réduire les conséquences sont un <b>préjudice réparable</b> (art. 1251).</p></div>
+    <div class="tile"><h3>Mesures du juge</h3><p>Indépendamment de la réparation, le juge peut prescrire les <b>mesures raisonnables</b> propres à <b>prévenir ou faire cesser</b> le dommage (art. 1252).</p></div>
+  </div>
+
+  <div class="tw"><table>
+    <caption>Arrêts à connaître</caption>
+    <thead><tr><th>Décision</th><th>Apport</th></tr></thead>
+    <tbody>
+      <tr><th>Cass. crim., 25 septembre 2012, Erika</th><td>Reconnaît un <b>dommage à l'environnement</b> distinct des pertes économiques ou morales des personnes.</td></tr>
+      <tr><th>Cass. crim., 22 mars 2016, raffinerie de Donges</th><td>Confirme le préjudice écologique avant le Code civil ; les juges doivent le <b>chiffrer</b>, au besoin avec un expert.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="stage t0" id="reciter">
+  <h2><span class="n">6</span>À réciter</h2>
+  <div class="tw"><table>
+    
+    <thead><tr><th>Question</th><th>Réponse</th></tr></thead>
+    <tbody>
+      <tr><th>Vigilance : seuils</th><td>5 000 salariés en France ou 10 000 au total, avec les filiales, 2 exercices consécutifs.</td></tr>
+      <tr><th>Plan de vigilance</th><td>Cartographie, évaluation, prévention, alerte, suivi ; publié dans le rapport de gestion.</td></tr>
+      <tr><th>Injonction</th><td>Mise en demeure, 3 mois, puis injonction sous astreinte (référé possible).</td></tr>
+      <tr><th>Responsabilité vigilance</th><td>Art. 1240 et 1241 C. civ. : manquement, dommage, causalité.</td></tr>
+      <tr><th>Résolution climatique</th><td>Consultative ou avec objectifs ; ne modifie pas les statuts.</td></tr>
+      <tr><th>Rapport de durabilité</th><td>Section du rapport de gestion, ESRS, double matérialité, certifié par CAC ou OTI.</td></tr>
+      <tr><th>Omnibus I</th><td>Plus de 1 000 salariés et 450 M€ de CA net.</td></tr>
+      <tr><th>Société à mission</th><td>5 conditions cumulatives ; comité avec au moins 1 salarié ; référent si moins de 50 salariés.</td></tr>
+      <tr><th>Préjudice écologique</th><td>Atteinte non négligeable ; réparation en nature d'abord.</td></tr>
+      <tr><th>Associations</th><td>Agréées ou créées depuis au moins 5 ans.</td></tr>
+    </tbody>
+  </table></div>
+
+  <figure class="flow">
+    <figcaption>La méthode du cours pour un cas pratique</figcaption>
+    <div class="frow">
+      <div class="fstep"><p class="fn">1</p><p class="fq">Quelle obligation RSE ?</p><p class="fsrc">vigilance, reporting, mission, environnement</p></div>
+      <div class="fouts"></div>
+    </div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">2</p><p class="fq">La société est-elle dans le champ ?</p><p class="fsrc">seuils, forme, deux exercices</p></div>
+      <div class="fouts"></div>
+    </div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">3</p><p class="fq">Quel manquement précis ?</p><p class="fsrc">absence, insuffisance, information inexacte</p></div>
+      <div class="fouts"></div>
+    </div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">4</p><p class="fq">Quel dommage ou quel risque ?</p></div>
+      <div class="fouts"></div>
+    </div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">5</p><p class="fq">Quelle sanction ou réparation ?</p><p class="fsrc">injonction, responsabilité, sanction administrative ou pénale</p></div>
+      <div class="fouts"></div>
+    </div>
+    
+  </figure>
+
+  <div class="tw"><table>
+    <caption>Ce qui change par rapport au cours</caption>
+    <thead><tr><th>Point</th><th>Dans la fiche</th></tr></thead>
+    <tbody>
+      <tr><th>Numérotation des articles de vigilance</th><td>Le cours indique L. 225-102-4 devenu L. 225-102-1 et L. 225-102-5 devenu L. 225-102-2 ; beaucoup de décisions citent encore les anciens numéros : connaître les deux.</td></tr>
+      <tr><th>Omnibus I</th><td>Seuils de 1 000 salariés et 450 M€ repris du cours ; la transposition française reste attendue : vérifier la date d'application avant l'examen.</td></tr>
+      <tr><th>Tribunal compétent (hors cours)</th><td>Les actions fondées sur le devoir de vigilance relèvent du tribunal judiciaire de Paris.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<footer>
+  <p>Fiche bâtie sur le cours du professeur (chapitre 7) et ses fiches d'articles, de définitions et de jurisprudence. Fil rouge BOISNOR inventé, sans lien avec les exercices du professeur. La nouvelle numérotation des articles du devoir de vigilance (L. 225-102-1 et L. 225-102-2) et le périmètre Omnibus I (1 000 salariés et 450 M€, transposition française attendue) sont repris du cours : à vérifier sur Légifrance au moment des révisions.</p>
+</footer>
+
+</div>
+
+<button id="toggle" type="button" aria-pressed="false">Me tester</button>
+<p class="teststate" aria-live="polite">Récite la règle et la sanction, puis touche la zone pour vérifier.</p>
+
+<script>
+(function(){
+  var btn=document.getElementById('toggle');
+  function reveal(el){ el.classList.add('shown'); }
+  btn.addEventListener('click',function(){
+    var on=!document.body.classList.contains('test');
+    document.body.classList.toggle('test',on);
+    btn.setAttribute('aria-pressed',on?'true':'false');
+    btn.textContent=on?'Tout afficher':'Me tester';
+    document.querySelectorAll('.shown').forEach(function(e){e.classList.remove('shown')});
+    document.querySelectorAll('.hideable, tbody tr').forEach(function(e){
+      if(on){e.setAttribute('tabindex','0')}else{e.removeAttribute('tabindex')}
+    });
+  });
+  document.addEventListener('click',function(ev){
+    if(!document.body.classList.contains('test'))return;
+    var t=ev.target.closest('.hideable, tbody tr');
+    if(t)reveal(t);
+  });
+  document.addEventListener('keydown',function(ev){
+    if(!document.body.classList.contains('test'))return;
+    if(ev.key!=='Enter'&&ev.key!==' ')return;
+    var t=ev.target.closest&&ev.target.closest('.hideable, tbody tr');
+    if(t&&t===ev.target){ev.preventDefault();reveal(t)}
+  });
+})();
+</script>
