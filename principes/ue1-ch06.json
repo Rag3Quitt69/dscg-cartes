@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "deck": "ue1-ch06",
+  "principes": [
+    {
+      "id": "ue1-ch06-p001",
+      "titre": "Comply or explain",
+      "regle": "La société cotée indique le code de gouvernance auquel elle se réfère et **explique précisément** les recommandations écartées et leurs raisons, dans le rapport sur le gouvernement d'entreprise.",
+      "source": "art. L. 22-10-10 C. com."
+    },
+    {
+      "id": "ue1-ch06-p002",
+      "titre": "Cumul des mandats dans les SA",
+      "regle": "Plafonds par personne physique, dans des SA françaises :\n- **5** mandats d'administrateur ou de membre du CS (filiales contrôlées non cotées non comptées)\n- **1** mandat de DG ou de directoire, sauf filiale contrôlée ou société non cotée\n- **5** mandats au total\n- dépassement : **3 mois** pour régulariser, sinon démission d'office du dernier mandat",
+      "source": "art. L. 225-21, L. 225-54-1, L. 225-67, L. 225-77 et L. 225-94-1 C. com."
+    },
+    {
+      "id": "ue1-ch06-p003",
+      "titre": "Mixité des conseils",
+      "regle": "Dans les SA cotées et les grandes SA :\n- **40 %** au moins de chaque sexe\n- conseil de 8 membres au plus : écart de **deux** au maximum\n- nomination qui ne remédie pas à l'irrégularité : **nulle**, rémunérations suspendues",
+      "source": "art. L. 225-18-1 et L. 225-45 C. com."
+    },
+    {
+      "id": "ue1-ch06-p004",
+      "titre": "Salariés dans les conseils",
+      "regle": "Trois présences à distinguer :\n- administrateurs représentant les salariés, obligatoires dès **1 000** salariés en France ou **5 000** dans le monde : 1 ou 2 selon la taille du conseil\n- administrateurs salariés actionnaires si plus de **3 %** du capital (société cotée)\n- représentants du CSE, avec **voix consultative** seulement",
+      "source": "art. L. 225-23 et L. 225-27-1 C. com. ; art. L. 2312-72 C. trav."
+    },
+    {
+      "id": "ue1-ch06-p005",
+      "titre": "Expertise de gestion",
+      "regle": "Demande au juge d'un expert sur **une ou plusieurs opérations de gestion déterminées**, jamais un audit général :\n- SARL : **10 %** du capital\n- SA et SAS : **5 %**, après questions écrites restées sans réponse satisfaisante",
+      "source": "art. L. 223-37 et L. 225-231 C. com. ; Cass. com., 14 février 2006"
+    },
+    {
+      "id": "ue1-ch06-p006",
+      "titre": "Responsabilité civile des dirigeants",
+      "regle": "Faute (violation de la loi, des statuts, faute de gestion), préjudice et lien de causalité :\n- **action sociale** ut universi ou ut singuli si la société subit le préjudice\n- **action individuelle** si le préjudice de l'associé est **personnel et distinct**\n- prescription de **3 ans** à compter du fait ou de sa révélation",
+      "source": "art. L. 223-22, L. 225-251 et L. 225-254 C. com. ; Cass. com., 4 novembre 2021"
+    },
+    {
+      "id": "ue1-ch06-p007",
+      "titre": "Conventions libres, réglementées, interdites",
+      "regle": "Trois catégories :\n- **libre** : opération courante à conditions normales\n- **réglementée** : avec un dirigeant, un associé de plus de 10 % des droits de vote ou une société liée, directement ou par personne interposée\n- **interdite** : prêt, découvert, caution ou aval au profit d'un dirigeant **personne physique**, à peine de nullité absolue",
+      "source": "art. L. 223-19, L. 225-38, L. 225-39, L. 225-43 et L. 227-10 C. com."
+    },
+    {
+      "id": "ue1-ch06-p008",
+      "titre": "Sanction des conventions réglementées",
+      "regle": "La sanction dépend de la forme sociale :\n- SA sans autorisation préalable du conseil : **nullité** si conséquences dommageables, action dans les 3 ans\n- non approuvée par les associés (SA, SARL, SAS) : la convention **produit ses effets**, conséquences dommageables à la charge de l'intéressé",
+      "source": "art. L. 225-41, L. 225-42, L. 223-19 et L. 227-10 C. com."
+    },
+    {
+      "id": "ue1-ch06-p009",
+      "titre": "Cumul mandat social et contrat de travail",
+      "regle": "Cumul possible seulement si l'emploi est **effectif** : fonctions techniques distinctes, rémunération distincte, **lien de subordination** (exclu pour un associé majoritaire).",
+      "source": "cours"
+    },
+    {
+      "id": "ue1-ch06-p010",
+      "titre": "Organe qui fixe la rémunération",
+      "regle": "Selon la forme sociale :\n- administrateurs et membres du CS : enveloppe votée par l'**AG**, répartie par le conseil\n- président, DG, DGD : **conseil d'administration** ; directoire : **conseil de surveillance**\n- gérant de SARL ou de SNC : **associés**\n- SAS : organe prévu par les **statuts**",
+      "source": "art. L. 225-45, L. 225-47, L. 225-53, L. 225-63, L. 223-18 et L. 227-5 C. com."
+    },
+    {
+      "id": "ue1-ch06-p011",
+      "titre": "Say on pay",
+      "regle": "Dans les sociétés cotées, le conseil établit une politique de rémunération conforme à l'**intérêt social**, à la **pérennité** et à la **stratégie** ; l'AG l'approuve chaque année. Une rémunération non conforme à la politique approuvée est **nulle**.",
+      "source": "art. L. 22-10-8 et L. 22-10-34 C. com."
+    },
+    {
+      "id": "ue1-ch06-p012",
+      "titre": "Abus de majorité",
+      "regle": "Décision **contraire à l'intérêt social** et prise dans l'**unique dessein de favoriser les majoritaires** au détriment des minoritaires : nullité et dommages-intérêts ; une rémunération élevée n'en est qu'un indice.",
+      "source": "Cass. com., 18 avril 1961"
+    }
+  ]
+}

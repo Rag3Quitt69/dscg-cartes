@@ -1,0 +1,189 @@
+@eyebrow DSCG · UE 1 · Gestion juridique, fiscale et sociale · Chapitre 6
+@title Gouvernance et éthique
+@lede Qui décide, qui contrôle, qui est informé, qui peut demander des comptes ? La fiche relie chaque principe de gouvernance à un mécanisme juridique précis : codes et « comply or explain », cumul des mandats et composition des conseils, information et expertise de gestion, conventions réglementées, responsabilité et rémunération des dirigeants.
+@zones Règle|le principe;Dans l'énoncé|à vérifier;Conclusion|à rédiger
+@footer Fiche bâtie sur le cours du professeur (chapitre 6) et ses fiches d'articles, de définitions et de jurisprudence. Fil rouge SOLÉA inventé, sans lien avec les exercices du professeur. Le plafond réduit à trois mandats (sociétés cotées, seuils d'effectif) et la date d'entrée en vigueur des nouveaux seuils de mixité sont repris du cours sans vérification sur Légifrance : à contrôler.
+
+== 1 | t1 | codes | Codes de gouvernance et « comply or explain »
+-- box | La gouvernance d'entreprise | De quoi parle-t-on ? | *
+txt: **Gouvernance d'entreprise** : ensemble des règles, organes et mécanismes qui organisent la **direction**, le **contrôle** et la **responsabilité** au sein d'une société.
+txt: Elle répond à une question : **qui décide, qui contrôle, qui est informé, qui peut demander des comptes ?**
+txt: Elle combine trois sources : la **loi** (impérative), les **statuts** et la **soft law** (recommandations sans force obligatoire équivalente à la loi).
+memo[Sur la copie]: Relier chaque principe de gouvernance à un mécanisme juridique : information, contrôle, autorisation, responsabilité, sanction.
+-- tiles
+tile: Code AFEP-MEDEF
+Code de référence des **sociétés cotées** : composition et fonctionnement du conseil, indépendance des administrateurs, diversité, rémunération des dirigeants, RSE et climat.
+tile: Code Middlenext
+Référentiel adapté aux **entreprises de taille intermédiaire** et aux sociétés non cotées.
+tile: HCGE
+Haut Comité de Gouvernement d'Entreprise, créé par l'AFEP et le MEDEF : **suit l'application** du code et publie des observations.
+tile: AMF et marché
+L'AMF surveille l'information publiée ; les investisseurs sanctionnent indirectement une mauvaise gouvernance (réputation, valorisation).
+-- card | Le principe « comply or explain » | Une société cotée peut-elle s'écarter d'une recommandation du code AFEP-MEDEF ? | *
+1: **Appliquer ou expliquer** : la société cotée indique dans son **rapport sur le gouvernement d'entreprise** le code auquel elle se réfère et **explique précisément** les recommandations écartées et les raisons de l'écart.
+1: La recommandation n'est pas obligatoire ; l'**obligation de transparence**, elle, est légale.
+2: La société est-elle cotée sur un marché réglementé ?
+2: À quel code se réfère-t-elle ? Quelle recommandation est écartée ?
+2: L'explication est-elle **circonstanciée** (pas une formule stéréotypée) ?
+3: S'écarter est permis ; ne pas expliquer, ou expliquer de façon générale, méconnaît l'obligation légale de transparence et expose à la critique de l'AMF, du HCGE et des investisseurs.
+fil: SOLÉA SA, cotée, confie la présidence du conseil et la direction générale à la même personne alors que son code recommande d'en débattre. Elle peut le faire, mais doit justifier ce choix dans son rapport sur le gouvernement d'entreprise.
+trap: Ne pas confondre une **recommandation du code** (soft law) et une **disposition du Code de commerce** (impérative).
+
+== 2 | t2 | mandats | Les mandats sociaux dans les SA
+-- card | Le cumul des mandats d'administrateur et de membre du conseil de surveillance | Une personne physique peut-elle siéger dans un sixième conseil de SA ? | *
+1: Une personne physique ne peut exercer plus de **5 mandats d'administrateur ou de membre du conseil de surveillance** de SA ayant leur siège en **France**.
+1: Ne comptent pas : les mandats dans des sociétés **contrôlées** (non cotées) par la société où elle est administrateur. Des mandats dans des **sociétés sœurs** (non cotées, contrôlées par une même société) comptent pour un seul, dans la limite de cinq.
+2: Quel type de mandat ? Administrateur et membre du CS se cumulent dans le même plafond.
+2: SA française ? Les SAS, SARL et sociétés étrangères ne comptent pas.
+2: Lien mère-fille ou sociétés sœurs ? Sociétés cotées ?
+3: Dépassement : **3 mois** pour régulariser en abandonnant le mandat de son choix ; à défaut, **démission d'office** du mandat qui a provoqué le dépassement et restitution des rémunérations perçues.
+fil: Mme Roche, administratrice de cinq SA françaises indépendantes, entre au conseil de SOLÉA le 1er mars. Elle a jusqu'au 1er juin pour quitter un mandat ; sinon elle est réputée démissionnaire du mandat SOLÉA.
+-- table | Les plafonds de cumul | Mandat | Principe | Exceptions | Texte
+| Administrateur / membre du CS | **5** au plus (plafond commun) | Mandats dans des sociétés contrôlées non cotées non comptés ; sociétés sœurs : 5 comptent pour 1 | L. 225-21, L. 225-77, L. 225-94
+| DG / membre du directoire / DG unique | **1** seul | 2e mandat dans une société **contrôlée** ; un autre mandat de direction dans une société **non cotée** | L. 225-54-1, L. 225-67
+| Plafond global | **5** mandats tous types confondus | Ramené à **3** (sociétés cotées) pour le dirigeant d'une société cotée de plus de 5 000 salariés en France ou 10 000 dans le monde (selon le cours) | L. 225-94-1
+trap: Le mandat de **directeur général délégué** n'entre pas dans ces plafonds.
+memo[Méthode]: Quatre questions avant de compter : type de mandat ? SA française ? cotée ? lien de contrôle (mère-fille, sœurs) ? Puis le délai : moins de 3 mois, libre choix ; plus de 3 mois, démission du dernier mandat.
+-- card | La mixité femmes-hommes dans les conseils | Le conseil d'une SA peut-il nommer un homme de plus alors qu'il compte une seule femme ? | *
+1: Dans les SA **cotées** et dans celles qui dépassent les seuils légaux (**250 salariés** permanents et **50 M€** de chiffre d'affaires ou de total de bilan, trois exercices consécutifs), chaque sexe représente **au moins 40 %** du conseil.
+1: Conseil de **8 membres au plus** : l'écart entre les sexes ne dépasse pas **deux**. Les représentants permanents des personnes morales comptent selon leur sexe.
+2: Société cotée ou seuils atteints ?
+2: Nombre de membres et répartition par sexe ?
+2: La nomination envisagée corrige-t-elle l'irrégularité ?
+3: **Nullité de la nomination** qui ne remédie pas à l'irrégularité (les délibérations restent valables) et **suspension** de la rémunération des administrateurs.
+fil: Le conseil de SOLÉA (cotée, 7 membres) compte 5 hommes et 2 femmes : écart de 3. Nommer un homme serait nul ; seule la nomination d'une femme corrige la composition.
+-- table | Les salariés dans les conseils | Qui ? | Quand ? | Statut
+| Administrateurs représentant les salariés (obligatoires) | SA employant, deux exercices de suite, **1 000 salariés** en France ou **5 000** en France et à l'étranger (avec les filiales) : **1** si le conseil a 8 membres au plus, **2** au-delà | Administrateurs **à part entière** (voix délibérative), restent salariés protégés
+| Administrateurs représentant les salariés (facultatifs) | Prévus par les statuts | Administrateurs à part entière
+| Administrateurs salariés actionnaires | SA **cotée** dont les salariés détiennent **plus de 3 %** du capital | Un ou plusieurs, selon les statuts
+| Représentants du CSE | Deux en principe (cadres / employés et ouvriers) | **Voix consultative** seulement : ils ne sont pas administrateurs
+trap: Les administrateurs représentant les salariés ne comptent pas pour le nombre minimum et maximum d'administrateurs. Et ne jamais confondre un représentant du CSE (voix consultative) avec un administrateur salarié (mandat social).
+
+== 3 | t3 | associes | Information, expertise et responsabilité
+-- table | L'information des associés selon la forme | Forme | Information permanente | Avant l'assemblée
+| SNC, SCS | Consultation des documents sociaux et comptables au siège ; questions écrites | Comptes, rapport de gestion, rapport du CAC, résolutions
+| SARL | Consultation des comptes, rapports et PV ; questions écrites au gérant | Idem + rapport sur les conventions réglementées
+| SA | Communication des comptes, rapports, PV, informations sur les dirigeants ; questions écrites | Idem + liste des dirigeants et rémunérations les plus élevées
+| SAS | Organisée par les **statuts**, sous réserve des règles impératives | Fixée par les statuts
+-- card | L'expertise de gestion | Un associé peut-il obtenir qu'un expert examine la gestion de la société ? | *
+1: L'associé demande au **juge** de désigner un expert chargé d'un rapport sur **une ou plusieurs opérations de gestion déterminées**.
+1: Seuils : **10 %** du capital en SARL (seul ou en se groupant) ; **5 %** en SA et SAS.
+1: En SA, **questions écrites préalables** au président ou aux dirigeants, restées sans réponse ou avec une réponse insuffisante.
+2: Le demandeur atteint-il le seuil de sa forme sociale ?
+2: La demande vise-t-elle une opération **précise**, ou un audit général ?
+2: En SA : questions écrites préalables posées ?
+3: Demande recevable : le juge fixe la mission et la rémunération de l'expert. Demande générale (« auditer les comptes ») : rejet.
+trap: L'expertise de gestion n'est **pas un audit général** de la société (Cass. com., 14 février 2006).
+-- card | La responsabilité civile des dirigeants | Un associé peut-il agir contre le dirigeant qui a mal géré ? | *
+1: Le dirigeant engage sa responsabilité pour **violation de la loi**, **violation des statuts** ou **faute de gestion**, s'il y a un **préjudice** et un **lien de causalité**.
+1: Le choix de l'action dépend de **qui subit le préjudice** : la société (action sociale) ou l'associé lui-même (action individuelle).
+2: Quelle faute ? Quel dommage ? Qui le subit ?
+2: Préjudice de l'associé **personnel et distinct** de celui de la société ?
+2: Délai : **3 ans** à compter du fait dommageable, ou de sa révélation s'il a été dissimulé.
+3: Action sociale : les dommages-intérêts vont à la **société**. Action individuelle : ils vont à l'**associé**.
+fil: Le directeur général de SOLÉA laisse partir vers sa propre société un marché qui revenait à SOLÉA : le préjudice est d'abord celui de SOLÉA, donc action sociale.
+-- compare | Action sociale ou action individuelle | Action sociale | Action individuelle
+row: Préjudice | Subi par la **société** | **Personnel et distinct**, que la réparation du préjudice social n'effacerait pas
+row: Qui agit ? | **Ut universi** : les dirigeants, au nom de la société ;; **Ut singuli** : un ou plusieurs associés, au nom et pour le compte de la société | L'associé (ou le tiers) victime
+row: Bénéficiaire | La société | La victime
+row: Jurisprudence | — | Cass. com., 4 novembre 2021 : préjudice personnel et distinct exigé ;; Cass. com., 9 mars 2010 : pas besoin d'une faute intentionnelle d'une particulière gravité
+trap: La perte de valeur des parts consécutive à la faute du dirigeant n'est en principe que le **corollaire** du préjudice social : elle ne fonde pas l'action individuelle.
+
+== 4 | t4 | conventions | Les conventions réglementées
+-- box | Trois catégories de conventions | Quelle procédure pour un contrat entre la société et son dirigeant ? | *
+txt: **Convention libre** : opération **courante** conclue à des **conditions normales** (celles du marché) : aucune procédure.
+txt: **Convention réglementée** : conclue, directement ou par **personne interposée**, avec un dirigeant, un associé ou une société liée : procédure de contrôle.
+txt: **Convention interdite** : certains concours financiers **aux personnes physiques** dirigeantes : **emprunt, découvert, cautionnement, aval**.
+memo: Courante ET normale = libre. Il suffit qu'une des deux conditions manque pour que la convention soit réglementée.
+-- table | Qui est concerné ? | Société | Personnes visées
+| SA | DG, DGD, administrateurs, membres du directoire et du CS, actionnaire de **plus de 10 %** des droits de vote, société contrôlant un tel actionnaire, entreprise ayant un dirigeant commun
+| SAS | Président, dirigeants statutaires, actionnaire de **plus de 10 %** des droits de vote, société contrôlant un tel actionnaire
+| SARL | Gérant, associé, société dont un associé indéfiniment responsable, gérant ou dirigeant est aussi gérant ou associé de la SARL
+trap: Une **personne morale administratrice** est elle-même cocontractante directe : un contrat avec elle est une convention réglementée.
+-- card | La convention réglementée en SA | Que risque une convention conclue avec un administrateur sans autorisation du conseil ? | *
+1: Procédure : **autorisation préalable motivée** du conseil d'administration (ou de surveillance), l'intéressé ne votant pas ; **rapport spécial du CAC** ; **approbation** de l'assemblée, l'intéressé ne votant pas.
+1: Sans autorisation préalable : la convention **peut être annulée** si elle a eu des **conséquences dommageables** pour la société ; action dans les **3 ans** de la convention (ou de sa révélation si elle a été dissimulée). L'assemblée peut couvrir la nullité.
+1: Autorisée mais désapprouvée par l'assemblée : elle **produit ses effets** ; les conséquences préjudiciables sont mises à la charge de l'intéressé et éventuellement des administrateurs.
+2: Le cocontractant entre-t-il dans le champ (qualité, 10 %, personne interposée) ?
+2: Opération courante à conditions normales ?
+2: Autorisation préalable du conseil ? Préjudice pour la société ?
+3: Défaut d'autorisation + préjudice : **nullité facultative**. Défaut d'approbation : **responsabilité**, pas de nullité.
+fil: SOLÉA SA paie 40 000 € par mois une société de conseil présidée par l'un de ses administrateurs, à un prix très supérieur au marché, sans vote du conseil : convention annulable (prix excessif = préjudice) et responsabilité de l'administrateur.
+-- compare | SARL et SAS | SARL | SAS
+row: Procédure | Rapport du gérant ou du CAC, **approbation des associés**, l'intéressé ne vote pas | Rapport du CAC ou du président, **décision des associés**
+row: Convention non approuvée | Produit ses effets ; conséquences dommageables à la charge du gérant ou de l'associé contractant | Produit ses effets ; conséquences dommageables à la charge de l'intéressé et, le cas échéant, des dirigeants
+row: Particularité | Gérant **non associé** et pas de CAC : approbation **préalable** des associés | SAS unipersonnelle : simple mention au registre des décisions
+-- card | Les conventions interdites | La société peut-elle prêter de l'argent à son dirigeant ? | *
+1: Il est interdit à la société de consentir, aux **personnes physiques** dirigeantes (administrateurs, DG, DGD, membres du directoire et du CS, **représentants permanents** des personnes morales administratrices, et leurs proches ou personnes interposées) : un **emprunt**, un **découvert**, un **cautionnement** ou un **aval** de leurs engagements envers les tiers.
+1: Même interdiction pour les **gérants et associés personnes physiques** de SARL.
+2: Le bénéficiaire est-il une **personne physique** visée ?
+2: L'opération est-elle un prêt, un découvert, une caution ou un aval ?
+3: **Nullité absolue**. Si le bénéficiaire est une **personne morale** (une société administratrice), l'interdiction ne joue pas : la convention est seulement réglementée.
+trap: Ne pas conclure automatiquement « convention non approuvée = nullité » : la sanction dépend de la catégorie et de la forme sociale.
+
+== 5 | t5 | remuneration | La rémunération des mandataires sociaux
+-- box | Principes communs | Le dirigeant a-t-il droit à une rémunération ? | *
+txt: Le mandat social n'est pas nécessairement rémunéré. La rémunération est fixée par **l'organe compétent** selon la forme sociale ; décidée par un organe incompétent, elle peut devoir être **restituée**.
+txt: La rémunération du **mandat** se distingue de celle d'un éventuel **contrat de travail** : deux fondements, deux procédures.
+txt: Une rémunération manifestement excessive peut être contestée : abus de majorité, faute de gestion.
+-- card | Le cumul mandat social et contrat de travail | Un dirigeant peut-il être aussi salarié de sa société ? | *
+1: Cumul possible si le contrat de travail correspond à un **emploi effectif** : **fonctions techniques distinctes** du mandat, **rémunération distincte**, **lien de subordination**.
+2: Fonctions techniques différentes de la direction ?
+2: Rémunération séparée ?
+2: Subordination réelle ? Un associé **majoritaire** ne peut pas être subordonné.
+3: Conditions réunies : cumul valable, deux rémunérations et deux régimes. Sinon, le contrat de travail est fictif.
+-- table | Qui fixe la rémunération ? | Société | Fonction | Organe | Régime social
+| SA à conseil d'administration | Administrateurs | AG : enveloppe globale ; conseil : répartition | Pas de régime général au seul titre du mandat
+| SA à conseil d'administration | Président du conseil, DG, DGD | Conseil d'administration | Régime général (assimilés salariés)
+| SA dualiste | Membres du CS | AG : enveloppe ; CS : répartition | Pas de régime général au seul titre du mandat
+| SA dualiste | Membres du directoire | Conseil de surveillance | Régime général
+| SARL | Gérant | Associés (statuts ou décision collective) | Majoritaire : travailleur indépendant ; égalitaire, minoritaire ou non associé : assimilé salarié
+| SNC | Gérant | Associés | Associé : indépendant ; non associé : assimilé salarié
+| SAS | Président, dirigeants | Organe désigné par les **statuts** | Assimilés salariés, sans contrat de travail
+-- card | Le « say on pay » des sociétés cotées | Les actionnaires d'une société cotée votent-ils la rémunération des dirigeants ? | *
+1: Le conseil établit une **politique de rémunération** conforme à l'**intérêt social**, contribuant à la **pérennité** de la société et cohérente avec sa **stratégie** : composantes fixes, variables, exceptionnelles, critères et processus de décision.
+1: L'assemblée l'**approuve chaque année** et à chaque modification importante, puis vote sur les rémunérations attribuées ou versées.
+2: Société cotée sur un marché réglementé ?
+2: Rémunération conforme à une politique approuvée ?
+3: Rémunération non conforme à la politique approuvée : **nulle**. Refus de l'assemblée : l'ancienne politique approuvée continue de s'appliquer.
+-- card | La rémunération abusive | Les minoritaires peuvent-ils contester une hausse de rémunération votée par la majorité ? | *
+1: **Abus de majorité** (Cass. com., 18 avril 1961) : décision **contraire à l'intérêt social** et prise dans l'**unique dessein de favoriser les majoritaires** au détriment des minoritaires.
+2: La rémunération est-elle disproportionnée par rapport aux résultats et au travail fourni ?
+2: Profite-t-elle aux seuls majoritaires, au détriment de la société et des minoritaires ?
+3: **Nullité** de la décision et **dommages-intérêts**. Le montant élevé seul n'est qu'un **indice**.
+fil: Les associés majoritaires d'une SARL, aussi gérants, triplent leur rémunération alors que la société est en perte et ne distribue plus de dividendes : abus de majorité probable.
+
+== 6 | t0 | reciter | À réciter
+-- table | | Question | Réponse
+| Gouvernance | Règles et mécanismes de direction, contrôle et responsabilité.
+| Comply or explain | Appliquer le code ou expliquer précisément l'écart (L. 22-10-10, sociétés cotées).
+| Cumul administrateur / CS | 5 au plus ; filiales contrôlées non cotées non comptées ; sœurs : 5 = 1.
+| Cumul direction | 1 mandat de DG ou de directoire ; 2e dans une filiale contrôlée ; autre dans une non cotée.
+| Plafond global | 5 mandats (L. 225-94-1).
+| Dépassement | 3 mois pour régulariser ; sinon démission du dernier mandat.
+| Mixité | 40 % de chaque sexe ; écart de 2 au plus si 8 membres ou moins ; nomination irrégulière nulle.
+| Salariés au conseil | 1 000 en France ou 5 000 dans le monde ; 1 ou 2 selon la taille du conseil.
+| Salariés actionnaires | Plus de 3 % du capital (société cotée).
+| CSE au conseil | Voix consultative.
+| Expertise de gestion | SARL 10 % ; SA et SAS 5 % ; opération déterminée.
+| Conventions SA | Autorisation du conseil, rapport du CAC, vote de l'AG ; nullité si pas d'autorisation et préjudice.
+| Conventions interdites | Prêt, découvert, caution, aval au profit d'une personne physique dirigeante.
+| Action sociale | Ut universi (dirigeants) ou ut singuli (associés), au profit de la société.
+| Action individuelle | Préjudice personnel et distinct.
+| Prescription | 3 ans, du fait ou de sa révélation.
+| Abus de majorité | Contraire à l'intérêt social + unique dessein de favoriser les majoritaires.
+-- flow | La méthode du cours pour un cas pratique
+step: 1 | Identifier la forme sociale | SNC, SARL, SAS, SA moniste ou dualiste
+step: 2 | Qualifier l'acteur | associé, dirigeant, administrateur, salarié
+step: 3 | Identifier le droit en cause | information, nomination, rémunération, convention, responsabilité
+step: 4 | Citer le texte spécial de la forme sociale |
+step: 5 | Vérifier la procédure | organe compétent, majorité, autorisation, approbation
+step: 6 | Déterminer la sanction | nullité, responsabilité, restitution, démission d'office
+step: 7 | Conclure précisément |
+-- table | Les erreurs à éviter | À éviter | À retenir
+| Appliquer les règles de SA à la SAS | Lire d'abord les statuts de la SAS.
+| Convention non approuvée = nullité | Nullité seulement dans les cas prévus ; sinon responsabilité.
+| Confondre action sociale et individuelle | Qui subit le préjudice ?
+| Confondre CA et CS | Le CA oriente ; le CS contrôle le directoire.
+| Mélanger les seuils | 5 % en société par actions, 10 % en SARL pour l'expertise.
+| Compter les mandats de DGD | Ils n'entrent pas dans les plafonds.

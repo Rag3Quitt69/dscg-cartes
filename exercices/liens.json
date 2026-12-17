@@ -77,6 +77,36 @@
    "statutCorrige": "a-valider"
   },
   {
+   "id": "ue1-ch06-ex01",
+   "ue": "UE1",
+   "chapitre": 6,
+   "titre": "Fiche d’exercices",
+   "enonce": {
+    "nom": "Fiche exercices - Chapitre 6.pdf",
+    "url": "https://drive.google.com/file/d/1vn_oSY1yVCfRXcwp-hUZjVnBihcSPNbN/view?usp=drivesdk"
+   },
+   "corrige": {
+    "nom": "Corrigé – UE1 Ch06 – Fiche d'exercices gouvernance et éthique",
+    "url": "https://docs.google.com/document/d/1Y6N5h-fQ3QRl2onClVs5LSCYMWXhQCiOasw-vldG_N0/edit?usp=drivesdk"
+   },
+   "statutCorrige": "a-valider"
+  },
+  {
+   "id": "ue1-divers-ex01",
+   "ue": "UE1",
+   "chapitre": null,
+   "titre": "Devoir d’entraînement n° 1 (chapitres 1 à 4)",
+   "enonce": {
+    "nom": "Devoir entrainement n°1 - UE 1 .pdf",
+    "url": "https://drive.google.com/file/d/1zGJRMneRJ9_bYi65YcQXDWDHkBDbwkHi/view?usp=drivesdk"
+   },
+   "corrige": {
+    "nom": "Corrigé – UE1 – Devoir d'entraînement n° 1 (chapitres 1 à 4)",
+    "url": "https://docs.google.com/document/d/10P4fUh89KBzsVvY40yd7vvYKAKA4X03og5Zk7Pagu4g/edit?usp=drivesdk"
+   },
+   "statutCorrige": "prof"
+  },
+  {
    "id": "ue4-ch01-ex01",
    "ue": "UE4",
    "chapitre": 1,
