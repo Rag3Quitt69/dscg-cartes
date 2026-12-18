@@ -883,12 +883,13 @@
     "md5": null,
     "taille": 1701888,
     "modifiedTime": "2026-11-21T11:35:36.460Z",
-    "statut": "exercice",
+    "statut": "doublon",
     "deckId": null,
-    "doublonDe": null,
+    "doublonDe": "17XEkcaTnYoD5ik3XB2pp8Pq3eQdNATdG",
     "date": "2026-11-27",
-    "note": "Exercices chapitre 3 (pourcentage d'intérêts)",
-    "categorie": "enonce"
+    "note": "Exercices chapitre 3 (pourcentage d'intérêts) | 18/12 : remplacé par la version MAJ111226 (laissé en place, document de l utilisateur)",
+    "categorie": "enonce",
+    "exerciceId": "ue4-ch03-ex03"
   },
   {
     "driveId": "19ihlSz1eJN93tL7XtXtcjhXrZjpvY58iCJ7BqADbwPw",
@@ -1767,12 +1768,12 @@
     "taille": null,
     "modifiedTime": "2026-12-11T08:00:00Z",
     "categorie": "corrige",
-    "statut": "exercice",
+    "statut": "doublon",
     "deckId": null,
     "exerciceId": "ue4-ch03-ex03",
-    "doublonDe": null,
+    "doublonDe": "1616ybqYto9oWFi6Oev4OumZ8-1vFg1Y6fDGonaXsXmI",
     "date": "2026-12-11",
-    "note": "Mise en page moderne, contenu identique"
+    "note": "Mise en page moderne, contenu identique | 18/12 : remplacé par le corrigé adapté à la version MAJ111226 de l énoncé, mis à la corbeille"
   },
   {
     "driveId": "1dwP9sALhVhIpM2KOsHSCmQKqXe_c4DnZljde0KBuNUw",
@@ -2339,5 +2340,35 @@
     "md5": null,
     "doublonDe": null,
     "date": "2026-12-18"
+  },
+  {
+    "driveId": "17XEkcaTnYoD5ik3XB2pp8Pq3eQdNATdG",
+    "titre": "Exercices chap 3 pourcentage d intérêts MAJ111226.pdf",
+    "ue": "UE4",
+    "md5": null,
+    "taille": 610957,
+    "modifiedTime": "2026-12-18T13:27:43.905Z",
+    "categorie": "enonce",
+    "statut": "exercice",
+    "deckId": null,
+    "exerciceId": "ue4-ch03-ex03",
+    "doublonDe": null,
+    "date": "2026-12-18",
+    "note": "Nouvelle version de l enonce (VLV retire, exercices renumerotes, exercice 2 : B detenue a 55 % hors groupe) ; exercice 6 en image non lu"
+  },
+  {
+    "driveId": "1616ybqYto9oWFi6Oev4OumZ8-1vFg1Y6fDGonaXsXmI",
+    "titre": "Corrigé – UE4 Ch03 – Pourcentage d'intérêts",
+    "ue": "UE4",
+    "md5": null,
+    "taille": null,
+    "modifiedTime": "2026-12-18T14:07:51.585Z",
+    "categorie": "corrige",
+    "statut": "exercice",
+    "deckId": null,
+    "exerciceId": "ue4-ch03-ex03",
+    "doublonDe": null,
+    "date": "2026-12-18",
+    "note": "Corrige redige par Claude : synthese de l ancien corrige adaptee a la version MAJ111226 (exercice 2 : B passe en MEE ; anciens exercices VLV, SPM, MIREMEX en annexe)"
   }
 ]
