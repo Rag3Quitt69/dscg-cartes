@@ -2385,5 +2385,50 @@
     "doublonDe": null,
     "date": "2026-12-18",
     "note": "Cours chapitre 3 partie 2 (processus de consolidation, 4 etapes) : nouveau paquet ue4-ch03b (fiche, 11 cartes, 5 principes)"
+  },
+  {
+    "ue": "UE4",
+    "md5": null,
+    "doublonDe": null,
+    "date": "2026-12-18",
+    "driveId": "1DqXnd-eJ3eextU2gkg7ElEpV3rSQJv3S",
+    "titre": "Chapitre_4_retraitements_preconsolidation.docx",
+    "taille": 42814,
+    "modifiedTime": "2026-12-18T15:09:28.721Z",
+    "categorie": "cours",
+    "statut": "publie",
+    "deckId": "ue4-ch04",
+    "exerciceId": null,
+    "note": "Cours chapitre 4 (retraitements de preconsolidation) : nouveau paquet ue4-ch04 (fiche, 16 cartes, 6 principes)"
+  },
+  {
+    "ue": "UE4",
+    "md5": null,
+    "doublonDe": null,
+    "date": "2026-12-18",
+    "driveId": "1pgiPP82TVAXZfqrQKdzwb5Mrc9iLCCE4",
+    "titre": "Chapitre 4 - Exercice retraitements préconsolidation.doc",
+    "taille": 31232,
+    "modifiedTime": "2026-12-18T15:09:29.037Z",
+    "categorie": "enonce",
+    "statut": "exercice",
+    "deckId": "ue4-ch04",
+    "exerciceId": "ue4-ch04-ex01",
+    "note": "Enonce ajoute a l'onglet Exercices ; aucun corrige fourni"
+  },
+  {
+    "ue": "UE4",
+    "md5": null,
+    "doublonDe": null,
+    "date": "2026-12-18",
+    "driveId": "1eO4zMEaLiOJgw99shYcch5mhyoZwh5ssOWbr-x0U1z8",
+    "titre": "Corrigé – UE4 Ch04 – Retraitements de préconsolidation",
+    "taille": null,
+    "modifiedTime": "2026-12-18T16:07:43.281Z",
+    "categorie": "corrige",
+    "statut": "exercice",
+    "deckId": null,
+    "exerciceId": "ue4-ch04-ex01",
+    "note": "Corrige redige par Claude (sans correction du prof, a valider)"
   }
 ]

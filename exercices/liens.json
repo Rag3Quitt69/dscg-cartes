@@ -197,6 +197,21 @@
    "statutCorrige": "a-valider"
   },
   {
+   "id": "ue4-ch04-ex01",
+   "ue": "UE4",
+   "chapitre": 4,
+   "titre": "Exercice – Retraitement de la durée d’amortissement",
+   "enonce": {
+    "nom": "Chapitre 4 - Exercice retraitements préconsolidation.doc",
+    "url": "https://drive.google.com/file/d/1pgiPP82TVAXZfqrQKdzwb5Mrc9iLCCE4/view?usp=drivesdk"
+   },
+   "corrige": {
+    "nom": "Corrigé – UE4 Ch04 – Retraitements de préconsolidation",
+    "url": "https://docs.google.com/document/d/1eO4zMEaLiOJgw99shYcch5mhyoZwh5ssOWbr-x0U1z8/edit?usp=drivesdk"
+   },
+   "statutCorrige": "a-valider"
+  },
+  {
    "id": "ue4-ch13-ex01",
    "ue": "UE4",
    "chapitre": 13,

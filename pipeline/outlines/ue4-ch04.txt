@@ -1,0 +1,97 @@
+@eyebrow DSCG · UE 4 · IFRS et consolidation · Chapitre 4
+@title Les retraitements de préconsolidation
+@lede Avant de cumuler les comptes, on corrige ceux de chaque société pour qu'ils suivent les règles du groupe. Ce chapitre donne la méthode : trois familles de retraitements, la consolidation par les soldes qui oblige à tout reprendre chaque année, deux écritures (bilan et gestion) par retraitement, et l'impôt différé. Fil rouge : CYCLOP, filiale du groupe ORVANE.
+@zones Règle|le principe;Dans l'énoncé|à chercher;Résultat|la réponse
+@footer Fiche bâtie sur le cours de la prof (chapitre 4, « Les retraitements de préconsolidation »). Fil rouge CYCLOP et ses chiffres inventés : les exemples et exercices de la prof ne sont pas repris. Taux d'impôt retenu : 25 %, taux normal d'IS utilisé aux épreuves. La définition de l'impôt différé et le cas des amortissements dérogatoires sont aussi dans la fiche des prérequis.
+
+== 1 | t2 | familles | Pourquoi et quels retraitements
+-- box | Le principe | Pourquoi retraiter les comptes individuels avant de les consolider ? | *
+txt: Le groupe est vu comme **une seule entité économique** : on ne peut pas additionner des comptes tenus selon des règles différentes.
+txt: Les retraitements se passent **avant le cumul**, dans des **journaux de préconsolidation** : les comptes sociaux et la base imposable de chaque société ne changent jamais.
+txt: Une écriture de retraitement concerne **une seule société**. Les **éliminations** (opérations intragroupe, titres) en concernent au moins deux : elles viennent plus tard.
+-- tiles
+tile: Différence de méthode
+La méthode retenue par le groupe n'est pas celle des comptes sociaux (autre méthode, ou autre option).
+Ex. Crédit-bail inscrit à l'actif en consolidation.
+tile: Différence d'évaluation
+Même méthode, mais paramètres différents.
+Ex. Durée d'amortissement de 4 ans pour le groupe, 5 ans dans les comptes sociaux.
+tile: Écriture purement fiscale
+Écriture passée pour appliquer une règle fiscale, sans réalité économique : on l'élimine.
+Ex. Amortissements dérogatoires (provisions réglementées).
+-- table | Homogénéité et autonomie des règles du groupe | Principe | Contenu
+| Homogénéité | Toutes les sociétés consolidées appliquent **les mêmes méthodes** du groupe. Sinon, retraitement. Pas d'homogénéité, pas de comptes consolidés fiables.
+| Autonomie | Les règles du groupe **peuvent différer** des comptes sociaux et de ceux de la mère, si elles respectent les textes de consolidation et améliorent l'information. Ex. : provisionner les engagements de retraite en consolidation alors que les comptes sociaux se contentent de l'annexe.
+| Obligatoire ou optionnel | En ANC 2020-01, certaines méthodes sont **obligatoires** (crédit-bail à l'actif, étalement des frais d'emprunt, impôts différés), d'autres **optionnelles** (stocks en DEPS). Une option choisie par le groupe **s'impose à toutes** les sociétés.
+
+== 2 | t1 | soldes | La consolidation par les soldes
+-- compare | Deux méthodes, mêmes comptes consolidés | Par les soldes | Par les flux
+row: Point de départ | Les **comptes annuels de l'exercice** de chaque société | La **balance consolidée N**, complétée des flux de N+1
+row: Retraitements des années passées | **À reprendre chaque année** (« à-nouveaux ») | Déjà dans la balance N : rien à reprendre
+row: À l'examen | **Méthode retenue** | Pour la culture
+-- box | Reprendre les à-nouveaux | Pourquoi l'écriture de N+1 reprend-elle les retraitements de N ? | *
+txt: On repart chaque année des **comptes sociaux**, qui ignorent les retraitements passés. Il faut donc reconstituer le **bilan d'ouverture consolidé**.
+txt: L'écriture de l'année :
+txt: - ajuste les comptes **d'actif et de passif** du cumul de **tous les exercices** ;
+txt: - passe par le **résultat** pour la part de **l'exercice** ;
+txt: - passe par les **réserves** pour la part des **exercices antérieurs**.
+fil: CYCLOP amortit en social une machine de 600 000 sur 5 ans (120 000 par an) ; le manuel ORVANE impose 4 ans (150 000). Écart : 30 000 par an. Fin N+1, le cumul retraité est de 60 000 : 30 000 de N en réserves, 30 000 de N+1 en résultat (avant impôt).
+trap: La reprise des à-nouveaux touche **uniquement des comptes de bilan** (réserves, actifs, passifs), jamais des charges ou produits.
+
+== 3 | t3 | ecritures | Écrire un retraitement
+-- table | Les conventions de présentation | Convention | Ce que ça veut dire
+| Pas de plan de comptes propre | On utilise des **intitulés en clair** (« Amortissements », « Réserves CYCLOP ») pour ne pas confondre avec la comptabilité générale.
+| Deux écritures par retraitement | Une au **bilan**, une en **gestion** (compte de résultat). Le lien se fait par le compte **Résultat** : « Résultat CYCLOP » au bilan, « Résultat global » en gestion.
+| Méthode en cinq temps | Impacts en social ; impacts attendus en consolidation ; retraitement ; impact sur le résultat **net d'impôt** ; impôt différé à l'ouverture, sur l'exercice et à la clôture.
+-- journal | CYCLOP, exercice N : bilan
+d: IDA | Impôt différé actif (30 000 × 25 %) | 7500
+d: Résultat | Résultat CYCLOP (30 000 − 7 500) | 22500
+c: Amort. | Amortissements | 30000
+effet: L'actif net baisse de 22 500 : l'amortissement supplémentaire réduit le résultat, l'impôt différé actif en compense le quart.
+-- journal | CYCLOP, exercice N : gestion
+d: Dotation | Dotations aux amortissements | 30000
+c: Impôt | Charge d'impôt | 7500
+c: Résultat | Résultat global | 22500
+effet: Le compte Résultat est au crédit en gestion et au débit au bilan : les deux écritures se répondent.
+-- journal | CYCLOP, exercice N+1 : bilan (à-nouveaux compris)
+d: Réserves | Réserves CYCLOP (retraitement de N, net) | 22500
+d: Résultat | Résultat CYCLOP (N+1, net) | 22500
+d: IDA | Impôt différé actif (60 000 × 25 %) | 15000
+c: Amort. | Amortissements cumulés (2 × 30 000) | 60000
+effet: La gestion de N+1 est identique à celle de N : dotation 30 000, impôt 7 500, résultat 22 500. Seul le bilan cumule.
+trap: Ne mets jamais la dotation de l'an passé en charges : ce qui vient des **exercices antérieurs** passe par les **réserves**.
+
+== 4 | t4 | impots | L'impôt différé
+-- table | Sens de l'impôt différé | Effet du retraitement | Impôt différé | Lecture
+| Le résultat **baisse** | **Actif** (IDA) | Créance d'impôt future : impôt « récupérable »
+| Le résultat **augmente** | **Passif** (IDP) | Dette d'impôt future, non exigible aujourd'hui
+-- table | Le tableau de justification (CYCLOP, fin N+1) | Poste | Ouverture | Exercice | Clôture
+| Amortissement supplémentaire | (30 000) | (30 000) | (60 000)
+| Impôt différé (25 %) | 7 500 | 7 500 | 15 000
+| Effet net sur les capitaux propres | (22 500) → réserves | (22 500) → résultat | (45 000)
+-- journal | Charge passée en immobilisation : logiciel de 8 000 acheté le 1er juillet N, amorti sur 4 ans (bilan N)
+d: Immo. | Immobilisation | 8000
+c: Amort. | Amortissements (8 000 / 4 × 6/12) | 1000
+c: IDP | Impôt différé passif ((8 000 − 1 000) × 25 %) | 1750
+c: Résultat | Résultat CYCLOP (7 000 − 1 750) | 5250
+effet: Le résultat augmente : on annule une charge de 8 000 et on amortit 1 000. D'où un impôt différé **passif**.
+-- journal | Même logiciel, exercice N+1 (bilan)
+d: Immo. | Immobilisation | 8000
+d: Résultat | Résultat CYCLOP (dotation 2 000 − impôt 500) | 1500
+c: Amort. | Amortissements cumulés (1 000 + 2 000) | 3000
+c: Réserves | Réserves CYCLOP (gain net de N) | 5250
+c: IDP | Impôt différé passif (1 750 − 500) | 1250
+effet: En N+1, le retraitement réduit le résultat : l'IDP de N est **apuré** de 500, il ne naît pas un IDA à côté.
+trap: L'impôt différé ne modifie **jamais** l'impôt exigible, calculé sur le résultat fiscal de chaque société. C'est un impôt « théorique » qui traduit un décalage dans le temps.
+
+== 5 | t0 | reciter | À réciter
+-- table | | Question | Réponse
+| Trois familles | Différences de méthode, différences d'évaluation, écritures purement fiscales.
+| Retraitement ou élimination | Retraitement : une société. Élimination : au moins deux.
+| Où les passer | Journaux de préconsolidation, jamais dans les comptes sociaux.
+| Méthode de l'examen | Consolidation par les soldes : reprendre chaque année les retraitements passés.
+| Antérieur / exercice | Antérieur : réserves. Exercice : résultat.
+| Deux écritures | Bilan (Résultat société) et gestion (Résultat global).
+| Résultat en baisse / en hausse | IDA / IDP, au taux de 25 %.
+-- table | Question de cours : le plan | Question | Plan de réponse
+| Pourquoi et comment retraiter les comptes individuels ? | 1. Homogénéité et autonomie des règles du groupe. 2. Trois familles de retraitements. 3. Consolidation par les soldes : reprise des à-nouveaux. 4. Conventions : deux écritures, journaux de préconsolidation. 5. Impôt différé : IDA ou IDP.

@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "deck": {
+    "id": "ue4-ch04",
+    "ue": "UE4",
+    "ueTitre": "Comptabilité et audit",
+    "chapitre": 4,
+    "titre": "Les retraitements de préconsolidation",
+    "themes": [
+      {
+        "id": "familles",
+        "titre": "Pourquoi et quels retraitements",
+        "couleur": "bleu",
+        "ordre": 1
+      },
+      {
+        "id": "soldes",
+        "titre": "La consolidation par les soldes",
+        "couleur": "sarcelle",
+        "ordre": 2
+      },
+      {
+        "id": "ecritures",
+        "titre": "Écrire un retraitement",
+        "couleur": "violet",
+        "ordre": 3
+      },
+      {
+        "id": "impots",
+        "titre": "L'impôt différé",
+        "couleur": "vert",
+        "ordre": 4
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "ue4-ch04-001",
+      "theme": "familles",
+      "type": "regle",
+      "question": "Les trois familles de retraitements de préconsolidation ?",
+      "reponse": "1. **Différences de méthode** comptable (autre méthode ou autre option).\n2. **Différences d'évaluation** pour une même méthode (ex. durée d'amortissement).\n3. **Écritures à vocation exclusivement fiscale** (ex. amortissements dérogatoires).",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch04-002",
+      "theme": "familles",
+      "type": "regle",
+      "question": "Retraitement de préconsolidation ou élimination : quelle différence ?",
+      "reponse": "Un **retraitement** concerne **une seule société**. Une **élimination** (opérations intragroupe, titres) en concerne **au moins deux**.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch04-003",
+      "theme": "familles",
+      "type": "regle",
+      "question": "Où sont enregistrés les retraitements de préconsolidation ?",
+      "reponse": "Dans des **journaux de préconsolidation** propres à la consolidation, **jamais** dans les comptes sociaux : chaque société garde ses règles comptables et fiscales, et sa **base imposable** ne change pas.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch04-004",
+      "theme": "familles",
+      "type": "regle",
+      "question": "Principe d'homogénéité des règles du groupe ?",
+      "reponse": "Toutes les sociétés consolidées appliquent **les mêmes méthodes** d'évaluation et de présentation, celles du groupe. Si les comptes sociaux en diffèrent, on **retraite avant le cumul**.",
+      "source": "C. com. ; ANC 2020-01"
+    },
+    {
+      "id": "ue4-ch04-005",
+      "theme": "familles",
+      "type": "regle",
+      "question": "Principe d'autonomie des règles du groupe ?",
+      "reponse": "Les règles du groupe doivent être homogènes, mais **pas forcément identiques** à celles des comptes sociaux ou de la mère, si elles :\n- respectent les textes de consolidation ;\n- améliorent l'information consolidée.\nEx. : provisionner les engagements de retraite en consolidation.",
+      "source": "C. com. ; ANC 2020-01"
+    },
+    {
+      "id": "ue4-ch04-006",
+      "theme": "familles",
+      "type": "cas",
+      "question": "Le groupe opte pour la méthode DEPS pour les stocks, alors que deux filiales utilisent le CMUP. Que faire ?",
+      "reponse": "L'option choisie par le groupe **s'impose à toutes** les sociétés consolidées : on **retraite** les stocks des deux filiales en DEPS (différence de méthode), avec l'impôt différé correspondant.",
+      "source": "ANC 2020-01"
+    },
+    {
+      "id": "ue4-ch04-007",
+      "theme": "soldes",
+      "type": "regle",
+      "question": "Consolidation par les soldes : conséquence pour les retraitements ?",
+      "reponse": "On repart chaque année des **comptes sociaux**, qui ignorent les retraitements passés : il faut **reprendre chaque année** les retraitements des exercices antérieurs (reprise des « à-nouveaux », reconstitution du bilan d'ouverture consolidé).",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch04-008",
+      "theme": "soldes",
+      "type": "regle",
+      "question": "Dans une écriture de retraitement de l'année N+1, où va l'effet des exercices antérieurs ?",
+      "reponse": "En **réserves**. L'effet de l'**exercice** va en **résultat**, et les comptes d'actif et de passif reprennent le **cumul** de tous les exercices.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch04-009",
+      "theme": "soldes",
+      "type": "regle",
+      "question": "Pourquoi la consolidation par les flux ne reprend-elle pas les retraitements passés ?",
+      "reponse": "Elle part de la **balance consolidée N** et y ajoute les flux de N+1 : les retraitements passés sont **déjà dans les soldes** repris à l'ouverture.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch04-010",
+      "theme": "ecritures",
+      "type": "regle",
+      "question": "Pourquoi passer deux écritures pour un même retraitement ?",
+      "reponse": "Les charges et produits des comptes sociaux sont déjà **soldés** dans le compte Résultat du bilan. On passe donc une écriture au **bilan** (compte « Résultat de la société ») et une en **gestion** (compte « Résultat global »).",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch04-011",
+      "theme": "ecritures",
+      "type": "calcul",
+      "question": "Machine de 600 000 : amortie sur 5 ans en social, 4 ans selon le groupe. Retraitement de l'exercice, IS 25 % ?",
+      "reponse": "Écart annuel : 150 000 − 120 000 = **30 000** de dotation en plus.\nIDA : 30 000 × 25 % = **7 500**.\nEffet net sur le résultat : 30 000 − 7 500 = **− 22 500**.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch04-012",
+      "theme": "ecritures",
+      "type": "calcul",
+      "question": "Même machine, fin de la 2e année. Écriture de bilan ?",
+      "reponse": "Débit **Réserves** 22 500 (année 1, net).\nDébit **Résultat** 22 500 (année 2, net).\nDébit **IDA** 60 000 × 25 % = 15 000.\nCrédit **Amortissements** 2 × 30 000 = 60 000.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch04-013",
+      "theme": "impots",
+      "type": "regle",
+      "question": "Un retraitement augmente le résultat consolidé : quel impôt différé ?",
+      "reponse": "Un **impôt différé passif** (IDP) : dette d'impôt future, non exigible aujourd'hui. À l'inverse, un retraitement qui **baisse** le résultat crée un **IDA**.",
+      "source": "ANC 2020-01 ; IAS 12"
+    },
+    {
+      "id": "ue4-ch04-014",
+      "theme": "impots",
+      "type": "regle",
+      "question": "Un retraitement peut-il modifier l'impôt exigible ?",
+      "reponse": "**Non**. L'impôt exigible est calculé sur le **résultat fiscal** de chaque société. Le retraitement crée un impôt **différé**, théorique, qui traduit un décalage dans le temps.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch04-015",
+      "theme": "impots",
+      "type": "regle",
+      "question": "Un IDP existe à l'ouverture et le retraitement de l'exercice baisse le résultat. Que fait-on ?",
+      "reponse": "On **apure** (diminue) l'IDP existant de l'impôt de l'exercice, au lieu de constater un IDA à côté.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch04-016",
+      "theme": "impots",
+      "type": "regle",
+      "question": "Les quatre lignes du tableau de justification d'un retraitement ?",
+      "reponse": "Colonnes : **ouverture**, **exercice**, **clôture**.\nLignes : poste à retraiter ; net avant impôt ; **impôt différé** (montant × taux IS) ; **incidence nette sur les capitaux propres** (réserves à l'ouverture, résultat sur l'exercice).",
+      "source": "cours"
+    }
+  ]
+}

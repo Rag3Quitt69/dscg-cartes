@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "deck": "ue4-ch04",
+  "principes": [
+    {
+      "id": "ue4-ch04-p001",
+      "titre": "Trois familles de retraitements",
+      "regle": "Avant le cumul, on retraite les comptes de chaque société :\n- différences de **méthode** comptable\n- différences d'**évaluation** pour une même méthode\n- écritures à vocation **exclusivement fiscale**, éliminées",
+      "source": "ANC 2020-01 ; cours"
+    },
+    {
+      "id": "ue4-ch04-p002",
+      "titre": "Homogénéité et autonomie",
+      "regle": "Les sociétés consolidées appliquent **les mêmes méthodes**, celles du groupe, qui peuvent différer des comptes sociaux si elles respectent les textes et améliorent l'information.",
+      "source": "C. com. ; ANC 2020-01"
+    },
+    {
+      "id": "ue4-ch04-p003",
+      "titre": "Journaux de préconsolidation",
+      "regle": "Les retraitements concernent **une seule société** et sont passés dans des journaux propres à la consolidation, **sans toucher** aux comptes sociaux ni à la base imposable.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch04-p004",
+      "titre": "Consolidation par les soldes",
+      "regle": "On repart chaque année des comptes sociaux, donc on **reprend** les retraitements passés :\n- actifs et passifs : **cumul** de tous les exercices\n- part des exercices antérieurs : **réserves**\n- part de l'exercice : **résultat**",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch04-p005",
+      "titre": "Deux écritures par retraitement",
+      "regle": "Une écriture au **bilan** (compte « Résultat de la société ») et une en **gestion** (compte « Résultat global »), sans plan de comptes propre à la consolidation.",
+      "source": "cours"
+    },
+    {
+      "id": "ue4-ch04-p006",
+      "titre": "Impôt différé des retraitements",
+      "regle": "Obligatoire en ANC 2020-01 et en IFRS, au taux de **25 %** à l'examen :\n- résultat en baisse : **IDA**\n- résultat en hausse : **IDP**\n- l'impôt **exigible** ne change jamais",
+      "source": "ANC 2020-01 ; IAS 12"
+    }
+  ]
+}
