@@ -2370,5 +2370,20 @@
     "doublonDe": null,
     "date": "2026-12-18",
     "note": "Corrige redige par Claude : synthese de l ancien corrige adaptee a la version MAJ111226 (exercice 2 : B passe en MEE ; anciens exercices VLV, SPM, MIREMEX en annexe)"
+  },
+  {
+    "driveId": "1UpV6m9F_kiRb7TGkY5eCBIH03dzaMhiA",
+    "titre": "Chapitre 3 PARTIE 2 suite Le processus de consolidation MAJ181226.doc",
+    "ue": "UE4",
+    "md5": null,
+    "taille": 678400,
+    "modifiedTime": "2026-12-18T14:59:31.813Z",
+    "categorie": "cours",
+    "statut": "publie",
+    "deckId": "ue4-ch03b",
+    "exerciceId": null,
+    "doublonDe": null,
+    "date": "2026-12-18",
+    "note": "Cours chapitre 3 partie 2 (processus de consolidation, 4 etapes) : nouveau paquet ue4-ch03b (fiche, 11 cartes, 5 principes)"
   }
 ]

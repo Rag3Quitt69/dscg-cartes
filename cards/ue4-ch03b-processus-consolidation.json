@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "deck": {
+    "id": "ue4-ch03b",
+    "ue": "UE4",
+    "ueTitre": "Comptabilité et audit",
+    "chapitre": 3,
+    "titre": "Le processus de consolidation",
+    "themes": [
+      { "id": "etapes", "titre": "Les quatre étapes", "couleur": "bleu", "ordre": 1 },
+      { "id": "preconso", "titre": "Préparation et pré-consolidation", "couleur": "sarcelle", "ordre": 2 },
+      { "id": "conso", "titre": "Les opérations de consolidation", "couleur": "violet", "ordre": 3 },
+      { "id": "etats", "titre": "La présentation des comptes", "couleur": "vert", "ordre": 4 }
+    ]
+  },
+  "cards": [
+    {
+      "id": "ue4-ch03b-001",
+      "theme": "etapes",
+      "type": "regle",
+      "question": "Les quatre étapes du processus de consolidation ?",
+      "reponse": "1. **Travaux préparatoires**.\n2. **Pré-consolidation** (retraitements).\n3. **Opérations de consolidation** proprement dites.\n4. **Présentation** des états consolidés.\nMémo : Préparer, Homogénéiser, Consolider, Présenter.",
+      "source": "ANC 2020-01, IFRS"
+    },
+    {
+      "id": "ue4-ch03b-002",
+      "theme": "etapes",
+      "type": "regle",
+      "question": "Le processus de consolidation diffère-t-il entre normes françaises et IFRS ?",
+      "reponse": "**Non** pour les étapes : elles sont similaires en ANC 2020-01 et en IAS/IFRS. Les différences portent sur les règles appliquées et les états présentés.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03b-003",
+      "theme": "preconso",
+      "type": "regle",
+      "question": "Que fait la mère lors des travaux préparatoires ?",
+      "reponse": "Elle dresse l'**organigramme** du groupe pour fixer le **périmètre** et la **méthode** de chaque société (IG, IP, MEE), puis collecte les **comptes individuels** et les informations sur les opérations particulières.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03b-004",
+      "theme": "preconso",
+      "type": "regle",
+      "question": "En quoi consiste la pré-consolidation ?",
+      "reponse": "Retraiter chaque compte individuel **avant le cumul** :\n- **homogénéiser** les méthodes (manuel de consolidation) ;\n- **éliminer** les écritures purement fiscales ;\n- constater la **fiscalité différée** ;\n- **convertir** les comptes en devises dans la monnaie de la mère.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03b-005",
+      "theme": "preconso",
+      "type": "cas",
+      "question": "Une filiale amortit ses machines sur 5 ans, le manuel du groupe impose 8 ans. À quelle étape et comment traiter l'écart ?",
+      "reponse": "À la **pré-consolidation** : on retraite les comptes de la filiale selon la méthode du groupe (8 ans) **avant** de les cumuler, avec l'impôt différé correspondant. Les comptes sociaux de la filiale ne changent pas.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03b-006",
+      "theme": "conso",
+      "type": "regle",
+      "question": "Les quatre opérations de consolidation proprement dites ?",
+      "reponse": "1. **Cumul** des comptes (IG et IP).\n2. **Élimination** des opérations réciproques et des résultats internes.\n3. Écarts d'évaluation et d'acquisition, **élimination des titres**.\n4. **Partage** des capitaux propres et du résultat entre groupe et minoritaires.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03b-007",
+      "theme": "conso",
+      "type": "regle",
+      "question": "Pour quelle part cumule-t-on les comptes selon la méthode de consolidation ?",
+      "reponse": "**IG** : 100 %, avec constatation des minoritaires.\n**IP** : à hauteur du **% d'intérêt**.\n**MEE** : **aucun cumul**.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03b-008",
+      "theme": "conso",
+      "type": "cas",
+      "question": "La mère a une créance clients de 30 000 € sur sa filiale intégrée globalement. Écriture d'élimination ?",
+      "reponse": "Débit **Fournisseurs** 30 000 / Crédit **Clients** 30 000.\nLe bilan consolidé ne garde que les dettes et créances envers les **tiers** ; pas d'effet sur le résultat.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03b-009",
+      "theme": "conso",
+      "type": "memo",
+      "question": "Pourquoi élimine-t-on les opérations réciproques ?",
+      "reponse": "Les comptes consolidés présentent le groupe **comme une seule entreprise** : ils ne doivent rendre compte que des opérations avec les **tiers**.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03b-010",
+      "theme": "etats",
+      "type": "regle",
+      "question": "États de synthèse consolidés obligatoires selon l'ANC 2020-01 ?",
+      "reponse": "**Trois** : bilan consolidé, compte de résultat consolidé, **annexe** (contenu précisé par l'ANC 2020-01).",
+      "source": "ANC 2020-01"
+    },
+    {
+      "id": "ue4-ch03b-011",
+      "theme": "etats",
+      "type": "regle",
+      "question": "Tableau des flux de trésorerie et tableau de variation des capitaux propres : quel statut en ANC 2020-01 et en IFRS ?",
+      "reponse": "En **IFRS** (IAS 1) : des **documents à part entière**, parmi les cinq états.\nEn **ANC 2020-01** : pas des états autonomes, ils figurent dans l'**annexe**.",
+      "source": "IAS 1, ANC 2020-01"
+    }
+  ]
+}

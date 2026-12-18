@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "deck": "ue4-ch03b",
+  "principes": [
+    {
+      "id": "ue4-ch03b-p001",
+      "titre": "Les quatre étapes de la consolidation",
+      "regle": "Les mêmes en normes françaises et en IFRS :\n- travaux **préparatoires** : organigramme, périmètre, méthodes\n- **pré-consolidation** : retraitements des comptes individuels\n- opérations de **consolidation** proprement dites\n- **présentation** des états consolidés",
+      "source": "ANC 2020-01 ; IFRS 10 ; cours"
+    },
+    {
+      "id": "ue4-ch03b-p002",
+      "titre": "Retraitements de pré-consolidation",
+      "regle": "Avant le cumul, chaque compte individuel est retraité :\n- **homogénéisation** des méthodes selon le manuel du groupe\n- élimination des écritures **purement fiscales** (provisions réglementées)\n- constatation des **impôts différés**\n- **conversion** des comptes en devises",
+      "source": "ANC 2020-01 ; cours"
+    },
+    {
+      "id": "ue4-ch03b-p003",
+      "titre": "Cumul selon la méthode",
+      "regle": "Le cumul dépend de la méthode :\n- intégration globale : **100 %**, avec les minoritaires\n- intégration proportionnelle : à hauteur du **% d'intérêt**\n- mise en équivalence : **aucun cumul**",
+      "source": "ANC 2020-01 ; cours"
+    },
+    {
+      "id": "ue4-ch03b-p004",
+      "titre": "Opérations de consolidation proprement dites",
+      "regle": "Après le cumul :\n- **éliminer** opérations réciproques et résultats internes, pour ne garder que les opérations avec les tiers\n- traiter écarts d'évaluation et d'acquisition, **éliminer les titres**\n- **partager** capitaux propres et résultat entre groupe et minoritaires",
+      "source": "ANC 2020-01 ; IFRS 10 ; cours"
+    },
+    {
+      "id": "ue4-ch03b-p005",
+      "titre": "États consolidés : ANC 2020-01 et IAS 1",
+      "regle": "Les états diffèrent selon le référentiel :\n- ANC 2020-01 : **bilan**, **compte de résultat**, **annexe**\n- IAS 1 : **cinq** états, dont le tableau des flux de trésorerie et la variation des capitaux propres, **documents à part entière**",
+      "source": "ANC 2020-01 ; IAS 1"
+    }
+  ]
+}

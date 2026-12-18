@@ -1,0 +1,78 @@
+@eyebrow DSCG · UE 4 · IFRS et consolidation · Chapitre 3 (suite)
+@title Le processus de consolidation
+@lede Comment on passe des comptes individuels des sociétés du groupe aux comptes consolidés, présentés comme ceux d'une seule entreprise. Quatre étapes, les mêmes en normes françaises (ANC 2020-01) et en IFRS : préparer, homogénéiser, consolider, présenter. Fil rouge : le groupe ORVANE, fabricant de vélos électriques.
+@zones Règle|le principe;Dans l'énoncé|à vérifier;Conclusion|à rédiger
+@footer Fiche bâtie sur le cours de la prof (chapitre 3, partie 2, « Le processus de consolidation », MAJ du 18/12/2026). Fil rouge ORVANE et ses chiffres inventés : les exercices de la prof ne sont pas repris. Les retraitements, l'élimination des titres et le partage des capitaux propres sont seulement situés ici : ils sont détaillés dans les chapitres suivants et dans la fiche des prérequis.
+
+== 1 | t2 | etapes | Les quatre étapes
+-- flow | Des comptes individuels aux comptes consolidés
+step: Étape 1 | **Travaux préparatoires** : organigramme, périmètre, méthode de chaque société ; chaque société envoie ses comptes individuels à la mère. | Mère (service consolidation)
+next: puis
+step: Étape 2 | **Pré-consolidation** : retraiter chaque compte individuel (homogénéité, fiscalité) et convertir les devises. | Chaque société ou la mère
+next: puis
+step: Étape 3 | **Consolidation proprement dite** : cumuler, éliminer les opérations internes, éliminer les titres, partager les capitaux propres. | Mère
+next: puis
+step: Étape 4 | **Présentation** des états de synthèse consolidés. | ANC 2020-01 ou IAS 1
+memo[Mémo]: **P-H-C-P** : Préparer, Homogénéiser, Consolider, Présenter. Les étapes sont **les mêmes** en normes françaises et en IFRS.
+-- box | Le but du processus | À quoi sert le processus de consolidation ? | *
+txt: **Agréger** les comptes individuels (comptes sociaux) de toutes les sociétés du **périmètre**, mère comprise.
+txt: Présenter le résultat **comme si les sociétés n'en formaient qu'une seule** : seules les opérations avec les **tiers** subsistent.
+fil: ORVANE SA détient 80 % de CYCLOP (intégration globale), 50 % de VOLTEO (intégration proportionnelle) et 25 % de SELLIA (mise en équivalence). Quatre comptes individuels entrent dans le processus, un seul jeu de comptes consolidés en sort.
+
+== 2 | t1 | preconso | Travaux préparatoires et pré-consolidation
+-- table | Étapes 1 et 2 : ce qu'on fait avant de consolider | Étape | Qui | Contenu
+| 1. Travaux préparatoires | La **mère** | Dresser l'**organigramme** du groupe, en déduire le **périmètre** et la **méthode** de chaque société (IG, IP, MEE). Collecter les comptes individuels et les informations sur les opérations particulières.
+| 2. Pré-consolidation | La société consolidée ou le service consolidation de la mère | Retraiter les comptes individuels **avant** de les cumuler (retraitements d'homogénéisation), puis les **convertir** dans la monnaie de présentation de la mère.
+-- tiles
+tile: Homogénéiser
+Appliquer partout les **mêmes méthodes** d'évaluation, de comptabilisation et de présentation, celles du **manuel de consolidation** du groupe.
+tile: Éliminer le fiscal
+Annuler les écritures passées **pour la seule application de la loi fiscale**, notamment les **provisions réglementées** (amortissements dérogatoires).
+tile: Fiscalité différée
+Constater l'**impôt différé** né des retraitements et des décalages entre comptable et fiscal.
+tile: Convertir
+Traduire les comptes tenus en **monnaie étrangère** dans la **monnaie de présentation** de la mère.
+fil: CYCLOP amortit ses machines sur 5 ans, le manuel ORVANE impose 8 ans : on retraite les comptes de CYCLOP avant de les cumuler. SELLIA tient ses comptes en francs suisses : on les convertit en euros.
+trap: Les retraitements se font **société par société**, sur les comptes individuels, **avant** le cumul. Ils ne modifient pas les comptes sociaux publiés par chaque société.
+
+== 3 | t3 | conso | Les opérations de consolidation
+-- table | Étape 3 : le cumul selon la méthode | Méthode | Cumul des comptes | Minoritaires
+| Intégration globale | **100 %** des postes | Oui : part des **minoritaires** constatée
+| Intégration proportionnelle | Fraction égale au **% d'intérêt** | Non
+| Mise en équivalence | **Aucun cumul** : les titres sont réévalués | Non
+-- tiles
+tile: 1. Cumuler
+Agréger les comptes retraités des sociétés en IG et IP.
+tile: 2. Éliminer l'interne
+Créances et dettes, charges et produits **réciproques**, **résultats internes** (marges sur stocks, plus-values internes, dividendes).
+tile: 3. Titres et écarts
+Déterminer les **écarts d'évaluation** et l'**écart d'acquisition**, et **éliminer les titres** des sociétés intégrées.
+tile: 4. Partager
+Répartir **capitaux propres** et **résultat** entre le **groupe** et les **minoritaires**.
+-- card | Appliquer : une dette entre sociétés du groupe | Au bilan cumulé, une société du groupe doit de l'argent à une autre : que fait-on ?
+zones: Règle|à rappeler;Dans l'énoncé|à vérifier;Conclusion|à rédiger
+1: Les comptes consolidés ne montrent que les opérations avec les **tiers** : les opérations **réciproques** entre sociétés intégrées sont **éliminées**.
+2: Les deux sociétés sont-elles **intégrées** (IG ou IP) ?
+2: Le montant est-il le même chez le créancier et chez le débiteur ?
+3: On annule la dette contre la créance : le total du bilan consolidé baisse d'autant, sans effet sur le résultat.
+fil: ORVANE SA a livré CYCLOP pour 30 000 € non encore payés. Élimination : débit Fournisseurs 30 000, crédit Clients 30 000. Le bilan cumulé perd 30 000 à l'actif et au passif.
+memo: **Consolider**, c'est remplacer les **titres** détenus par la mère par ce qu'ils représentent : les actifs et passifs de la filiale (IG, IP), ou sa quote-part de capitaux propres (MEE).
+
+== 4 | t4 | etats | La présentation des comptes consolidés
+-- compare | Étape 4 : les états de synthèse consolidés | ANC 2020-01 | IAS 1 (IFRS)
+row: Nombre de documents | **Trois** | **Cinq**
+row: Contenu | Bilan consolidé ;; compte de résultat consolidé ;; annexe (contenu précisé par l'ANC 2020-01) | État de la situation financière (bilan) ;; compte de résultat et état du résultat global ;; notes ;; tableau de variation des capitaux propres ;; tableau des flux de trésorerie
+row: Flux de trésorerie et variation des capitaux propres | Présentés **dans l'annexe** | **Documents à part entière**
+trap: La différence tient au **statut** des tableaux de flux et de variation des capitaux propres : informations de l'annexe en ANC 2020-01, états financiers autonomes en IFRS.
+
+== 5 | t0 | reciter | À réciter
+-- table | | Question | Réponse
+| Les quatre étapes | Travaux préparatoires, pré-consolidation, opérations de consolidation, présentation.
+| But | Présenter les sociétés du périmètre comme une seule entreprise.
+| Pré-consolidation | Homogénéiser, éliminer le fiscal, impôts différés, convertir.
+| Cumul IG / IP / MEE | 100 % ; % d'intérêt ; aucun.
+| Opérations de consolidation | Cumul, éliminations internes, titres et écarts, partage groupe / minoritaires.
+| États ANC 2020-01 | Bilan, compte de résultat, annexe.
+| États IAS 1 | Cinq, dont flux de trésorerie et variation des capitaux propres à part entière.
+-- table | Question de cours : le plan | Question | Plan de réponse
+| Décrivez le processus de consolidation. | 1. But : une seule entité. 2. Préparer : organigramme, périmètre, méthodes. 3. Pré-consolider : homogénéiser, fiscal, impôts différés, devises. 4. Consolider : cumul, éliminations, titres, partage. 5. Présenter : ANC 2020-01 ou IAS 1.
